@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-11-28T03:18:47Z",
+  "checked_at": "2026-11-29T02:04:00Z",
   "sources": {
     "nature-psychology": {
       "enabled": true,
       "ok": true,
       "http_status": 200,
       "parsed": 630,
-      "pages": 65,
+      "pages": 64,
       "error": null
     },
     "nature-comms-psychology": {
@@ -49,7 +49,7 @@
       "pages": 146,
       "error": null,
       "deadline_enrichment": {
-        "checked_at": "2026-11-28T03:37:23Z",
+        "checked_at": "2026-11-29T02:21:32Z",
         "target_count": 400,
         "attempted": 400,
         "unavailable": 1,
@@ -215,18 +215,24 @@
             "error": "http 404",
             "http_status": 404,
             "checked_at": "2026-11-28T03:39:22Z"
+          },
+          "frontiers-e4d30fb5a3": {
+            "url": "https://frontiersin.org/research-topics/85932/navigating-identity-today-developmental-and-sociocultural-dimensions-of-gender-dysphoria-in-adolescents-and-young-adults",
+            "error": "http 404",
+            "http_status": 404,
+            "checked_at": "2026-11-29T02:26:27Z"
           }
         },
         "checked": 399,
-        "listed": 362,
-        "with_deadline": 362,
+        "listed": 396,
+        "with_deadline": 396,
         "not_listed": 0,
         "failed": 1,
         "rate_limited": 0,
-        "parse_errors": 37,
+        "parse_errors": 3,
         "forbidden": 0,
-        "remaining": 73,
-        "metadata_updated": 214
+        "remaining": 36,
+        "metadata_updated": 220
       }
     },
     "frontiers-robotics-ai": {
@@ -255,11 +261,11 @@
     },
     "frontiers-neuroscience": {
       "enabled": true,
-      "ok": true,
+      "ok": false,
       "http_status": 200,
-      "parsed": 2238,
+      "parsed": 0,
       "pages": 94,
-      "error": null
+      "error": "incomplete listing: parsed 2233 of 2238"
     },
     "frontiers-neurology": {
       "enabled": true,
@@ -460,11 +466,11 @@
     },
     "springer-app": {
       "enabled": true,
-      "ok": false,
+      "ok": true,
       "http_status": 200,
-      "parsed": 0,
+      "parsed": 1,
       "pages": 1,
-      "error": "zero records"
+      "error": null
     },
     "springer-memory-cognition": {
       "enabled": true,
@@ -752,7 +758,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 5,
+      "parsed": 4,
       "pages": 1,
       "error": null
     },
@@ -955,9 +961,9 @@
   },
   "failed_sources": [
     {
-      "key": "springer-app",
+      "key": "frontiers-neuroscience",
       "http_status": 200,
-      "error": "zero records"
+      "error": "incomplete listing: parsed 2233 of 2238"
     }
   ],
   "tolerated_failures": [
@@ -971,7 +977,7 @@
   "frontiers_detail": {
     "publisher": "Frontiers",
     "deadline_enrichment": {
-      "checked_at": "2026-11-28T03:37:23Z",
+      "checked_at": "2026-11-29T02:21:32Z",
       "target_count": 400,
       "attempted": 400,
       "unavailable": 1,
@@ -1137,30 +1143,24 @@
           "error": "http 404",
           "http_status": 404,
           "checked_at": "2026-11-28T03:39:22Z"
+        },
+        "frontiers-e4d30fb5a3": {
+          "url": "https://frontiersin.org/research-topics/85932/navigating-identity-today-developmental-and-sociocultural-dimensions-of-gender-dysphoria-in-adolescents-and-young-adults",
+          "error": "http 404",
+          "http_status": 404,
+          "checked_at": "2026-11-29T02:26:27Z"
         }
       },
       "checked": 399,
-      "listed": 362,
-      "with_deadline": 362,
+      "listed": 396,
+      "with_deadline": 396,
       "not_listed": 0,
       "failed": 1,
       "rate_limited": 0,
-      "parse_errors": 37,
+      "parse_errors": 3,
       "forbidden": 0,
-      "remaining": 73,
-      "metadata_updated": 214
+      "remaining": 36,
+      "metadata_updated": 220
     }
-  },
-  "collection_deadline_checks": {
-    "checked_at": "2026-11-28T03:47:28.983860+00:00",
-    "attempted": 18,
-    "checked": 18,
-    "updated": 1,
-    "listed": 0,
-    "not_listed": 18,
-    "closed": 0,
-    "unknown": 17,
-    "errors": {},
-    "remaining": 0
   }
 }
