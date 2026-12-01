@@ -81513,6 +81513,34 @@
     "status": "open"
   },
   {
+    "id": "sciencedirect-cfp-f0752ee21a",
+    "title": "From Intention to Maintenance: Psychological Processes in Exercise Adoption and Adherence",
+    "summary": null,
+    "journal": "Acta Psychologica",
+    "journals": [
+      "Acta Psychologica"
+    ],
+    "domains": [
+      "psychology"
+    ],
+    "topics": [
+      "psychological",
+      "exercise",
+      "adherence",
+      "maintenance",
+      "adoption"
+    ],
+    "collection_type": "special_issue",
+    "deadline": "2027-08-31",
+    "deadline_status": "listed",
+    "url": "https://sciencedirect.com/special-issue/339421/from-intention-to-maintenance-psychological-processes-in-exercise-adoption-and-adherence",
+    "image_url": null,
+    "image_alt": null,
+    "first_seen": "2026-12-01",
+    "publisher": "Elsevier",
+    "status": "open"
+  },
+  {
     "id": "frontiers-4c09ec5611",
     "title": "Immunity beyond Earth: how spaceflight and microgravity rewire the immune system",
     "summary": "Spaceflight exposes the immune system to a combination of stressors, including microgravity, radiation, circadian disruption and isolation. Together, these stressors produce reproducible patterns of immune dysregulation in astronauts and in ground-based analog models of microgravity.",
@@ -82497,6 +82525,28 @@
     "image_alt": "Radicalization of Youth and Mental Health",
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
+    "status": "open"
+  },
+  {
+    "id": "apa-cfp-fe8c5b408c",
+    "title": "80 Years of CJEP",
+    "summary": null,
+    "journal": "Canadian Journal of Experimental Psychology",
+    "journals": [
+      "Canadian Journal of Experimental Psychology"
+    ],
+    "domains": [
+      "psychology"
+    ],
+    "topics": [],
+    "collection_type": "special_issue",
+    "deadline": "2027-11-01",
+    "deadline_status": "listed",
+    "url": "https://apa.org/pubs/journals/cep/80-year-anniversary",
+    "image_url": null,
+    "image_alt": null,
+    "first_seen": "2026-12-01",
+    "publisher": "APA",
     "status": "open"
   },
   {

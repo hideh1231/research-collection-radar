@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T09:55:53Z",
+  "checked_at": "2026-12-01T10:28:52Z",
   "sources": {
     "nature-psychology": {
       "enabled": true,
@@ -381,8 +381,14 @@
     },
     "sciencedirect-cfp": {
       "enabled": false,
-      "skipped": "disabled",
-      "reason": "GitHub Actions GET returns 403 and robots.txt is itself a wall page. Do not GET this listing from Actions. Ingest a rendered browse page with the listing-ingest workflow or --ingest-html. Do not crawl special-issue detail pages. Keep cards whose journal is on the watched-journal allowlist."
+      "ok": true,
+      "http_status": null,
+      "parsed": 2786,
+      "pages": 1,
+      "error": null,
+      "ingest": "listing-html/sciencedirect-cfp.html",
+      "dropped_unclassified": 2734,
+      "skipped_closed": 8
     },
     "springer-bmc-psychology": {
       "enabled": true,
@@ -562,8 +568,13 @@
     },
     "apa-cfp": {
       "enabled": false,
-      "skipped": "disabled",
-      "reason": "GitHub Actions GET returns Incapsula. The listing-ingest workflow tries this one listing page weekly; if the wall remains, it records status and skips. A rendered snapshot can be ingested with --ingest-html."
+      "ok": true,
+      "http_status": null,
+      "parsed": 58,
+      "pages": 1,
+      "error": null,
+      "ingest": "listing-html/apa-cfp.html",
+      "skipped_closed": 18
     },
     "royal-society-rsos": {
       "enabled": false,
@@ -660,8 +671,13 @@
     },
     "josa-a-features": {
       "enabled": false,
-      "skipped": "disabled",
-      "reason": "Optica feature listing is often a bot wall from datacenter IPs. listing-ingest tries headed Chrome."
+      "ok": true,
+      "http_status": null,
+      "parsed": 1,
+      "pages": 1,
+      "error": null,
+      "ingest": "listing-html/josa-a-features.html",
+      "skipped_closed": 1
     },
     "wiley-bjp": {
       "enabled": false,
@@ -959,56 +975,6 @@
       "error": null
     }
   },
-  "failed_sources": [
-    {
-      "key": "frontiers-psychology",
-      "http_status": 200,
-      "error": "incomplete listing: parsed 3484 of 3487"
-    },
-    {
-      "key": "springer-bmc-neuroscience",
-      "http_status": null,
-      "error": "RuntimeError: publisher page did not load in Chrome: https://link.springer.com/journal/12868/collections"
-    },
-    {
-      "key": "springer-bmc-neurology",
-      "http_status": null,
-      "error": "RuntimeError: publisher page did not load in Chrome: https://link.springer.com/journal/12883/collections"
-    },
-    {
-      "key": "springer-bmc-zoology",
-      "http_status": null,
-      "error": "RuntimeError: publisher page did not load in Chrome: https://link.springer.com/journal/40850/collections"
-    },
-    {
-      "key": "springer-bmc-digital-health",
-      "http_status": null,
-      "error": "RuntimeError: publisher page did not load in Chrome: https://link.springer.com/journal/44247/collections"
-    },
-    {
-      "key": "springer-bmc-medinform",
-      "http_status": null,
-      "error": "RuntimeError: publisher page did not load in Chrome: https://link.springer.com/journal/12911/collections"
-    },
-    {
-      "key": "springer-ebr",
-      "http_status": null,
-      "error": "RuntimeError: publisher page did not load in Chrome: https://link.springer.com/journal/221/collections"
-    },
-    {
-      "key": "springer-brm",
-      "http_status": null,
-      "error": "RuntimeError: publisher page did not load in Chrome: https://link.springer.com/journal/13428/collections"
-    }
-  ],
-  "tolerated_failures": [
-    {
-      "key": "plos-collections",
-      "http_status": 403,
-      "error": "http 403"
-    }
-  ],
-  "degraded": false,
   "frontiers_detail": {
     "publisher": "Frontiers",
     "deadline_enrichment": {
@@ -1209,5 +1175,8 @@
     "unknown": 0,
     "errors": {},
     "remaining": 0
-  }
+  },
+  "failed_sources": [],
+  "tolerated_failures": [],
+  "degraded": false
 }
