@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T16:47:46Z",
+  "checked_at": "2026-12-03T20:59:39Z",
   "sources": {
     "nature-psychology": {
       "enabled": true,
@@ -45,14 +45,14 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 3490,
+      "parsed": 3489,
       "pages": 146,
       "error": null,
       "deadline_enrichment": {
-        "checked_at": "2026-12-02T17:11:23Z",
-        "target_count": 110,
-        "attempted": 110,
-        "unavailable": 29,
+        "checked_at": "2026-12-03T21:20:52Z",
+        "target_count": 400,
+        "attempted": 400,
+        "unavailable": 0,
         "errors": {
           "frontiers-psychology-a866dee1b1": {
             "url": "https://frontiersin.org/research-topics/77027/ai-and-the-future-of-well-being-navigating-the-promise-and-perils-of-positive-psychology",
@@ -229,16 +229,16 @@
             "checked_at": "2026-12-02T17:12:57Z"
           }
         },
-        "checked": 81,
-        "listed": 56,
-        "with_deadline": 56,
-        "not_listed": 23,
-        "failed": 29,
+        "checked": 400,
+        "listed": 323,
+        "with_deadline": 323,
+        "not_listed": 3,
+        "failed": 0,
         "rate_limited": 0,
-        "parse_errors": 2,
+        "parse_errors": 74,
         "forbidden": 0,
-        "remaining": 29,
-        "metadata_updated": 36
+        "remaining": 151,
+        "metadata_updated": 239
       }
     },
     "frontiers-robotics-ai": {
@@ -261,7 +261,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 1973,
+      "parsed": 1975,
       "pages": 83,
       "error": null
     },
@@ -277,7 +277,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 1684,
+      "parsed": 1685,
       "pages": 71,
       "error": null
     },
@@ -285,7 +285,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 488,
+      "parsed": 489,
       "pages": 21,
       "error": null
     },
@@ -301,7 +301,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 57,
+      "parsed": 56,
       "pages": 3,
       "error": null
     },
@@ -309,7 +309,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 327,
+      "parsed": 326,
       "pages": 14,
       "error": null
     },
@@ -349,7 +349,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 324,
+      "parsed": 325,
       "pages": 14,
       "error": null
     },
@@ -373,7 +373,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 854,
+      "parsed": 856,
       "pages": 36,
       "error": null
     },
@@ -514,7 +514,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 7,
+      "parsed": 8,
       "pages": 1,
       "error": null
     },
@@ -918,11 +918,11 @@
     },
     "taylor-francis-special-issues": {
       "enabled": true,
-      "ok": true,
-      "http_status": 200,
-      "parsed": 70,
-      "pages": 5,
-      "error": null
+      "ok": false,
+      "http_status": 404,
+      "parsed": 0,
+      "pages": 1,
+      "error": "http 404"
     },
     "cambridge-robotica-call-for-papers": {
       "enabled": true,
@@ -965,7 +965,13 @@
       "error": null
     }
   },
-  "failed_sources": [],
+  "failed_sources": [
+    {
+      "key": "taylor-francis-special-issues",
+      "http_status": 404,
+      "error": "http 404"
+    }
+  ],
   "tolerated_failures": [
     {
       "key": "plos-collections",
@@ -973,14 +979,14 @@
       "error": "http 403"
     }
   ],
-  "degraded": false,
+  "degraded": true,
   "frontiers_detail": {
     "publisher": "Frontiers",
     "deadline_enrichment": {
-      "checked_at": "2026-12-02T17:11:23Z",
-      "target_count": 110,
-      "attempted": 110,
-      "unavailable": 29,
+      "checked_at": "2026-12-03T21:20:52Z",
+      "target_count": 400,
+      "attempted": 400,
+      "unavailable": 0,
       "errors": {
         "frontiers-psychology-a866dee1b1": {
           "url": "https://frontiersin.org/research-topics/77027/ai-and-the-future-of-well-being-navigating-the-promise-and-perils-of-positive-psychology",
@@ -1157,28 +1163,16 @@
           "checked_at": "2026-12-02T17:12:57Z"
         }
       },
-      "checked": 81,
-      "listed": 56,
-      "with_deadline": 56,
-      "not_listed": 23,
-      "failed": 29,
+      "checked": 400,
+      "listed": 323,
+      "with_deadline": 323,
+      "not_listed": 3,
+      "failed": 0,
       "rate_limited": 0,
-      "parse_errors": 2,
+      "parse_errors": 74,
       "forbidden": 0,
-      "remaining": 29,
-      "metadata_updated": 36
+      "remaining": 151,
+      "metadata_updated": 239
     }
-  },
-  "collection_deadline_checks": {
-    "checked_at": "2026-12-02T17:14:39.856415+00:00",
-    "attempted": 1,
-    "checked": 1,
-    "updated": 1,
-    "listed": 1,
-    "not_listed": 0,
-    "closed": 0,
-    "unknown": 1,
-    "errors": {},
-    "remaining": 0
   }
 }
