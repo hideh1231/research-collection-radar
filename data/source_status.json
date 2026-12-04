@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-03T20:59:39Z",
+  "checked_at": "2026-12-04T10:39:14Z",
   "sources": {
     "nature-psychology": {
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 634,
-      "pages": 64,
+      "parsed": 627,
+      "pages": 63,
       "error": null
     },
     "nature-comms-psychology": {
@@ -21,7 +21,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 198,
+      "parsed": 196,
       "pages": 20,
       "error": null
     },
@@ -29,7 +29,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 78,
+      "parsed": 77,
       "pages": 8,
       "error": null
     },
@@ -45,11 +45,11 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 3489,
+      "parsed": 3490,
       "pages": 146,
       "error": null,
       "deadline_enrichment": {
-        "checked_at": "2026-12-03T21:20:52Z",
+        "checked_at": "2026-12-04T10:59:49Z",
         "target_count": 400,
         "attempted": 400,
         "unavailable": 0,
@@ -230,15 +230,15 @@
           }
         },
         "checked": 400,
-        "listed": 323,
-        "with_deadline": 323,
-        "not_listed": 3,
+        "listed": 334,
+        "with_deadline": 334,
+        "not_listed": 1,
         "failed": 0,
         "rate_limited": 0,
-        "parse_errors": 74,
+        "parse_errors": 65,
         "forbidden": 0,
-        "remaining": 151,
-        "metadata_updated": 239
+        "remaining": 150,
+        "metadata_updated": 247
       }
     },
     "frontiers-robotics-ai": {
@@ -983,7 +983,7 @@
   "frontiers_detail": {
     "publisher": "Frontiers",
     "deadline_enrichment": {
-      "checked_at": "2026-12-03T21:20:52Z",
+      "checked_at": "2026-12-04T10:59:49Z",
       "target_count": 400,
       "attempted": 400,
       "unavailable": 0,
@@ -1164,27 +1164,15 @@
         }
       },
       "checked": 400,
-      "listed": 323,
-      "with_deadline": 323,
-      "not_listed": 3,
+      "listed": 334,
+      "with_deadline": 334,
+      "not_listed": 1,
       "failed": 0,
       "rate_limited": 0,
-      "parse_errors": 74,
+      "parse_errors": 65,
       "forbidden": 0,
-      "remaining": 151,
-      "metadata_updated": 239
+      "remaining": 150,
+      "metadata_updated": 247
     }
-  },
-  "collection_deadline_checks": {
-    "checked_at": "2026-12-03T21:32:47.774482+00:00",
-    "attempted": 1,
-    "checked": 1,
-    "updated": 1,
-    "listed": 1,
-    "not_listed": 0,
-    "closed": 0,
-    "unknown": 1,
-    "errors": {},
-    "remaining": 0
   }
 }
