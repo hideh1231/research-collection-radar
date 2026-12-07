@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-06T02:19:48Z",
+  "checked_at": "2026-12-07T02:32:41Z",
   "sources": {
     "nature-psychology": {
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 300,
-      "pages": 31,
+      "parsed": 30,
+      "pages": 4,
       "error": null
     },
     "nature-comms-psychology": {
@@ -49,10 +49,10 @@
       "pages": 146,
       "error": null,
       "deadline_enrichment": {
-        "checked_at": "2026-12-06T02:37:30Z",
+        "checked_at": "2026-12-07T02:52:28Z",
         "target_count": 400,
         "attempted": 400,
-        "unavailable": 0,
+        "unavailable": 4,
         "errors": {
           "frontiers-psychology-a866dee1b1": {
             "url": "https://frontiersin.org/research-topics/77027/ai-and-the-future-of-well-being-navigating-the-promise-and-perils-of-positive-psychology",
@@ -226,37 +226,37 @@
             "url": "https://frontiersin.org/research-topics/64902/sugar-addiction-in-human-and-non-human-models",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:14Z"
+            "checked_at": "2026-12-07T03:03:20Z"
           },
           "frontiers-1f500e5c7c": {
             "url": "https://frontiersin.org/research-topics/65351/functional-interactions-between-hippocampal-sharp-wave-ripple-and-cerebellar-purkinje-cell-activity",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:11:53Z"
+            "checked_at": "2026-12-07T03:03:17Z"
           },
           "frontiers-3b5f9d1bcf": {
             "url": "https://frontiersin.org/research-topics/73342/women-in-psychiatry-2025-neurostimulation",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:12:11Z"
+            "checked_at": "2026-12-07T03:03:18Z"
           },
           "frontiers-9b505790d1": {
             "url": "https://frontiersin.org/research-topics/69497/ecophysiological-traits-underlying-the-adaptive-responses-of-algae-and-cyanobacteria-toward-emerging-contaminants",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:13:40Z"
+            "checked_at": "2026-12-07T03:03:19Z"
           }
         },
-        "checked": 400,
-        "listed": 350,
-        "with_deadline": 350,
+        "checked": 396,
+        "listed": 391,
+        "with_deadline": 391,
         "not_listed": 0,
-        "failed": 0,
+        "failed": 4,
         "rate_limited": 0,
-        "parse_errors": 50,
+        "parse_errors": 5,
         "forbidden": 0,
-        "remaining": 428,
-        "metadata_updated": 217
+        "remaining": 45,
+        "metadata_updated": 222
       }
     },
     "frontiers-robotics-ai": {
@@ -1001,10 +1001,10 @@
   "frontiers_detail": {
     "publisher": "Frontiers",
     "deadline_enrichment": {
-      "checked_at": "2026-12-06T02:37:30Z",
+      "checked_at": "2026-12-07T02:52:28Z",
       "target_count": 400,
       "attempted": 400,
-      "unavailable": 0,
+      "unavailable": 4,
       "errors": {
         "frontiers-psychology-a866dee1b1": {
           "url": "https://frontiersin.org/research-topics/77027/ai-and-the-future-of-well-being-navigating-the-promise-and-perils-of-positive-psychology",
@@ -1178,49 +1178,37 @@
           "url": "https://frontiersin.org/research-topics/64902/sugar-addiction-in-human-and-non-human-models",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:14Z"
+          "checked_at": "2026-12-07T03:03:20Z"
         },
         "frontiers-1f500e5c7c": {
           "url": "https://frontiersin.org/research-topics/65351/functional-interactions-between-hippocampal-sharp-wave-ripple-and-cerebellar-purkinje-cell-activity",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:11:53Z"
+          "checked_at": "2026-12-07T03:03:17Z"
         },
         "frontiers-3b5f9d1bcf": {
           "url": "https://frontiersin.org/research-topics/73342/women-in-psychiatry-2025-neurostimulation",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:12:11Z"
+          "checked_at": "2026-12-07T03:03:18Z"
         },
         "frontiers-9b505790d1": {
           "url": "https://frontiersin.org/research-topics/69497/ecophysiological-traits-underlying-the-adaptive-responses-of-algae-and-cyanobacteria-toward-emerging-contaminants",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:13:40Z"
+          "checked_at": "2026-12-07T03:03:19Z"
         }
       },
-      "checked": 400,
-      "listed": 350,
-      "with_deadline": 350,
+      "checked": 396,
+      "listed": 391,
+      "with_deadline": 391,
       "not_listed": 0,
-      "failed": 0,
+      "failed": 4,
       "rate_limited": 0,
-      "parse_errors": 50,
+      "parse_errors": 5,
       "forbidden": 0,
-      "remaining": 428,
-      "metadata_updated": 217
+      "remaining": 45,
+      "metadata_updated": 222
     }
-  },
-  "collection_deadline_checks": {
-    "checked_at": "2026-12-06T02:47:34.806064+00:00",
-    "attempted": 18,
-    "checked": 18,
-    "updated": 1,
-    "listed": 0,
-    "not_listed": 18,
-    "closed": 0,
-    "unknown": 17,
-    "errors": {},
-    "remaining": 0
   }
 }
