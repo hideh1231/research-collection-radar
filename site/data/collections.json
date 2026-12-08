@@ -51448,34 +51448,6 @@
     "status": "open"
   },
   {
-    "id": "apa-cfp-25aafd5b5e",
-    "title": "Advancing the impact of implementation science in school psychology: Reflections and future directions",
-    "summary": null,
-    "journal": "School Psychology",
-    "journals": [
-      "School Psychology"
-    ],
-    "domains": [
-      "psychology"
-    ],
-    "topics": [
-      "psychology",
-      "future directions",
-      "Implementation Science",
-      "school",
-      "Implementation"
-    ],
-    "collection_type": "special_issue",
-    "deadline": "2027-04-01",
-    "deadline_status": "listed",
-    "url": "https://apa.org/pubs/journals/spq/implementation-science-school-psychology",
-    "image_url": null,
-    "image_alt": null,
-    "first_seen": "2026-08-27",
-    "publisher": "APA",
-    "status": "open"
-  },
-  {
     "id": "nature-psychology-f53534ff9f",
     "title": "Anthropogenic environmental change",
     "summary": "This Collection invites research on the impacts that human activities have on the environment, as well as on scientific advances providing sustainable solutions.",
@@ -60063,33 +60035,6 @@
     "status": "open"
   },
   {
-    "id": "apa-cfp-54242f59bf",
-    "title": "Special issue on the identity of clinical psychology",
-    "summary": null,
-    "journal": "Professional Psychology: Research and Practice ®",
-    "journals": [
-      "Professional Psychology: Research and Practice ®"
-    ],
-    "domains": [
-      "psychology"
-    ],
-    "topics": [
-      "clinical",
-      "psychology",
-      "Identity",
-      "Clinical Psychology"
-    ],
-    "collection_type": "special_issue",
-    "deadline": "2027-05-01",
-    "deadline_status": "listed",
-    "url": "https://apa.org/pubs/journals/pro/identity-clinical-psychology",
-    "image_url": null,
-    "image_alt": null,
-    "first_seen": "2026-11-03",
-    "publisher": "APA",
-    "status": "open"
-  },
-  {
     "id": "taylor-francis-special-issues-5103171ac5",
     "title": "TOFE China: Succession, Socioemotional Wealth, and the Future of Chinese Family Businesses",
     "summary": "The Theories of Family Enterprise Conference is pleased to partner with Jiangsu University to host a special TOFE research colloquium focused on the future of Chinese family businesses (TOFE China). Submissions wil be considerd for fast-track review and publication in a forthcoming Journal of Small Business Management (JSBM) special collection titled “Reform to Renewal: Succession, Socioemotional Wealth, and the Future of Chinese Family Businesses.” This collection is affiliated with a colloquium scheduled for January 9 th, 2027, at Jiangsu University in Zhenjiang, Jiangsu Province, China. Scholars from around the world are invited to the submit to the colloquium, with a special invitation to scholars who inhabit the Chinese context. The colloquium provides an opportunity for authors to receive developmental feedback directly from JSBM editors and a pathway to publication in the special collection, subject to JSBM’s standard peer review process. Overview The economic reforms initiated in 1978 fundamentally altered the trajectory of private enterprise in China. By loosening restrictions on private ownership and enabling market-oriented activity, the reform era created conditions under which family businesses could emerge, survive, and ultimately become one of the defining organizational forms shaping China’s economy (Jinglian & Shitao, 2014; Ross, 2023). Over the decades that followed, many of these firms evolved from founder-led ventures into large and influential enterprises that now occupy central positions within domestic and global markets. Yet the historical conditions that enabled the rise of Chinese family firms also create a unique contemporary challenge (Hepburn et al., 2023). As we approach the 50-year anniversary of Reform and Opening, many founder generations are approaching or actively navigating succession. As leadership transfers unfold, questions once centered on founding, growth, and legitimacy are increasingly giving way to questions of continuity,",
@@ -63612,6 +63557,33 @@
     "image_alt": "Sex Differences in Alzheimer’s Disease: Insights from Wearable and Digital Technologies",
     "first_seen": "2026-10-28",
     "publisher": "Frontiers",
+    "status": "open"
+  },
+  {
+    "id": "apa-cfp-54242f59bf",
+    "title": "Special issue on the identity of clinical psychology",
+    "summary": null,
+    "journal": "Professional Psychology: Research and Practice ®",
+    "journals": [
+      "Professional Psychology: Research and Practice ®"
+    ],
+    "domains": [
+      "psychology"
+    ],
+    "topics": [
+      "clinical",
+      "psychology",
+      "Identity",
+      "Clinical Psychology"
+    ],
+    "collection_type": "special_issue",
+    "deadline": "2027-05-15",
+    "deadline_status": "listed",
+    "url": "https://apa.org/pubs/journals/pro/identity-clinical-psychology",
+    "image_url": null,
+    "image_alt": null,
+    "first_seen": "2026-11-03",
+    "publisher": "APA",
     "status": "open"
   },
   {
@@ -69568,6 +69540,34 @@
     "image_alt": null,
     "first_seen": "2026-10-29",
     "publisher": "Frontiers",
+    "status": "open"
+  },
+  {
+    "id": "apa-cfp-25aafd5b5e",
+    "title": "Advancing the impact of implementation science in school psychology: Reflections and future directions",
+    "summary": null,
+    "journal": "School Psychology",
+    "journals": [
+      "School Psychology"
+    ],
+    "domains": [
+      "psychology"
+    ],
+    "topics": [
+      "psychology",
+      "future directions",
+      "Implementation Science",
+      "school",
+      "Implementation"
+    ],
+    "collection_type": "special_issue",
+    "deadline": "2027-06-01",
+    "deadline_status": "listed",
+    "url": "https://apa.org/pubs/journals/spq/implementation-science-school-psychology",
+    "image_url": null,
+    "image_alt": null,
+    "first_seen": "2026-08-27",
+    "publisher": "APA",
     "status": "open"
   },
   {
