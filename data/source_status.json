@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-08T07:40:45Z",
+  "checked_at": "2026-12-09T05:42:33Z",
   "sources": {
     "nature-psychology": {
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 630,
-      "pages": 63,
+      "parsed": 631,
+      "pages": 64,
       "error": null
     },
     "nature-comms-psychology": {
@@ -49,220 +49,226 @@
       "pages": 146,
       "error": null,
       "deadline_enrichment": {
-        "checked_at": "2026-12-08T07:27:30Z",
-        "target_count": 400,
-        "attempted": 400,
-        "unavailable": 11,
+        "checked_at": "2026-12-09T06:12:20Z",
+        "target_count": 132,
+        "attempted": 132,
+        "unavailable": 34,
         "errors": {
           "frontiers-psychology-a866dee1b1": {
             "url": "https://frontiersin.org/research-topics/77027/ai-and-the-future-of-well-being-navigating-the-promise-and-perils-of-positive-psychology",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-08T07:38:39Z"
+            "checked_at": "2026-12-09T06:15:56Z"
           },
           "frontiers-25cdcb330a": {
             "url": "https://frontiersin.org/research-topics/73981/mental-health-and-suicide-prevention-in-sensory-impairment-populations-volume-ii",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-08T07:38:40Z"
+            "checked_at": "2026-12-09T06:15:57Z"
           },
           "frontiers-26749dbc9f": {
             "url": "https://frontiersin.org/research-topics/79710/towards-inclusive-education-with-interactive-ai-and-social-robotics",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-08T07:38:41Z"
+            "checked_at": "2026-12-09T06:15:58Z"
           },
           "frontiers-3da580dc8f": {
             "url": "https://frontiersin.org/research-topics/72145/bio-inspired-robots-at-the-air-water-interface",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-08T07:38:42Z"
+            "checked_at": "2026-12-09T06:16:00Z"
           },
           "frontiers-7844762ae0": {
             "url": "https://frontiersin.org/research-topics/82861/epigenetic-immune-regulations-in-neurological-disorders",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-08T07:38:43Z"
+            "checked_at": "2026-12-09T06:16:01Z"
           },
           "frontiers-98eb7c82b6": {
             "url": "https://frontiersin.org/research-topics/77534/lipid-metabolism-and-transport-in-neuronal-and-glial-cell-function-and-dysfunction",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:29Z"
+            "checked_at": "2026-12-09T06:15:14Z"
           },
           "frontiers-ed8601a844": {
             "url": "https://frontiersin.org/research-topics/80992/new-insights-into-mitochondria-induced-neuroimmune-disorderfrom-mechanisms-to-phenotypes",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:30Z"
+            "checked_at": "2026-12-09T06:15:20Z"
           },
           "frontiers-f1ead1ca94": {
             "url": "https://frontiersin.org/research-topics/76957/aging-estrogen-nutrition-and-neuroinflammation-in-womens-cognitive-decline-and-neurodegeneration",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:31Z"
+            "checked_at": "2026-12-09T06:15:21Z"
           },
           "frontiers-f903b1c68e": {
             "url": "https://frontiersin.org/research-topics/85460/human-performance-in-the-age-of-ai-neurocognitive-mechanisms-of-learning-decision-making-and-adaptive-human-ai-collaboration",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:36Z"
+            "checked_at": "2026-12-09T06:15:27Z"
           },
           "frontiers-5cc415dba4": {
             "url": "https://frontiersin.org/research-topics/80266/generative-models-of-neural-activity-using-ai-to-simulate-interpret-and-predict-brain-dynamics",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:41Z"
+            "checked_at": "2026-12-09T06:15:33Z"
           },
           "frontiers-fad16ffe44": {
             "url": "https://frontiersin.org/research-topics/80005/multiscale-neural-mechanisms-mediating-multisensory-integration",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:32Z"
+            "checked_at": "2026-12-09T06:15:22Z"
           },
           "frontiers-0189682481": {
             "url": "https://frontiersin.org/research-topics/72354/impacts-of-substance-useexposure-on-early-brain-volume-ii",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:40Z"
+            "checked_at": "2026-12-09T06:15:32Z"
           },
           "frontiers-8c62ea1355": {
             "url": "https://frontiersin.org/research-topics/77907/energy-efficient-neural-computation",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:39Z"
+            "checked_at": "2026-12-09T06:15:30Z"
           },
           "frontiers-3350a335d7": {
             "url": "https://frontiersin.org/research-topics/78488/advances-in-cell-rejuvenation-and-cell-reprogramming-for-cellular-regeneration",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:37Z"
+            "checked_at": "2026-12-09T06:15:28Z"
           },
           "frontiers-9a7e721f53": {
             "url": "https://frontiersin.org/research-topics/78091/neuromorphic-and-deep-learning-paradigms-for-neural-data-interpretation-and-computational-neuroscience---volume-ii",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:38Z"
+            "checked_at": "2026-12-09T06:15:29Z"
           },
           "frontiers-01c7c35f6d": {
             "url": "https://frontiersin.org/research-topics/76220/robotics-machine-learning-for-understanding-neural-networks",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:33Z"
+            "checked_at": "2026-12-09T06:15:24Z"
           },
           "frontiers-824e2ef977": {
             "url": "https://frontiersin.org/research-topics/70782/enhancing-robotic-dexterity-through-advanced-learning-and-multimodal-perception",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:34Z"
+            "checked_at": "2026-12-09T06:15:25Z"
           },
           "frontiers-85c6bd41ad": {
             "url": "https://frontiersin.org/research-topics/76133/neurobiology-of-external-and-internal-sensory-integration-from-pain-and-temperature-to-hormonal-and-digestive-signals",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:35Z"
+            "checked_at": "2026-12-09T06:15:26Z"
           },
           "frontiers-e0a6750f25": {
             "url": "https://frontiersin.org/research-topics/81373/lasting-impact-of-psychiatric-rehabilitation-on-system-wide-outcomes",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:42Z"
+            "checked_at": "2026-12-09T06:15:34Z"
           },
           "frontiers-7db6bc80de": {
             "url": "https://frontiersin.org/research-topics/85765/cognitive-diversity-and-interaction-costs-in-digital-environments",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-08T07:38:34Z"
+            "checked_at": "2026-12-09T06:15:46Z"
           },
           "frontiers-bb396475bd": {
             "url": "https://frontiersin.org/research-topics/65724/outcomes-of-hybridization-from-genes-to-ecosystem-changes",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-08T07:38:35Z"
+            "checked_at": "2026-12-09T06:15:48Z"
           },
           "frontiers-bd5b2aed6c": {
             "url": "https://frontiersin.org/research-topics/76757/neurobiology-of-emotion-in-depression-from-molecular-mechanisms-to-social-affective-dynamics",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-08T07:38:37Z"
+            "checked_at": "2026-12-09T06:15:54Z"
           },
           "frontiers-f86ec968e4": {
             "url": "https://frontiersin.org/research-topics/74752/advances-in-brain-pet-imaging-for-quantification-of-physiological-processes",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-08T07:38:38Z"
+            "checked_at": "2026-12-09T06:15:55Z"
           },
           "frontiers-e5ff4f1191": {
             "url": "https://frontiersin.org/research-topics/70667/exploring-neuroprotective-mechanisms-from-molecular-pathways-to-translational-strategies",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:43Z"
+            "checked_at": "2026-12-09T06:15:35Z"
           },
           "frontiers-bcfa70e2f2": {
             "url": "https://frontiersin.org/research-topics/87987/victimization-in-sexual-and-reproductive-health-violence-coercion-discrimination-and-stigma---volume-ii",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-08T07:38:33Z"
+            "checked_at": "2026-12-09T06:15:45Z"
           },
           "frontiers-78f19c5106": {
             "url": "https://frontiersin.org/research-topics/75760/deep-learning-for-high-dimensional-sense-non-linear-signal-processing-and-intelligent-diagnosis-vol-iii",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:44Z"
+            "checked_at": "2026-12-09T06:15:36Z"
           },
           "frontiers-d501e25e30": {
             "url": "https://frontiersin.org/research-topics/80479/ai-enabled-image-restoration-and-reconstruction-methods-for-neuroscience-imaging",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:45Z"
+            "checked_at": "2026-12-09T06:15:37Z"
           },
           "frontiers-e4d30fb5a3": {
             "url": "https://frontiersin.org/research-topics/85932/navigating-identity-today-developmental-and-sociocultural-dimensions-of-gender-dysphoria-in-adolescents-and-young-adults",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-05T03:14:49Z"
+            "checked_at": "2026-12-09T06:15:38Z"
           },
           "frontiers-psychology-90b046ae35": {
             "url": "https://frontiersin.org/research-topics/64902/sugar-addiction-in-human-and-non-human-models",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-07T03:03:20Z"
+            "checked_at": "2026-12-09T06:15:43Z"
           },
           "frontiers-1f500e5c7c": {
             "url": "https://frontiersin.org/research-topics/65351/functional-interactions-between-hippocampal-sharp-wave-ripple-and-cerebellar-purkinje-cell-activity",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-07T03:03:17Z"
+            "checked_at": "2026-12-09T06:15:39Z"
           },
           "frontiers-3b5f9d1bcf": {
             "url": "https://frontiersin.org/research-topics/73342/women-in-psychiatry-2025-neurostimulation",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-07T03:03:18Z"
+            "checked_at": "2026-12-09T06:15:41Z"
           },
           "frontiers-9b505790d1": {
             "url": "https://frontiersin.org/research-topics/69497/ecophysiological-traits-underlying-the-adaptive-responses-of-algae-and-cyanobacteria-toward-emerging-contaminants",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-07T03:03:19Z"
+            "checked_at": "2026-12-09T06:15:42Z"
           },
           "frontiers-e59e8ccacd": {
             "url": "https://frontiersin.org/research-topics/76598/from-bench-to-bedside-inflammation-in-neurovascular-disorders-and-stroke-volume-ii",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-08T07:38:02Z"
+            "checked_at": "2026-12-09T06:15:44Z"
+          },
+          "frontiers-388c21113f": {
+            "url": "https://frontiersin.org/research-topics/89547/decision-making-in-animal-population-management-evidence-context-and-values-across-species",
+            "error": "http 404",
+            "http_status": 404,
+            "checked_at": "2026-12-09T06:14:50Z"
           }
         },
-        "checked": 389,
-        "listed": 264,
-        "with_deadline": 264,
-        "not_listed": 46,
-        "failed": 11,
+        "checked": 98,
+        "listed": 91,
+        "with_deadline": 91,
+        "not_listed": 1,
+        "failed": 34,
         "rate_limited": 0,
-        "parse_errors": 79,
+        "parse_errors": 6,
         "forbidden": 0,
-        "remaining": 33,
-        "metadata_updated": 223
+        "remaining": 34,
+        "metadata_updated": 55
       }
     },
     "frontiers-robotics-ai": {
@@ -365,7 +371,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 367,
+      "parsed": 368,
       "pages": 16,
       "error": null
     },
@@ -411,14 +417,8 @@
     },
     "sciencedirect-cfp": {
       "enabled": false,
-      "ok": true,
-      "http_status": null,
-      "parsed": 2758,
-      "pages": 1,
-      "error": null,
-      "ingest": "listing-html/sciencedirect-cfp.html",
-      "dropped_unclassified": 2707,
-      "skipped_closed": 9
+      "skipped": "disabled",
+      "reason": "GitHub Actions GET returns 403 and robots.txt is itself a wall page. Do not GET this listing from Actions. Ingest a rendered browse page with the listing-ingest workflow or --ingest-html. Do not crawl special-issue detail pages. Keep cards whose journal is on the watched-journal allowlist."
     },
     "springer-bmc-psychology": {
       "enabled": true,
@@ -464,7 +464,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 22,
+      "parsed": 23,
       "pages": 1,
       "error": null
     },
@@ -598,13 +598,8 @@
     },
     "apa-cfp": {
       "enabled": false,
-      "ok": true,
-      "http_status": null,
-      "parsed": 58,
-      "pages": 1,
-      "error": null,
-      "ingest": "listing-html/apa-cfp.html",
-      "skipped_closed": 19
+      "skipped": "disabled",
+      "reason": "GitHub Actions GET returns Incapsula. The listing-ingest workflow tries this one listing page weekly; if the wall remains, it records status and skips. A rendered snapshot can be ingested with --ingest-html."
     },
     "royal-society-rsos": {
       "enabled": false,
@@ -701,13 +696,8 @@
     },
     "josa-a-features": {
       "enabled": false,
-      "ok": true,
-      "http_status": null,
-      "parsed": 1,
-      "pages": 1,
-      "error": null,
-      "ingest": "listing-html/josa-a-features.html",
-      "skipped_closed": 1
+      "skipped": "disabled",
+      "reason": "Optica feature listing is often a bot wall from datacenter IPs. listing-ingest tries headed Chrome."
     },
     "wiley-bjp": {
       "enabled": false,
@@ -772,7 +762,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 7,
+      "parsed": 6,
       "pages": 1,
       "error": null
     },
@@ -780,7 +770,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 6,
+      "parsed": 7,
       "pages": 1,
       "error": null
     },
@@ -1005,238 +995,244 @@
       "error": null
     }
   },
+  "failed_sources": [
+    {
+      "key": "taylor-francis-special-issues",
+      "http_status": 404,
+      "error": "http 404"
+    }
+  ],
+  "tolerated_failures": [
+    {
+      "key": "plos-collections",
+      "http_status": 403,
+      "error": "http 403"
+    }
+  ],
+  "degraded": true,
   "frontiers_detail": {
     "publisher": "Frontiers",
     "deadline_enrichment": {
-      "checked_at": "2026-12-08T07:27:30Z",
-      "target_count": 400,
-      "attempted": 400,
-      "unavailable": 11,
+      "checked_at": "2026-12-09T06:12:20Z",
+      "target_count": 132,
+      "attempted": 132,
+      "unavailable": 34,
       "errors": {
         "frontiers-psychology-a866dee1b1": {
           "url": "https://frontiersin.org/research-topics/77027/ai-and-the-future-of-well-being-navigating-the-promise-and-perils-of-positive-psychology",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-08T07:38:39Z"
+          "checked_at": "2026-12-09T06:15:56Z"
         },
         "frontiers-25cdcb330a": {
           "url": "https://frontiersin.org/research-topics/73981/mental-health-and-suicide-prevention-in-sensory-impairment-populations-volume-ii",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-08T07:38:40Z"
+          "checked_at": "2026-12-09T06:15:57Z"
         },
         "frontiers-26749dbc9f": {
           "url": "https://frontiersin.org/research-topics/79710/towards-inclusive-education-with-interactive-ai-and-social-robotics",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-08T07:38:41Z"
+          "checked_at": "2026-12-09T06:15:58Z"
         },
         "frontiers-3da580dc8f": {
           "url": "https://frontiersin.org/research-topics/72145/bio-inspired-robots-at-the-air-water-interface",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-08T07:38:42Z"
+          "checked_at": "2026-12-09T06:16:00Z"
         },
         "frontiers-7844762ae0": {
           "url": "https://frontiersin.org/research-topics/82861/epigenetic-immune-regulations-in-neurological-disorders",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-08T07:38:43Z"
+          "checked_at": "2026-12-09T06:16:01Z"
         },
         "frontiers-98eb7c82b6": {
           "url": "https://frontiersin.org/research-topics/77534/lipid-metabolism-and-transport-in-neuronal-and-glial-cell-function-and-dysfunction",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:29Z"
+          "checked_at": "2026-12-09T06:15:14Z"
         },
         "frontiers-ed8601a844": {
           "url": "https://frontiersin.org/research-topics/80992/new-insights-into-mitochondria-induced-neuroimmune-disorderfrom-mechanisms-to-phenotypes",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:30Z"
+          "checked_at": "2026-12-09T06:15:20Z"
         },
         "frontiers-f1ead1ca94": {
           "url": "https://frontiersin.org/research-topics/76957/aging-estrogen-nutrition-and-neuroinflammation-in-womens-cognitive-decline-and-neurodegeneration",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:31Z"
+          "checked_at": "2026-12-09T06:15:21Z"
         },
         "frontiers-f903b1c68e": {
           "url": "https://frontiersin.org/research-topics/85460/human-performance-in-the-age-of-ai-neurocognitive-mechanisms-of-learning-decision-making-and-adaptive-human-ai-collaboration",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:36Z"
+          "checked_at": "2026-12-09T06:15:27Z"
         },
         "frontiers-5cc415dba4": {
           "url": "https://frontiersin.org/research-topics/80266/generative-models-of-neural-activity-using-ai-to-simulate-interpret-and-predict-brain-dynamics",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:41Z"
+          "checked_at": "2026-12-09T06:15:33Z"
         },
         "frontiers-fad16ffe44": {
           "url": "https://frontiersin.org/research-topics/80005/multiscale-neural-mechanisms-mediating-multisensory-integration",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:32Z"
+          "checked_at": "2026-12-09T06:15:22Z"
         },
         "frontiers-0189682481": {
           "url": "https://frontiersin.org/research-topics/72354/impacts-of-substance-useexposure-on-early-brain-volume-ii",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:40Z"
+          "checked_at": "2026-12-09T06:15:32Z"
         },
         "frontiers-8c62ea1355": {
           "url": "https://frontiersin.org/research-topics/77907/energy-efficient-neural-computation",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:39Z"
+          "checked_at": "2026-12-09T06:15:30Z"
         },
         "frontiers-3350a335d7": {
           "url": "https://frontiersin.org/research-topics/78488/advances-in-cell-rejuvenation-and-cell-reprogramming-for-cellular-regeneration",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:37Z"
+          "checked_at": "2026-12-09T06:15:28Z"
         },
         "frontiers-9a7e721f53": {
           "url": "https://frontiersin.org/research-topics/78091/neuromorphic-and-deep-learning-paradigms-for-neural-data-interpretation-and-computational-neuroscience---volume-ii",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:38Z"
+          "checked_at": "2026-12-09T06:15:29Z"
         },
         "frontiers-01c7c35f6d": {
           "url": "https://frontiersin.org/research-topics/76220/robotics-machine-learning-for-understanding-neural-networks",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:33Z"
+          "checked_at": "2026-12-09T06:15:24Z"
         },
         "frontiers-824e2ef977": {
           "url": "https://frontiersin.org/research-topics/70782/enhancing-robotic-dexterity-through-advanced-learning-and-multimodal-perception",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:34Z"
+          "checked_at": "2026-12-09T06:15:25Z"
         },
         "frontiers-85c6bd41ad": {
           "url": "https://frontiersin.org/research-topics/76133/neurobiology-of-external-and-internal-sensory-integration-from-pain-and-temperature-to-hormonal-and-digestive-signals",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:35Z"
+          "checked_at": "2026-12-09T06:15:26Z"
         },
         "frontiers-e0a6750f25": {
           "url": "https://frontiersin.org/research-topics/81373/lasting-impact-of-psychiatric-rehabilitation-on-system-wide-outcomes",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:42Z"
+          "checked_at": "2026-12-09T06:15:34Z"
         },
         "frontiers-7db6bc80de": {
           "url": "https://frontiersin.org/research-topics/85765/cognitive-diversity-and-interaction-costs-in-digital-environments",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-08T07:38:34Z"
+          "checked_at": "2026-12-09T06:15:46Z"
         },
         "frontiers-bb396475bd": {
           "url": "https://frontiersin.org/research-topics/65724/outcomes-of-hybridization-from-genes-to-ecosystem-changes",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-08T07:38:35Z"
+          "checked_at": "2026-12-09T06:15:48Z"
         },
         "frontiers-bd5b2aed6c": {
           "url": "https://frontiersin.org/research-topics/76757/neurobiology-of-emotion-in-depression-from-molecular-mechanisms-to-social-affective-dynamics",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-08T07:38:37Z"
+          "checked_at": "2026-12-09T06:15:54Z"
         },
         "frontiers-f86ec968e4": {
           "url": "https://frontiersin.org/research-topics/74752/advances-in-brain-pet-imaging-for-quantification-of-physiological-processes",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-08T07:38:38Z"
+          "checked_at": "2026-12-09T06:15:55Z"
         },
         "frontiers-e5ff4f1191": {
           "url": "https://frontiersin.org/research-topics/70667/exploring-neuroprotective-mechanisms-from-molecular-pathways-to-translational-strategies",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:43Z"
+          "checked_at": "2026-12-09T06:15:35Z"
         },
         "frontiers-bcfa70e2f2": {
           "url": "https://frontiersin.org/research-topics/87987/victimization-in-sexual-and-reproductive-health-violence-coercion-discrimination-and-stigma---volume-ii",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-08T07:38:33Z"
+          "checked_at": "2026-12-09T06:15:45Z"
         },
         "frontiers-78f19c5106": {
           "url": "https://frontiersin.org/research-topics/75760/deep-learning-for-high-dimensional-sense-non-linear-signal-processing-and-intelligent-diagnosis-vol-iii",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:44Z"
+          "checked_at": "2026-12-09T06:15:36Z"
         },
         "frontiers-d501e25e30": {
           "url": "https://frontiersin.org/research-topics/80479/ai-enabled-image-restoration-and-reconstruction-methods-for-neuroscience-imaging",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:45Z"
+          "checked_at": "2026-12-09T06:15:37Z"
         },
         "frontiers-e4d30fb5a3": {
           "url": "https://frontiersin.org/research-topics/85932/navigating-identity-today-developmental-and-sociocultural-dimensions-of-gender-dysphoria-in-adolescents-and-young-adults",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-05T03:14:49Z"
+          "checked_at": "2026-12-09T06:15:38Z"
         },
         "frontiers-psychology-90b046ae35": {
           "url": "https://frontiersin.org/research-topics/64902/sugar-addiction-in-human-and-non-human-models",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-07T03:03:20Z"
+          "checked_at": "2026-12-09T06:15:43Z"
         },
         "frontiers-1f500e5c7c": {
           "url": "https://frontiersin.org/research-topics/65351/functional-interactions-between-hippocampal-sharp-wave-ripple-and-cerebellar-purkinje-cell-activity",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-07T03:03:17Z"
+          "checked_at": "2026-12-09T06:15:39Z"
         },
         "frontiers-3b5f9d1bcf": {
           "url": "https://frontiersin.org/research-topics/73342/women-in-psychiatry-2025-neurostimulation",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-07T03:03:18Z"
+          "checked_at": "2026-12-09T06:15:41Z"
         },
         "frontiers-9b505790d1": {
           "url": "https://frontiersin.org/research-topics/69497/ecophysiological-traits-underlying-the-adaptive-responses-of-algae-and-cyanobacteria-toward-emerging-contaminants",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-07T03:03:19Z"
+          "checked_at": "2026-12-09T06:15:42Z"
         },
         "frontiers-e59e8ccacd": {
           "url": "https://frontiersin.org/research-topics/76598/from-bench-to-bedside-inflammation-in-neurovascular-disorders-and-stroke-volume-ii",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-08T07:38:02Z"
+          "checked_at": "2026-12-09T06:15:44Z"
+        },
+        "frontiers-388c21113f": {
+          "url": "https://frontiersin.org/research-topics/89547/decision-making-in-animal-population-management-evidence-context-and-values-across-species",
+          "error": "http 404",
+          "http_status": 404,
+          "checked_at": "2026-12-09T06:14:50Z"
         }
       },
-      "checked": 389,
-      "listed": 264,
-      "with_deadline": 264,
-      "not_listed": 46,
-      "failed": 11,
+      "checked": 98,
+      "listed": 91,
+      "with_deadline": 91,
+      "not_listed": 1,
+      "failed": 34,
       "rate_limited": 0,
-      "parse_errors": 79,
+      "parse_errors": 6,
       "forbidden": 0,
-      "remaining": 33,
-      "metadata_updated": 223
+      "remaining": 34,
+      "metadata_updated": 55
     }
-  },
-  "collection_deadline_checks": {
-    "checked_at": "2026-12-08T07:39:15.095668+00:00",
-    "attempted": 0,
-    "checked": 0,
-    "updated": 0,
-    "listed": 0,
-    "not_listed": 0,
-    "closed": 0,
-    "unknown": 0,
-    "errors": {},
-    "remaining": 0
-  },
-  "failed_sources": [],
-  "tolerated_failures": [],
-  "degraded": false
+  }
 }
