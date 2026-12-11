@@ -1258,5 +1258,17 @@
       "remaining": 439,
       "metadata_updated": 235
     }
+  },
+  "collection_deadline_checks": {
+    "checked_at": "2026-12-11T11:25:22.917742+00:00",
+    "attempted": 0,
+    "checked": 0,
+    "updated": 0,
+    "listed": 0,
+    "not_listed": 0,
+    "closed": 0,
+    "unknown": 0,
+    "errors": {},
+    "remaining": 0
   }
 }
