@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-12T11:03:57Z",
+  "checked_at": "2026-12-13T09:06:09Z",
   "sources": {
     "nature-psychology": {
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 627,
+      "parsed": 623,
       "pages": 63,
       "error": null
     },
@@ -49,7 +49,7 @@
       "pages": 146,
       "error": null,
       "deadline_enrichment": {
-        "checked_at": "2026-12-12T11:24:38Z",
+        "checked_at": "2026-12-13T09:23:26Z",
         "target_count": 400,
         "attempted": 400,
         "unavailable": 0,
@@ -272,15 +272,15 @@
           }
         },
         "checked": 400,
-        "listed": 324,
-        "with_deadline": 324,
+        "listed": 340,
+        "with_deadline": 340,
         "not_listed": 0,
         "failed": 0,
         "rate_limited": 0,
-        "parse_errors": 76,
+        "parse_errors": 60,
         "forbidden": 0,
-        "remaining": 49,
-        "metadata_updated": 248
+        "remaining": 50,
+        "metadata_updated": 218
       }
     },
     "frontiers-robotics-ai": {
@@ -413,19 +413,19 @@
     },
     "frontiers-ecology-evolution": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 5,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 856,
+      "pages": 36,
+      "error": null
     },
     "frontiers-veterinary-science": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 1,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 952,
+      "pages": 40,
+      "error": null
     },
     "sciencedirect-cfp": {
       "enabled": false,
@@ -1009,16 +1009,6 @@
   },
   "failed_sources": [
     {
-      "key": "frontiers-ecology-evolution",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "frontiers-veterinary-science",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
       "key": "taylor-francis-special-issues",
       "http_status": 404,
       "error": "http 404"
@@ -1031,11 +1021,11 @@
       "error": "http 403"
     }
   ],
-  "degraded": false,
+  "degraded": true,
   "frontiers_detail": {
     "publisher": "Frontiers",
     "deadline_enrichment": {
-      "checked_at": "2026-12-12T11:24:38Z",
+      "checked_at": "2026-12-13T09:23:26Z",
       "target_count": 400,
       "attempted": 400,
       "unavailable": 0,
@@ -1258,27 +1248,15 @@
         }
       },
       "checked": 400,
-      "listed": 324,
-      "with_deadline": 324,
+      "listed": 340,
+      "with_deadline": 340,
       "not_listed": 0,
       "failed": 0,
       "rate_limited": 0,
-      "parse_errors": 76,
+      "parse_errors": 60,
       "forbidden": 0,
-      "remaining": 49,
-      "metadata_updated": 248
+      "remaining": 50,
+      "metadata_updated": 218
     }
-  },
-  "collection_deadline_checks": {
-    "checked_at": "2026-12-12T11:34:30.425745+00:00",
-    "attempted": 0,
-    "checked": 0,
-    "updated": 0,
-    "listed": 0,
-    "not_listed": 0,
-    "closed": 0,
-    "unknown": 0,
-    "errors": {},
-    "remaining": 0
   }
 }
