@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-13T09:06:09Z",
+  "checked_at": "2026-12-14T09:30:41Z",
   "sources": {
     "nature-psychology": {
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 623,
+      "parsed": 621,
       "pages": 63,
       "error": null
     },
@@ -43,13 +43,13 @@
     },
     "frontiers-psychology": {
       "enabled": true,
-      "ok": true,
+      "ok": false,
       "http_status": 200,
-      "parsed": 3494,
+      "parsed": 0,
       "pages": 146,
-      "error": null,
+      "error": "incomplete listing: parsed 3490 of 3494",
       "deadline_enrichment": {
-        "checked_at": "2026-12-13T09:23:26Z",
+        "checked_at": "2026-12-14T09:52:35Z",
         "target_count": 400,
         "attempted": 400,
         "unavailable": 0,
@@ -272,22 +272,22 @@
           }
         },
         "checked": 400,
-        "listed": 340,
-        "with_deadline": 340,
+        "listed": 394,
+        "with_deadline": 394,
         "not_listed": 0,
         "failed": 0,
         "rate_limited": 0,
-        "parse_errors": 60,
+        "parse_errors": 6,
         "forbidden": 0,
-        "remaining": 50,
-        "metadata_updated": 218
+        "remaining": 49,
+        "metadata_updated": 222
       }
     },
     "frontiers-robotics-ai": {
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 406,
+      "parsed": 407,
       "pages": 17,
       "error": null
     },
@@ -295,7 +295,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 1098,
+      "parsed": 1099,
       "pages": 46,
       "error": null
     },
@@ -303,7 +303,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 1978,
+      "parsed": 1976,
       "pages": 83,
       "error": null
     },
@@ -415,7 +415,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 856,
+      "parsed": 857,
       "pages": 36,
       "error": null
     },
@@ -646,7 +646,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 4,
+      "parsed": 3,
       "pages": 1,
       "error": null
     },
@@ -1009,6 +1009,11 @@
   },
   "failed_sources": [
     {
+      "key": "frontiers-psychology",
+      "http_status": 200,
+      "error": "incomplete listing: parsed 3490 of 3494"
+    },
+    {
       "key": "taylor-francis-special-issues",
       "http_status": 404,
       "error": "http 404"
@@ -1021,11 +1026,11 @@
       "error": "http 403"
     }
   ],
-  "degraded": true,
+  "degraded": false,
   "frontiers_detail": {
     "publisher": "Frontiers",
     "deadline_enrichment": {
-      "checked_at": "2026-12-13T09:23:26Z",
+      "checked_at": "2026-12-14T09:52:35Z",
       "target_count": 400,
       "attempted": 400,
       "unavailable": 0,
@@ -1248,27 +1253,15 @@
         }
       },
       "checked": 400,
-      "listed": 340,
-      "with_deadline": 340,
+      "listed": 394,
+      "with_deadline": 394,
       "not_listed": 0,
       "failed": 0,
       "rate_limited": 0,
-      "parse_errors": 60,
+      "parse_errors": 6,
       "forbidden": 0,
-      "remaining": 50,
-      "metadata_updated": 218
+      "remaining": 49,
+      "metadata_updated": 222
     }
-  },
-  "collection_deadline_checks": {
-    "checked_at": "2026-12-13T09:32:33.839322+00:00",
-    "attempted": 18,
-    "checked": 18,
-    "updated": 1,
-    "listed": 0,
-    "not_listed": 18,
-    "closed": 0,
-    "unknown": 17,
-    "errors": {},
-    "remaining": 0
   }
 }
