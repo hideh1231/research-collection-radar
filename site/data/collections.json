@@ -25704,6 +25704,30 @@
     "status": "open"
   },
   {
+    "id": "sciencedirect-cfp-e957846e91",
+    "title": "Special Issue on Design, Motion Planning, and Control of Morphology-Rich Bio-Inspired Systems",
+    "summary": null,
+    "journal": "Biomimetic Intelligence and Robotics",
+    "journals": [
+      "Biomimetic Intelligence and Robotics"
+    ],
+    "domains": [
+      "robotics"
+    ],
+    "topics": [
+      "control"
+    ],
+    "collection_type": "special_issue",
+    "deadline": "2027-01-31",
+    "deadline_status": "listed",
+    "url": "https://sciencedirect.com/special-issue/331531/special-issue-on-design-motion-planning-and-control-of-morphology-rich-bio-inspired-systems",
+    "image_url": null,
+    "image_alt": null,
+    "first_seen": "2026-08-27",
+    "publisher": "Elsevier",
+    "status": "open"
+  },
+  {
     "id": "frontiers-f8ac9d0f99",
     "title": "Stress in the work of educators – Intercultural perspectives",
     "summary": "The well-being of educators has become a central concern in educational systems worldwide. Yet, while burnout, anxiety, and emotional exhaustion are increasingly acknowledged, the ways in which these phenomena are experienced, interpreted, and managed are shaped by contexts, norms, and subjectivities. This Research Topic invites contributions that move beyond surface-level comparisons of stress prevalence across nations. We seek scholarship that interrogates the very categories we use such as ‘stress’, ‘resilience’, ‘well-being’ and ‘support’ and asks how these concepts acquire meaning in different educational environments.",
@@ -36504,30 +36528,6 @@
     "image_alt": "Sleep Quality and Architecture, Cognition, and Hormone Signaling in Endocrine Disorders",
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "sciencedirect-cfp-e957846e91",
-    "title": "Special Issue on Design, Motion Planning, and Control of Morphology-Rich Bio-Inspired Systems",
-    "summary": null,
-    "journal": "Biomimetic Intelligence and Robotics",
-    "journals": [
-      "Biomimetic Intelligence and Robotics"
-    ],
-    "domains": [
-      "robotics"
-    ],
-    "topics": [
-      "control"
-    ],
-    "collection_type": "special_issue",
-    "deadline": "2027-02-28",
-    "deadline_status": "listed",
-    "url": "https://sciencedirect.com/special-issue/331531/special-issue-on-design-motion-planning-and-control-of-morphology-rich-bio-inspired-systems",
-    "image_url": null,
-    "image_alt": null,
-    "first_seen": "2026-08-27",
-    "publisher": "Elsevier",
     "status": "open"
   },
   {
@@ -83888,6 +83888,28 @@
     "image_alt": "Emotional Intelligence in Educational Contexts: Psychological Processes, Individual Differences, and Well-Being",
     "first_seen": "2026-12-12",
     "publisher": "Frontiers",
+    "status": "open"
+  },
+  {
+    "id": "sciencedirect-cfp-47fed340c1",
+    "title": "Annual reviews 2027",
+    "summary": null,
+    "journal": "Hearing Research",
+    "journals": [
+      "Hearing Research"
+    ],
+    "domains": [],
+    "topics": [
+      "reviews"
+    ],
+    "collection_type": "special_issue",
+    "deadline": "2027-12-31",
+    "deadline_status": "listed",
+    "url": "https://sciencedirect.com/special-issue/339898/annual-reviews-2027",
+    "image_url": null,
+    "image_alt": null,
+    "first_seen": "2026-12-15",
+    "publisher": "Elsevier",
     "status": "open"
   },
   {
