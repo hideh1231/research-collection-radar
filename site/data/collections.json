@@ -1,581 +1,5 @@
 [
   {
-    "id": "frontiers-psychology-5466c3e888",
-    "title": "'Divided or united': Strengthening Social Cohesion for Well-being and Prosperity - Volume II",
-    "summary": "This Research Topic is the second volume of Research Topic \"‘Divided or united’: Strengthening Social Cohesion for Well-being and Prosperity.\" Please, see the first volume here .",
-    "journal": "Frontiers in Psychology",
-    "journals": [
-      "Frontiers in Psychology"
-    ],
-    "domains": [
-      "psychology"
-    ],
-    "topics": [
-      "Social Cohesion",
-      "Community Resilience",
-      "Inclusion",
-      "Integration",
-      "Community Empowerment",
-      "Intervention",
-      "Disaster Preparedness",
-      "social"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/81093/divided-or-united-strengthening-social-cohesion-for-well-being-and-prosperity---volume-ii",
-    "image_url": null,
-    "image_alt": null,
-    "first_seen": "2026-08-26",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-ba6d73b7b4",
-    "title": "Advanced Brain-Machine Interfaces (BMIs) for Neuromusculoskeletal Disorders",
-    "summary": "Neuromusculoskeletal disorders—encompassing conditions such as stroke, spinal cord injury, amyotrophic lateral sclerosis, cerebral palsy, and traumatic limb loss—represent a profound challenge to global health, often resulting in significant and persistent impairment of motor function and sensory feedback. While traditional neurorehabilitation and prosthetic solutions have provided substantial benefits, they frequently fall short of restoring natural, intuitive, and coordinated movement. The convergence of neuroscience, engineering, and clinical medicine has now brought us to a pivotal moment where advanced Brain-Machine Interfaces (BMIs) offer a transformative pathway to bridge this gap.",
-    "journal": "Frontiers in Neuroscience",
-    "journals": [
-      "Frontiers in Neuroscience"
-    ],
-    "domains": [
-      "neuroscience"
-    ],
-    "topics": [
-      "Brain-Machine Interface",
-      "Brain-Computer Interface",
-      "Neuroprosthetics",
-      "Neuromusculoskeletal Disorders",
-      "Neural Decoding",
-      "Sensory Feedback",
-      "Neurorehabilitation",
-      "Robotic Exoskeleton"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/79622/advanced-brain-machine-interfaces-bmis-for-neuromusculoskeletal-disorders",
-    "image_url": null,
-    "image_alt": null,
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "nature-psychology-b752300646",
-    "title": "Advances in embryonic development",
-    "summary": "This collection welcomes original research on the molecular basis of embryonic development.",
-    "journal": "Scientific Reports",
-    "journals": [
-      "Scientific Reports"
-    ],
-    "domains": [],
-    "topics": [
-      "development",
-      "molecular",
-      "Advances"
-    ],
-    "collection_type": "collection",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://nature.com/collections/gbbbgihjih",
-    "image_url": "https://media.springernature.com/lw630/nature-cms/uploads/collections/AEMD_-_Hero_image-7b228bf1196472fbb18a1990f524feaf.jpg",
-    "image_alt": "Advances in embryonic development",
-    "first_seen": "2026-08-29",
-    "publisher": "Nature Portfolio",
-    "status": "open"
-  },
-  {
-    "id": "nature-psychology-1a152930ff",
-    "title": "Aerosol–cloud interactions",
-    "summary": "This Collection welcomes original research focussed on these important interactions with the aim of improving predictive capability of climate and weather modelling.",
-    "journal": "Scientific Reports",
-    "journals": [
-      "Scientific Reports"
-    ],
-    "domains": [],
-    "topics": [
-      "Modelling",
-      "Climate"
-    ],
-    "collection_type": "collection",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://nature.com/collections/fbiaibdhdg",
-    "image_url": "https://media.springernature.com/lw630/nature-cms/uploads/collections/ACIN_-_1200x675-f55033ee95c0b429a0537d468285e452.jpg",
-    "image_alt": "Aerosol–cloud interactions",
-    "first_seen": "2026-08-29",
-    "publisher": "Nature Portfolio",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-10f0815372",
-    "title": "Brain-computer interfaces for monitoring pain, fatigue, chronic disease and everyday well-being",
-    "summary": "Pain, fatigue, and chronic disease represent some of the most prevalent and debilitating challenges in modern healthcare, yet their subjective and fluctuating nature makes them notoriously difficult to objectively assess and monitor. Brain-computer interfaces (BCIs) offer a promising avenue for bridging this gap, enabling the continuous, non-invasive monitoring of neural and physiological correlates associated with these conditions. BCIs have the potential to transform how we understand, manage, and respond to pain, fatigue, and chronic illness in both clinical and everyday settings.",
-    "journal": "Frontiers in Human Neuroscience",
-    "journals": [
-      "Frontiers in Human Neuroscience"
-    ],
-    "domains": [
-      "neuroscience",
-      "psychology"
-    ],
-    "topics": [
-      "Pain",
-      "Fatigue",
-      "Chronic Disease",
-      "BCI",
-      "Brain",
-      "clinical",
-      "challenges",
-      "disease"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/80192/brain-computer-interfaces-for-monitoring-pain-fatigue-chronic-disease-and-everyday-well-being",
-    "image_url": "https://www.frontiersin.org/image/researchtopic/80192",
-    "image_alt": "Brain-computer interfaces for monitoring pain, fatigue, chronic disease and everyday well-being",
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-262114de8e",
-    "title": "Evidence Based Treatments for Autism Spectrum Disorders",
-    "summary": "Treatment for Autism spectrum disorders (ASD) have evolved with the refined definition of ASD, identification of common co-morbidities, availability of ASD measurements and genetic typing. Despite this progress, existing challenges persist regarding the quality and clinical relevance of various interventions. Only two drugs have been FDA approved for ASD, namely Aripiprazole and Risperidone, both of which are prescribed for the management of irritability, which is considered a co-morbidity, lying outside of ASD core symptoms. Likewise, in many other parts of the world, the majority of medications prescribed for individuals with ASD target associated challenges such as irritability, aggression, hyperactivity, anxiety, sleep disturbances, and mood disorders, while the core symptoms of ASD (deficits in social communication and the presence of restricted, repetitive behaviors) remain largely unaddressed by existing pharmacotherapy. Critical appraisal of these treatments is needed, consider",
-    "journal": "Frontiers in Neurology",
-    "journals": [
-      "Frontiers in Neurology",
-      "Frontiers in Pediatrics"
-    ],
-    "domains": [
-      "neuroscience"
-    ],
-    "topics": [
-      "autism",
-      "treatment",
-      "ASD",
-      "drug therapy",
-      "clinical",
-      "challenges",
-      "social",
-      "management"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/78872/evidence-based-treatments-for-autism-spectrum-disorders",
-    "image_url": null,
-    "image_alt": null,
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-3a947d783c",
-    "title": "Fine motor control measurements in neuromotor disorders, Volume II",
-    "summary": "What fine motor control tests can eventually be reduced to practice in the clinician’s office?",
-    "journal": "Frontiers in Human Neuroscience",
-    "journals": [
-      "Frontiers in Human Neuroscience"
-    ],
-    "domains": [
-      "neuroscience",
-      "psychology"
-    ],
-    "topics": [
-      "motor control",
-      "neuromotor development",
-      "stroke",
-      "Control"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/80185/fine-motor-control-measurements-in-neuromotor-disorders-volume-ii",
-    "image_url": "https://www.frontiersin.org/image/researchtopic/80185",
-    "image_alt": "Fine motor control measurements in neuromotor disorders, Volume II",
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-5f44c421c4",
-    "title": "From Sound to Silence: Hearing Loss, Dementia, and the Search for Preventive and Restorative Therapies",
-    "summary": "The global rise in life expectancy has brought with it a dramatic increase in age-related health conditions, particularly those affecting sensory and cognitive function. Among these, hearing loss and dementia are two of the most prevalent and interlinked challenges facing older adults. Recent studies increasingly suggest that hearing loss may not only precede dementia but could act as a modifiable risk factor for its onset and progression. Understanding this connection is crucial for developing early interventions that preserve cognitive health and overall quality of life in aging populations.",
-    "journal": "Frontiers in Neurology",
-    "journals": [
-      "Frontiers in Neurology"
-    ],
-    "domains": [
-      "neuroscience"
-    ],
-    "topics": [
-      "hearing loss",
-      "dementia",
-      "cognitive decline",
-      "aging",
-      "neurodegeneration",
-      "challenges",
-      "cognitive",
-      "Interventions"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/73008/from-sound-to-silence-hearing-loss-dementia-and-the-search-for-preventive-and-restorative-therapies",
-    "image_url": "https://www.frontiersin.org/image/researchtopic/73008",
-    "image_alt": "From Sound to Silence: Hearing Loss, Dementia, and the Search for Preventive and Restorative Therapies",
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-3f703ddc5d",
-    "title": "Harmonious Work Systems: Multilevel Perspectives on Motivation, Participation, and Sustainable Organizational Functioning",
-    "summary": "Across sectors, organizations are navigating profound transformations driven by rapid technological innovation, hybrid and flexible work arrangements, demographic change, and evolving employee expectations. These developments have intensified challenges in aligning individual motives, relational processes, and organizational structures, with important consequences for motivation, participation, and sustainable organizational functioning. In this context, workplace harmony offers a useful systems-oriented lens for understanding how intrapersonal factors (e.g., self-regulation, sense of purpose, motivational orientations), interpersonal dynamics (e.g., trust, recognition, power-sharing), and structural features (e.g., role clarity, autonomy, participation, fairness) interact to support engaged, committed, and constructive involvement at work. Harmony does not imply static consensus or the absence of tension, but rather an ongoing process of alignment in which differences, competing inter",
-    "journal": "Frontiers in Organizational Psychology",
-    "journals": [
-      "Frontiers in Organizational Psychology",
-      "Frontiers in Psychology"
-    ],
-    "domains": [
-      "psychology"
-    ],
-    "topics": [
-      "Workplace harmony",
-      "Employee participation",
-      "Leadership",
-      "work motivation",
-      "employee voice",
-      "job crafting",
-      "psychosocial risks",
-      "work design"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/78356/harmonious-work-systems-multilevel-perspectives-on-motivation-participation-and-sustainable-organizational-functioning",
-    "image_url": "https://www.frontiersin.org/image/researchtopic/78356",
-    "image_alt": "Harmonious Work Systems: Multilevel Perspectives on Motivation, Participation, and Sustainable Organizational Functioning",
-    "first_seen": "2026-10-02",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-e7e8a6ad9a",
-    "title": "Human-Centered AI in Cyber Security, Privacy, and Trust for Critical Infrastructures",
-    "summary": "The intersection of Artificial Intelligence (AI) and human-centered design is reshaping strategies to protect critical infrastructures such as energy grids, transportation networks, healthcare systems, and financial services. With the rapid escalation of sophisticated cyber threats, current approaches often rely on automation and detection systems, but these can be limited by issues related to transparency, explainability, and human oversight. Recent research has demonstrated the benefits of combining AI technologies with human insight to establish resilience, manage privacy, and strengthen trustworthiness. However, the dynamic, high-stakes environments characteristic of critical infrastructures presents unique challenges for achieving effective human-AI collaboration.",
-    "journal": "Frontiers in Computer Science",
-    "journals": [
-      "Frontiers in Computer Science"
-    ],
-    "domains": [
-      "hci"
-    ],
-    "topics": [
-      "Human-centered AI",
-      "Critical infrastructure cybersecurity",
-      "Human-AI collaboration",
-      "Explainable and trustworthy AI",
-      "Privacy-preserving cyber defense",
-      "AI",
-      "Human",
-      "challenges"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/79765/human-centered-ai-in-cyber-security-privacy-and-trust-for-critical-infrastructures",
-    "image_url": null,
-    "image_alt": null,
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-5db454eb8d",
-    "title": "Myotonic Disorders: Myotonic Dystrophies (DM1/DM2) and Non-Dystrophic Myotonias",
-    "summary": "Myotonic Dystrophies, Non-Dystrophic Myotonias, and related Myotonic Syndromes are complex neuromuscular disorders marked by myotonia, progressive or episodic muscle weakness, and variable multisystem involvement. Beyond skeletal muscle symptoms, affected individuals may experience an important disease burden and reduced quality of life. Myotonic dystrophies (DM1 and DM2), the most prevalent adult-onset muscular dystrophies, are particularly characterized by marked phenotypic variability and multisystem involvement, which complicate early diagnosis, risk stratification, and long-term management. Cardiac, respiratory, endocrine, metabolic, gastrointestinal, ophthalmological, and central nervous system (CNS) manifestations — including cognitive and neuropsychiatric symptoms, sleep disturbances, fatigue, apathy, hypersomnolence, and anosognosia — profoundly influence morbidity, mortality, functional independence, and quality of life. Emerging evidence also suggests accelerated neurologica",
-    "journal": "Frontiers in Neurology",
-    "journals": [
-      "Frontiers in Neurology"
-    ],
-    "domains": [
-      "neuroscience"
-    ],
-    "topics": [
-      "myotonic dystrophy",
-      "DM1",
-      "DM2",
-      "non-dystrophic myotonia",
-      "myotonia",
-      "muscle loss",
-      "muscle weakness",
-      "multisystem involvement"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/80473/myotonic-disorders-myotonic-dystrophies-dm1dm2-and-non-dystrophic-myotonias",
-    "image_url": null,
-    "image_alt": null,
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-dd3ecdebf5",
-    "title": "Neural Mechanisms, Computational Models, and Neurorehabilitation in Visual Processing Disorders",
-    "summary": "Vision arises from the sophisticated processing of information along the retinocortical pathway. Disruptions to this neural circuitry, due to developmental anomalies, injury, or disease, lead to diverse visual processing disorders such as amblyopia and cortical visual impairment. Understanding these conditions necessitates a multidisciplinary approach integrating neuroscience, computation, and clinical practice. While advances in neuroimaging and computational modeling have deepened insights into neural mechanisms, and novel interventions like perceptual learning show rehabilitative promise, a significant gap remains in synthesizing these perspectives into a unified framework for diagnosis and treatment. This Research Topic aims to address this integrative challenge.",
-    "journal": "Frontiers in Neuroscience",
-    "journals": [
-      "Frontiers in Neuroscience"
-    ],
-    "domains": [
-      "neuroscience"
-    ],
-    "topics": [
-      "Visual Perception",
-      "Neural Plasticity",
-      "Computational Neuroscience",
-      "Neurorehabilitation",
-      "Visual Cortex",
-      "Amblyopia",
-      "Neuroimaging",
-      "mechanisms"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/77584/neural-mechanisms-computational-models-and-neurorehabilitation-in-visual-processing-disorders",
-    "image_url": null,
-    "image_alt": null,
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-724783ad84",
-    "title": "Neuromelanin and Iron in Parkinson's Disease: Mechanisms, Heterogeneity, Biomarkers, and Progression",
-    "summary": "Understanding the intricate interplay between neuromelanin and iron in the brain is a rapidly evolving area of Parkinson’s disease (PD) research. Parkinson’s disease is characterized by extensive heterogeneity in both clinical presentation and disease progression, a variability that is only partially explained by traditional pathological markers. Recent advances highlight that neuromelanin, a pigmented polymer in dopaminergic neurons, and brain iron content, particularly within the substantia nigra and related brainstem nuclei, may jointly modulate neurodegeneration and underlie the observed clinical diversity. However, despite mounting evidence linking regional differences in neuromelanin and iron with distinct PD subtypes and trajectories, significant gaps remain in comprehending the mechanisms driving these variations, how they interact at the molecular and network levels, and their implications for precision diagnostics.",
-    "journal": "Frontiers in Aging Neuroscience",
-    "journals": [
-      "Frontiers in Aging Neuroscience"
-    ],
-    "domains": [
-      "neuroscience"
-    ],
-    "topics": [
-      "Neuromelanin",
-      "iron deposition",
-      "Parkinson's disease",
-      "substantia nigra",
-      "brainstem nuclei",
-      "disease heterogeneity",
-      "clinical subtypes",
-      "disease progression"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/79404/neuromelanin-and-iron-in-parkinsons-disease-mechanisms-heterogeneity-biomarkers-and-progression",
-    "image_url": "https://www.frontiersin.org/image/researchtopic/79404",
-    "image_alt": "Neuromelanin and Iron in Parkinson's Disease: Mechanisms, Heterogeneity, Biomarkers, and Progression",
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-psychology-2fc9516347",
-    "title": "Personality, Emotion Regulation, and The Dynamics of Aggression in Social Behavior",
-    "summary": "Aggression remains a central focus in personality and social psychology due to its far-reaching implications for interpersonal relationships, mental health, and societal wellbeing. Despite decades of research, the field continues to grapple with understanding the intricate ways in which personality traits, affective dynamics, and situational influences converge to give rise to aggressive behavior. Foundational models have pinpointed trait impulsivity, antagonism, and callous unemotional characteristics as robust individual predictors of aggression, while recent investigations underscore the importance of self-regulatory capacities such as emotion regulation in moderating these effects. Large-scale empirical studies and integrative theoretical frameworks have increasingly moved beyond viewing aggression as a simple behavioral response, instead conceptualizing it as a product of continuous interaction among personality systems, emotional states, and social environments. Nonetheless, ongo",
-    "journal": "Frontiers in Psychology",
-    "journals": [
-      "Frontiers in Psychology"
-    ],
-    "domains": [
-      "psychology"
-    ],
-    "topics": [
-      "Aggressive Behavior",
-      "Personality",
-      "Social Cognition",
-      "Emotion regulation",
-      "Interpersonal Dynamics",
-      "Self-regulation",
-      "Mental Health",
-      "social"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/80443/personality-emotion-regulation-and-the-dynamics-of-aggression-in-social-behavior",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/80443/thumb_400.jpg",
-    "image_alt": "Personality, Emotion Regulation, and The Dynamics of Aggression in Social Behavior",
-    "first_seen": "2026-08-26",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-ea51d2e511",
-    "title": "Predicting Neural Activity: Understanding Brain Structure and Dynamics through Generative Modeling and Causal Analysis",
-    "summary": "Understanding how the brain anticipates future states and transmits or reconstructs information remains a central challenge in neuroscience. This Research Topic invites studies that leverage machine learning and generative modeling to forecast neural activity and behavior from spikes, ECoG, or fMRI. We especially encourage work probing the structural networks and directional information flow that enable neural predictability, clarifying how specific anatomical and functional architectures give rise to these computations. We also welcome studies that train models on one dataset and evaluate them on others to uncover cross-dataset and cross-species relationships, revealing shared principles across individuals, species, and recording modalities.",
-    "journal": "Frontiers in Neuroscience",
-    "journals": [
-      "Frontiers in Neuroscience"
-    ],
-    "domains": [
-      "neuroscience"
-    ],
-    "topics": [
-      "neuroscience",
-      "data generation",
-      "brain dynamic",
-      "prediction",
-      "Brain",
-      "Learning",
-      "machine learning",
-      "behavior"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/76586/predicting-neural-activity-understanding-brain-structure-and-dynamics-through-generative-modeling-and-causal-analysis",
-    "image_url": null,
-    "image_alt": null,
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-43fc193f75",
-    "title": "Reviews in Coevolution",
-    "summary": "Frontiers in Ecology and Evolution is delighted to launch Reviews in Coevolution, an article collection dedicated to publishing high-quality scholarly review papers. This initiative is set to become a platform for synthesizing and critically assessing key topics across the broad spectrum of Coevolution.",
-    "journal": "Frontiers in Ecology and Evolution",
-    "journals": [
-      "Frontiers in Ecology and Evolution"
-    ],
-    "domains": [
-      "psychology"
-    ],
-    "topics": [
-      "Coevolution",
-      "Reviews",
-      "Advances",
-      "Emerging theories",
-      "evolution",
-      "Ecology",
-      "reviews in",
-      "Review papers"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/80333/reviews-in-coevolution",
-    "image_url": "https://www.frontiersin.org/image/researchtopic/80333",
-    "image_alt": "Reviews in Coevolution",
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-e3f73629be",
-    "title": "Safe and Trustworthy Reinforcement Learning for Human–Robot Collaboration",
-    "summary": "Reinforcement Learning (RL) has rapidly emerged as a powerful approach for enabling robots to acquire adaptive, data-driven behaviors in real-world environments. In Human–Robot Interaction (HRI), RL offers a pathway toward robots that can collaborate effectively with people, adapt to user preferences, and operate under changing task and environmental conditions. However, HRI introduces distinct challenges: human behavior is dynamic and diverse, interaction is often partially observable, and many settings are safety-critical and socially constrained. As a result, conventional autonomy pipelines—and RL methods optimized primarily for performance—can struggle to deliver interactions that are safe, predictable, and intuitive, especially under uncertainty and distribution shift.",
-    "journal": "Frontiers in Robotics and AI",
-    "journals": [
-      "Frontiers in Robotics and AI"
-    ],
-    "domains": [
-      "hri",
-      "robotics"
-    ],
-    "topics": [
-      "Reinforcement Learning",
-      "HRI",
-      "Safe Reinforcement Learning",
-      "Human–Robot Collaboration",
-      "Shared Autonomy",
-      "Human Feedback",
-      "Reward Design",
-      "Personalization"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/75773/safe-and-trustworthy-reinforcement-learning-for-human-robot-collaboration",
-    "image_url": "https://www.frontiersin.org/image/researchtopic/75773",
-    "image_alt": "Safe and Trustworthy Reinforcement Learning for Human–Robot Collaboration",
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-8714e4ceef",
-    "title": "Spinal Degeneration, Deformity, and Spinal Cord Injury",
-    "summary": "Spine disorders represent a crucial intersection of musculoskeletal and neurological pathology, with spinal degeneration, deformity, and spinal cord injury forming an interlinked triad that poses persistent clinical and research challenges. Historically, each element—degeneration, deformity, and cord injury—has been considered predominantly in isolation, resulting in compartmentalized approaches to research, diagnosis, and therapy. Recent studies, however, have begun to reveal that these conditions share overlapping and mutually reinforcing pathophysiological mechanisms: degeneration may foster instability and deformity, while these structural changes in turn precipitate spinal cord compromise and neurological deficits. Spinal cord injuries can then further drive instability and degenerative processes, perpetuating a self-amplifying cycle that underlies progressively worsening morbidity. Despite mounting evidence of such bidirectional interactions, major gaps remain in our coordinated ",
-    "journal": "Frontiers in Neuroscience",
-    "journals": [
-      "Frontiers in Neuroscience"
-    ],
-    "domains": [
-      "neuroscience"
-    ],
-    "topics": [
-      "Spinal cord injury",
-      "spinal degeneration",
-      "spinal deformity",
-      "molecular mechanism",
-      "stem cell transplantation",
-      "biomaterials",
-      "AI",
-      "comprehensive diagnosis and treatment"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/78336/spinal-degeneration-deformity-and-spinal-cord-injury",
-    "image_url": null,
-    "image_alt": null,
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-77d4b4281f",
-    "title": "Spotlight on Women in Neural Networks and Cognition 2025",
-    "summary": "Gender disparities have long characterized scientific fields, with women remaining significantly underrepresented among researchers and professionals across the globe. These imbalances are often a result of persistent biases and stereotypes that discourage women from pursuing and advancing in science, technology, engineering, and mathematics (STEM) fields. Achieving gender equality in science remains vital for sustainable development, as underlined by organizations such as UNESCO. Addressing these disparities involves challenging stereotypes, fostering inclusive environments, and encouraging greater participation by women in STEM.",
-    "journal": "Frontiers in Cognition",
-    "journals": [
-      "Frontiers in Cognition"
-    ],
-    "domains": [
-      "neuroscience",
-      "psychology"
-    ],
-    "topics": [
-      "Neural Networks",
-      "Cognitive Science",
-      "Cognition",
-      "Cognitive Neuroscience",
-      "Women in Science",
-      "development",
-      "Technology",
-      "Sustainable Development"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-16",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/72746/spotlight-on-women-in-neural-networks-and-cognition-2025",
-    "image_url": "https://www.frontiersin.org/image/researchtopic/72746",
-    "image_alt": "Spotlight on Women in Neural Networks and Cognition 2025",
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
     "id": "frontiers-f00257f6ba",
     "title": "Biomaterials for Neural Repair in Neurodegenerative Diseases: Mechanisms, Interfaces, and Translational Advances",
     "summary": "The progressive loss of neuronal structure and function in disorders such as Parkinson’s disease, Alzheimer’s disease, amyotrophic lateral sclerosis (ALS), and spinal muscular atrophy (SMA) remains one of the greatest challenges in modern neuroscience. The emergence of biocompatible and bioactive materials - including hydrogels, nanocomposites, and carbon-based scaffolds - now offers powerful tools to support neural regeneration and neuroprotection in these conditions.",
@@ -697,7 +121,7 @@
     "deadline": "2026-12-17",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/80376/complex-soccer-motor-skills-mechanisms-measurement-and-field-performance",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/80376/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/80376",
     "image_alt": "Complex Soccer Motor Skills: Mechanisms, Measurement, and Field Performance",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -1658,7 +1082,7 @@
     "deadline": "2026-12-18",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/78416/unraveling-the-neuropsychological-ground-of-substance-related-and-non-substance-related-addictive-behaviors",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/78416/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/78416",
     "image_alt": "Unraveling the Neuropsychological Ground of Substance-Related and Non-Substance-Related Addictive Behaviors",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -4326,7 +3750,7 @@
     "deadline": "2026-12-25",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/71866/new-insight-in-criminological-and-forensic-neuropsychology",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/71866/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/71866",
     "image_alt": "New Insight in Criminological and Forensic Neuropsychology",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -5869,7 +5293,7 @@
     "deadline": "2026-12-30",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/76310/cat-parasites-integrative-approaches-to-disease-diagnostic-innovation-and-therapy",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/76310/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/76310",
     "image_alt": "Cat Parasites: Integrative Approaches to Disease, Diagnostic Innovation, and Therapy",
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
@@ -6087,7 +5511,7 @@
     "deadline": "2026-12-30",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/76247/digital-game-design-behavioural-intention-and-sustainability-education-gamified-and-immersive-approaches-for-motivating-pro-environmental-action",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/76247/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/76247",
     "image_alt": "Digital Game Design, Behavioural Intention, and Sustainability Education: Gamified and Immersive Approaches for Motivating Pro-Environmental Action",
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
@@ -6561,7 +5985,7 @@
     "deadline": "2026-12-30",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/81016/neuropsychiatric-systemic-lupus-erythematosus-npsle-biomarkers",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/81016/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/81016",
     "image_alt": "Neuropsychiatric Systemic Lupus Erythematosus (NPSLE) biomarkers",
     "first_seen": "2026-11-24",
     "publisher": "Frontiers",
@@ -6724,7 +6148,7 @@
     "deadline": "2026-12-30",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/78311/psychological-determinants-and-integrated-performance-factors-in-elite-soccer",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/78311/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/78311",
     "image_alt": "Psychological Determinants and Integrated Performance Factors in Elite Soccer",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -7498,7 +6922,7 @@
     "deadline": "2026-12-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/79507/advancing-transparency-rigor-and-reproducibility-in-motivational-research-on-physical-activity-a-research-topic-showcase",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/79507/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/79507",
     "image_alt": "Advancing Transparency, Rigor, and Reproducibility in Motivational Research on Physical Activity: A Research Topic Showcase",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -7660,7 +7084,7 @@
     "deadline": "2026-12-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/64103/behavioral-economics-in-the-natural-world",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/64103/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/64103",
     "image_alt": "Behavioral Economics in the Natural World",
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
@@ -7959,38 +7383,6 @@
     "url": "https://frontiersin.org/research-topics/67560/carotenoids-prominent-pigments-bridging-the-colorful-wheel-of-sdgs",
     "image_url": "https://www.frontiersin.org/image/researchtopic/67560",
     "image_alt": "Carotenoids: Prominent Pigments Bridging the Colorful Wheel of SDGs",
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-fe6b0388f6",
-    "title": "Case Reports in Neuro-Oncology: 2026",
-    "summary": "This Research Topic represents a dedicated Case Reports in Neuro-Oncology collection within Frontiers in Oncology. It builds on the success of previous case-based collections and serves as a continuation of this initiative. This Research Topic is the second volume of “Case Reports in Neuro-Oncology: 2022.” The collection aims to bring together original and clinically meaningful Case Reports focused on neuro-oncological diseases, including primary and secondary central nervous system tumors. This collection focuses on adult neuro-oncology cases and therefore does not include paediatric case reports. All Case Reports submitted to this collection will be personally assessed by a senior Associate Editor before the initiation of peer review to ensure suitability, originality, and clinical relevance. Case Reports should highlight unique or educational clinical scenarios, including (but not limited to): Rare neuro-oncological cases with typical clinical or pathological features. Common neuro-",
-    "journal": "Frontiers in Oncology",
-    "journals": [
-      "Frontiers in Oncology",
-      "Frontiers in Neurology"
-    ],
-    "domains": [
-      "neuroscience"
-    ],
-    "topics": [
-      "Neuro-oncology",
-      "Case reports",
-      "Central nervous system tumors",
-      "Novel therapeutic approaches",
-      "Clinical outcomes",
-      "clinical",
-      "Central nervous system",
-      "nervous system"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2026-12-31",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/78072/case-reports-in-neuro-oncology-2026",
-    "image_url": null,
-    "image_alt": null,
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
     "status": "open"
@@ -8379,7 +7771,7 @@
     "deadline": "2026-12-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/72146/ecological-momentary-assessment-ema-and-intervention-emi-in-chronic-conditions-emerging-approaches-and-clinical-implications",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/72146/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/72146",
     "image_alt": "Ecological Momentary Assessment (EMA) and Intervention (EMI) in Chronic Conditions: Emerging Approaches and Clinical Implications",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -8541,28 +7933,6 @@
     "status": "open"
   },
   {
-    "id": "nature-psychology-7022fac67c",
-    "title": "Engineered allografts for regenerative medicine",
-    "summary": "This Collection welcomes research on engineered allografts for regenerative medicine including engineered allografts, bioengineered grafts, decellularised scaffolds, tissue engineering, regenerative allografts, and composite tissue allotransplantation.",
-    "journal": "Scientific Reports",
-    "journals": [
-      "Scientific Reports"
-    ],
-    "domains": [],
-    "topics": [
-      "regenerative medicine"
-    ],
-    "collection_type": "collection",
-    "deadline": "2026-12-31",
-    "deadline_status": "listed",
-    "url": "https://nature.com/collections/aeghghfich",
-    "image_url": "https://media.springernature.com/lw630/nature-cms/uploads/collections/1200x675_GettyImages-2174765251-2493e1cd875ae51f223ccd4c0fbea953.jpg",
-    "image_alt": "Engineered allografts for regenerative medicine",
-    "first_seen": "2026-08-29",
-    "publisher": "Nature Portfolio",
-    "status": "open"
-  },
-  {
     "id": "frontiers-ec793b5fd4",
     "title": "Ensuring Safety and Reliability in Intelligent Autonomous Systems Through Verification and Certification",
     "summary": "Artificial Intelligence (AI) is reshaping the field of autonomous systems by enabling intelligent agents that can perceive, reason, and act in dynamic and uncertain environments. These systems are central to domains such as healthcare, robotics, transportation, and smart infrastructure, where they interact with and control complex physical processes through integrated cyber-physical architectures. Supported by cloud-based technologies, autonomous systems can scale effectively, coordinate actions across distributed environments, and process massive volumes of data in real time. However, as adoption accelerates, new challenges arise in ensuring that such systems behave in ways that are safe, reliable, and aligned with human and societal intentions. The unpredictability of data-driven models, the opacity of deep learning systems, and the increasing interconnectedness of AI-driven applications demand new strategies to build confidence and trust in their operation.",
@@ -8715,7 +8085,7 @@
     "deadline": "2026-12-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/78615/future-of-theoretical-and-philosophical-psychology",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/78615/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/78615",
     "image_alt": "Future of Theoretical and Philosophical Psychology",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -8963,7 +8333,7 @@
     "deadline": "2026-12-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/79524/hidden-signals---the-neurological-nonverbal-and-physiological-foundations-of-human-behavior",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/79524/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/79524",
     "image_alt": "Hidden Signals - The Neurological, Nonverbal, and Physiological Foundations of Human Behavior",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -9180,6 +8550,38 @@
     "url": "https://frontiersin.org/research-topics/73025/innovative-approaches-in-veterinary-pathology-diagnostics-therapeutics-and-zoonotic-threats---volume-ii",
     "image_url": "https://www.frontiersin.org/image/researchtopic/73025",
     "image_alt": "Innovative Approaches in Veterinary Pathology: Diagnostics, Therapeutics, and Zoonotic Threats - volume II",
+    "first_seen": "2026-08-27",
+    "publisher": "Frontiers",
+    "status": "open"
+  },
+  {
+    "id": "frontiers-fe6b0388f6",
+    "title": "Innovative Case Reports in Neuro-Oncology: 2026",
+    "summary": "This Research Topic represents a dedicated Case Reports in Neuro-Oncology collection within Frontiers in Oncology. It builds on the success of previous case-based collections and serves as a continuation of this initiative. This Research Topic is the second volume of “Case Reports in Neuro-Oncology: 2022.” The collection aims to bring together original and clinically meaningful Case Reports focused on neuro-oncological diseases, including primary and secondary central nervous system tumors. This collection focuses on adult neuro-oncology cases and therefore does not include paediatric case reports. All Case Reports submitted to this collection will be personally assessed by a senior Associate Editor before the initiation of peer review to ensure suitability, originality, and clinical relevance. Case Reports should highlight unique or educational clinical scenarios, including (but not limited to): Rare neuro-oncological cases with typical clinical or pathological features. Common neuro-",
+    "journal": "Frontiers in Oncology",
+    "journals": [
+      "Frontiers in Oncology",
+      "Frontiers in Neurology"
+    ],
+    "domains": [
+      "neuroscience"
+    ],
+    "topics": [
+      "Neuro-oncology",
+      "Case reports",
+      "Central nervous system tumors",
+      "Novel therapeutic approaches",
+      "Clinical outcomes",
+      "clinical",
+      "Central nervous system",
+      "nervous system"
+    ],
+    "collection_type": "research_topic",
+    "deadline": "2026-12-31",
+    "deadline_status": "listed",
+    "url": "https://frontiersin.org/research-topics/78072/case-reports-in-neuro-oncology-2026",
+    "image_url": null,
+    "image_alt": null,
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
     "status": "open"
@@ -10863,7 +10265,7 @@
     "deadline": "2026-12-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/79690/social-and-affective-domain-in-home-language-development-and-maintenance-research-volume-iii",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/79690/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/79690",
     "image_alt": "Social and Affective Domain in Home Language Development and Maintenance Research (Volume III)",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -11948,31 +11350,6 @@
     "url": "https://nature.com/collections/hgabejeacb",
     "image_url": "https://media.springernature.com/lw630/nature-cms/uploads/collections/WEBSITE_1200x675-f0324b5fc98cdffc547f71506871a1d1.jpg",
     "image_alt": "Industrial Biotechnology for Sustainable Manufacturing",
-    "first_seen": "2026-08-29",
-    "publisher": "Nature Portfolio",
-    "status": "open"
-  },
-  {
-    "id": "nature-psychology-b396799097",
-    "title": "Low dimensional perovskites and lasers",
-    "summary": "This Collection highlights research that explore synthesis and structural design of low-dimensional perovskites, optical gain mechanisms, cavity engineering, and device integration. Studies addressing challenges in stability, scalability, and operation under ambient or electrically pumped conditions are particularly welcome.",
-    "journal": "Scientific Reports",
-    "journals": [
-      "Scientific Reports"
-    ],
-    "domains": [],
-    "topics": [
-      "mechanisms",
-      "challenges",
-      "synthesis",
-      "integration"
-    ],
-    "collection_type": "collection",
-    "deadline": "2027-01-01",
-    "deadline_status": "listed",
-    "url": "https://nature.com/collections/bcbhebggea",
-    "image_url": "https://media.springernature.com/lw630/nature-cms/uploads/collections/GettyImages-2229460387_CFP-f0ccbb7d9230a942f1e7b8309c319c25.jpg",
-    "image_alt": "Low dimensional perovskites and lasers",
     "first_seen": "2026-08-29",
     "publisher": "Nature Portfolio",
     "status": "open"
@@ -17261,7 +16638,7 @@
     "deadline": "2027-01-16",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/83149/human-ai-symbiosis-in-the-workplace-cognitive-affective-and-relational-dynamics-of-intelligent-collaboration",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/83149/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/83149",
     "image_alt": "Human-AI Symbiosis in the Workplace: Cognitive, Affective, and Relational Dynamics of Intelligent Collaboration",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -18168,7 +17545,7 @@
     "deadline": "2027-01-18",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/78506/advancing-scientific-teams-models-and-practices-for-enhanced-collaboration---volume-ii",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/78506/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/78506",
     "image_alt": "Advancing Scientific Teams: Models and Practices for Enhanced Collaboration - Volume II",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -20256,7 +19633,7 @@
     "deadline": "2027-01-25",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/81824/pushed-to-choose-motivational-emotional-and-physiological-processes-in-police-decision-making",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/81824/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/81824",
     "image_alt": "Pushed to Choose: Motivational, Emotional, and Physiological Processes in Police Decision-Making",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -20334,7 +19711,8 @@
     "journals": [
       "Frontiers in Human Neuroscience",
       "Frontiers in Neuroscience",
-      "Frontiers in Physiology"
+      "Frontiers in Physiology",
+      "Frontiers in Psychology"
     ],
     "domains": [
       "neuroscience",
@@ -20623,7 +20001,7 @@
     "deadline": "2027-01-27",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/79149/consciousness-dilemma-advancing-methods-and-paradigms-for-unveiling-consciousness-and-its-altered-states---volume-ii",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/79149/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/79149",
     "image_alt": "Consciousness Dilemma: Advancing Methods and Paradigms for Unveiling Consciousness and Its Altered States - Volume II",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -21549,7 +20927,7 @@
     "deadline": "2027-01-29",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/80513/motivation-based-approaches-to-countering-mass-mediated-misinformation---volume-ii",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/80513/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/80513",
     "image_alt": "Motivation-based Approaches to Countering Mass-Mediated Misinformation - Volume II",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -21854,7 +21232,7 @@
     "deadline": "2027-01-29",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/76164/the-power-of-relationships-in-human-development-from-prenatal-bonding-to-attachment-across-the-lifespan-volume-ii",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/76164/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/76164",
     "image_alt": "The Power of Relationships in Human Development: From Prenatal Bonding to Attachment Across the Lifespan Volume II",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -22661,7 +22039,7 @@
     "deadline": "2027-01-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/80018/brain-organization-and-behavioral-asymmetries-from-sensory-processing-to-cognition-across-species",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/80018/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/80018",
     "image_alt": "Brain Organization and Behavioral Asymmetries: From Sensory Processing to Cognition Across Species",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -22694,7 +22072,7 @@
     "deadline": "2027-01-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/79712/bridging-brain-and-body-multidisciplinary-perspectives-on-exercise-and-cognitive-health",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/79712/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/79712",
     "image_alt": "Bridging Brain and Body: Multidisciplinary Perspectives on Exercise and Cognitive Health",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -23182,7 +22560,7 @@
     "deadline": "2027-01-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/79511/efficacy-neuromechanisms-and-human-ai-interface-integration-in-neural-adaptation-training-paradigms-for-sports-and-rehabilitation---volume-ii",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/79511/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/79511",
     "image_alt": "Efficacy, Neuromechanisms, and Human-AI Interface Integration in Neural-Adaptation Training Paradigms for Sports and Rehabilitation - Volume II",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -24465,7 +23843,7 @@
     "deadline": "2027-01-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/79211/technology-assisted-child-sexual-abuse-and-victim-survivors-knowledge-from-research-policy-and-practice",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/79211/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/79211",
     "image_alt": "Technology-Assisted Child Sexual Abuse and Victim-Survivors: Knowledge from Research, Policy, and Practice",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -25899,7 +25277,7 @@
     "deadline": "2027-02-03",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/79871/active-mobility-in-older-age",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/79871/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/79871",
     "image_alt": "Active Mobility in Older Age",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -26338,7 +25716,7 @@
     "deadline": "2027-02-06",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/83935/brain-resilience-understanding-the-role-of-brain-cognitive-motor-and-affective-reserves",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/83935/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/83935",
     "image_alt": "Brain Resilience: Understanding the Role of Brain, Cognitive, Motor, and Affective Reserves",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -27104,7 +26482,7 @@
     "deadline": "2027-02-08",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/74766/promoting-replicability-planning-design-and-researcher-responsibility-for-scientific-validity-and-reliability---vol-ii",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/74766/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/74766",
     "image_alt": "Promoting Replicability: Planning, Design, and Researcher Responsibility for Scientific Validity and Reliability - Vol II",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -27157,7 +26535,7 @@
     "deadline": "2027-02-08",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/83966/transformations-in-work-workforce-and-workplace-the-what-the-who-and-the-where-of-contemporary-organizations",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/83966/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/83966",
     "image_alt": "Transformations in Work, Workforce, and Workplace: The What, the Who, and the Where of Contemporary Organizations",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -28878,7 +28256,7 @@
     "deadline": "2027-02-14",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/83846/mental-health-across-the-academic-career-predictors-protective-factors-and-intervention-strategies",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/83846/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/83846",
     "image_alt": "Mental Health Across the Academic Career: Predictors, Protective Factors, and Intervention Strategies",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -33298,6 +32676,35 @@
     "status": "open"
   },
   {
+    "id": "nature-commsbio-c7bdb7df52",
+    "title": "Brain and body physiology in changing ecosystems",
+    "summary": "This cross-journal Collection welcomes submissions that highlight mechanisms underlying neural and physiological responses to contemporary environmental changes.",
+    "journal": "Communications Biology",
+    "journals": [
+      "Communications Biology",
+      "Nature Communications",
+      "Scientific Reports",
+      "Nature Neuroscience"
+    ],
+    "domains": [
+      "neuroscience"
+    ],
+    "topics": [
+      "Brain",
+      "mechanisms",
+      "physiology"
+    ],
+    "collection_type": "collection",
+    "deadline": "2027-02-28",
+    "deadline_status": "listed",
+    "url": "https://nature.com/collections/difaigaifh",
+    "image_url": "https://media.springernature.com/lw630/nature-cms/uploads/collections/GettyImages-877065242_scaled-2a12d426a6e4a17b6572b8389fb0638f.jpg",
+    "image_alt": "Brain and body physiology in changing ecosystems",
+    "first_seen": "2026-08-27",
+    "publisher": "Nature Portfolio",
+    "status": "open"
+  },
+  {
     "id": "frontiers-0ca564be07",
     "title": "CNS Immune Cell Compartmentalization and Neuroinflammation",
     "summary": "Neuroimmunology has demonstrated that T cells residing in the human brain constitute a distinct, tissue-adapted lymphocyte population. Unlike their circulating counterparts, these resident T cells exist within a highly regulated and privileged central nervous system (CNS) environment. A surge in the availability of post-mortem brain tissue, alongside powerful omics and neuroimaging tools, has begun to clarify the unique attributes and behaviors of CNS-resident lymphocytes. In conditions such as multiple sclerosis (MS), there is mounting evidence that these populations do not merely infiltrate the CNS during acute inflammation but occupy specialized niches—most notably within the meninges and perivascular spaces—and interact closely with resident B cells and myeloid cells. Despite advances using both human samples and animal models, fundamental questions remain regarding the precise mechanisms of lymphocyte compartmentalization, their residency programs, and their persistent role in MS ",
@@ -33685,7 +33092,7 @@
     "deadline": "2027-02-28",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/83686/cybersickness-and-wellbeing-in-immersive-xr-and-ar",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/83686/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/83686",
     "image_alt": "Cybersickness and Wellbeing in Immersive XR and AR",
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
@@ -34234,7 +33641,8 @@
     "summary": "In a time characterized by rapid technological advancement, the domain of consumer neuroscience has established itself as an effective set of techniques capable of detecting subconscious and spontaneous psychological dynamics, not explorable by conventional methods of data collection (e.g. questionnaires, focus groups).",
     "journal": "Frontiers in Human Neuroscience",
     "journals": [
-      "Frontiers in Human Neuroscience"
+      "Frontiers in Human Neuroscience",
+      "Frontiers in Psychology"
     ],
     "domains": [
       "neuroscience",
@@ -35453,7 +34861,7 @@
     "deadline": "2027-02-28",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/81964/thriving-while-work-is-rewritten-innovation-and-sustainable-work-in-the-adjacent-possible",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/81964/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/81964",
     "image_alt": "Thriving While Work Is Rewritten: Innovation and Sustainable Work in the Adjacent Possible",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -36009,7 +35417,7 @@
     "deadline": "2027-03-01",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/77723/future-of-environmental-psychology",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/77723/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/77723",
     "image_alt": "Future of Environmental Psychology",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -36480,7 +35888,7 @@
     "deadline": "2027-03-01",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/78957/understanding-proactive-behavior-at-work-new-perspectives-mechanisms-and-outcomes",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/78957/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/78957",
     "image_alt": "Understanding Proactive Behavior at Work: New Perspectives, Mechanisms, and Outcomes",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -37798,37 +37206,6 @@
     "deadline": "2027-03-08",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/85174/comparative-effectiveness-and-precision-treatment-in-clinical-hypnosis-what-works-for-whom-and-compared-with-what",
-    "image_url": null,
-    "image_alt": null,
-    "first_seen": "2026-08-26",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-psychology-67cea57f5e",
-    "title": "Contemplative and Non-Verbal Therapeutic Approaches in Community Mental Health: Transcultural Perspectives and Implementation in Underserved Settings",
-    "summary": "In community mental health, there is growing recognition that verbal psychotherapy alone cannot reach everyone. People with limited access to formal care, children exposed to violence, trauma survivors, individuals with severe mental illness, migrants and refugees, and communities in low-resource settings often respond better to approaches that work through the body, the senses, or symbolic expression. At the same time, contemplative practices such as mindfulness, compassion-based training, and body awareness have expanded considerably over the past two decades, both in clinical research and in community programs around the world.",
-    "journal": "Frontiers in Psychology",
-    "journals": [
-      "Frontiers in Psychology"
-    ],
-    "domains": [
-      "psychology"
-    ],
-    "topics": [
-      "Community Mental Health",
-      "Non-Verbal Therapies",
-      "Mindfulness-Based Interventions",
-      "Expressive Therapies",
-      "Trauma-Informed Care",
-      "Psychosocial Rehabilitation",
-      "Cultural Adaptation",
-      "Global Mental Health"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2027-03-08",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/84993/contemplative-and-non-verbal-therapeutic-approaches-in-community-mental-health-transcultural-perspectives-and-implementation-in-underserved-settings",
     "image_url": null,
     "image_alt": null,
     "first_seen": "2026-08-26",
@@ -41260,7 +40637,7 @@
     "deadline": "2027-03-17",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/83046/digital-biomarkers-in-neuropsychology-advancing-early-detection-differential-diagnosis-and-clinical-monitoring-in-neurodegenerative-and-neurological-disorders",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/83046/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/83046",
     "image_alt": "Digital Biomarkers in Neuropsychology: Advancing Early Detection, Differential Diagnosis, and Clinical Monitoring in Neurodegenerative and Neurological Disorders.",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -41318,7 +40695,7 @@
     "deadline": "2027-03-17",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/71918/from-genetic-risk-to-targeted-treatment-in-neurodegenerative-disorders",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/71918/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/71918",
     "image_alt": "From Genetic Risk to Targeted Treatment in Neurodegenerative Disorders",
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
@@ -42918,7 +42295,7 @@
     "deadline": "2027-03-20",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/85191/next-generation-mechatronics-for-advanced-robotic-systems",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/85191/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/85191",
     "image_alt": "Next-Generation Mechatronics for Advanced Robotic Systems",
     "first_seen": "2026-11-17",
     "publisher": "Frontiers",
@@ -44479,6 +43856,38 @@
     "status": "open"
   },
   {
+    "id": "frontiers-ccf9552330",
+    "title": "Accompaniment at Work: Relational and Developmental Approaches to Humanizing Organizations",
+    "summary": "Contemporary organizations operate in a global environment shaped by digitalization, automation, and the growing integration of artificial intelligence into everyday work. These changes call for greater efficiency and innovation, but also for more human-centered work environments and ethical organizational cultures. Employee engagement remains low in many workplaces, and culture-change initiatives often fail because they are not translated into concrete relational practices, such as how leaders listen to, develop, and support their teams. Research in organizational psychology, human resource management, and leadership has studied engagement, well-being, and organizational climate, yet the relational and developmental dimension that helps people grow at work remains under-examined and scattered across separate constructs. This Research Topic addresses that gap by focusing on accompaniment as a relational and developmental approach to humanizing organizations.",
+    "journal": "Frontiers in Organizational Psychology",
+    "journals": [
+      "Frontiers in Organizational Psychology",
+      "Frontiers in Psychology"
+    ],
+    "domains": [
+      "psychology"
+    ],
+    "topics": [
+      "accompaniment",
+      "mentoring and coaching",
+      "Relational leadership",
+      "Employee development",
+      "Workplace well-being",
+      "Organizational culture and climate",
+      "Talent development",
+      "Human-centered organizations"
+    ],
+    "collection_type": "research_topic",
+    "deadline": "2027-03-27",
+    "deadline_status": "listed",
+    "url": "https://frontiersin.org/research-topics/83970/accompaniment-at-work-relational-and-developmental-approaches-to-humanizing-organizations",
+    "image_url": "https://www.frontiersin.org/files/special%20topics/83970/thumb_400.jpg",
+    "image_alt": "Accompaniment at Work: Relational and Developmental Approaches to Humanizing Organizations",
+    "first_seen": "2026-12-17",
+    "publisher": "Frontiers",
+    "status": "open"
+  },
+  {
     "id": "frontiers-8e3c44804e",
     "title": "Astrocytes in the Aging Brain: Molecular Mechanisms of Neurodegeneration and Neuroprotection",
     "summary": "Ageing is the single largest risk factor for neurodegenerative disease, yet decades of neuron-centric research have yielded only modest therapeutic progress. Increasing attention has turned to astrocytes, the star-shaped glial cells that outnumber neurons in many brain regions and are essential for synaptic function, ion and neurotransmitter homeostasis, metabolic support, blood-brain barrier integrity and the clearance of waste from the brain. In Alzheimer’s disease, where astrocyte involvement is best characterised, these cells undergo profound morphological, transcriptional and functional changes. Similar shifts begin in the ageing brain long before overt pathology appears, along a continuum of reactive states that can be either neuroprotective or neurotoxic. Disrupted calcium signalling, altered handling of misfolded proteins including amyloid-beta, tau and alpha-synuclein, and changes in the astrocytic secretome have all been implicated in the transition from healthy ageing to dis",
@@ -45434,7 +44843,7 @@
     "deadline": "2027-03-30",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/74692/dopamine-and-norepinephrine-modulation-of-hippocampal-memory-integrating-molecular-mechanisms-and-circuit-dynamics",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/74692/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/74692",
     "image_alt": "Dopamine and Norepinephrine Modulation of Hippocampal Memory: Integrating Molecular Mechanisms and Circuit Dynamics",
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
@@ -46642,6 +46051,28 @@
     "status": "open"
   },
   {
+    "id": "nature-psychology-7022fac67c",
+    "title": "Engineered allografts for regenerative medicine",
+    "summary": "This Collection welcomes research on engineered allografts for regenerative medicine including engineered allografts, bioengineered grafts, decellularised scaffolds, tissue engineering, regenerative allografts, and composite tissue allotransplantation.",
+    "journal": "Scientific Reports",
+    "journals": [
+      "Scientific Reports"
+    ],
+    "domains": [],
+    "topics": [
+      "regenerative medicine"
+    ],
+    "collection_type": "collection",
+    "deadline": "2027-03-31",
+    "deadline_status": "listed",
+    "url": "https://nature.com/collections/aeghghfich",
+    "image_url": "https://media.springernature.com/lw630/nature-cms/uploads/collections/1200x675_GettyImages-2174765251-2493e1cd875ae51f223ccd4c0fbea953.jpg",
+    "image_alt": "Engineered allografts for regenerative medicine",
+    "first_seen": "2026-08-29",
+    "publisher": "Nature Portfolio",
+    "status": "open"
+  },
+  {
     "id": "frontiers-3445a61753",
     "title": "Environmental and Lifestyle Modifiers of Immune Responses in Multiple Sclerosis",
     "summary": "Multiple sclerosis (MS) is a chronic inflammatory disease of the central nervous system characterized by substantial heterogeneity in disease course, immune activity, and response to therapy. While genetic susceptibility contributes to MS risk, environmental and lifestyle factors are increasingly recognized as important modifiers of disease onset, progression, and treatment outcomes. Factors such as obesity, smoking, infections, diet, and metabolic dysfunction can shape immune responses by altering innate and adaptive immune signaling, ultimately translating into distinct clinical effects among patients. Understanding how environmental and lifestyle exposures shape immune programming is therefore essential for explaining variability in disease risk, clinical heterogeneity, and the mechanisms that drive disease activity in MS.",
@@ -46729,7 +46160,7 @@
     "deadline": "2027-03-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/73223/excellence-in-headache-and-neurogenic-pain-africa",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/73223/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/73223",
     "image_alt": "Excellence in Headache and Neurogenic Pain: Africa",
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
@@ -46792,7 +46223,7 @@
     "deadline": "2027-03-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/73322/improving-software-engineering-research-meta-scientific-approaches",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/73322/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/73322",
     "image_alt": "Improving Software Engineering Research: Meta-Scientific Approaches",
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
@@ -47887,7 +47318,7 @@
     "deadline": "2027-03-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/74675/stratification-and-predictive-biomarkers-in-autism-and-other-neurodevelopmental-disorders-advancing-eeg-and-eye-tracking-approaches-to-optimize-intervention-strategies",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/74675/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/74675",
     "image_alt": "Stratification and Predictive Biomarkers in Autism and Other Neurodevelopmental Disorders: Advancing EEG and Eye-Tracking Approaches to Optimize Intervention Strategies",
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
@@ -48347,6 +47778,31 @@
     "image_alt": null,
     "first_seen": "2026-11-10",
     "publisher": "APA",
+    "status": "open"
+  },
+  {
+    "id": "nature-psychology-b396799097",
+    "title": "Low dimensional perovskites and lasers",
+    "summary": "This Collection highlights research that explore synthesis and structural design of low-dimensional perovskites, optical gain mechanisms, cavity engineering, and device integration. Studies addressing challenges in stability, scalability, and operation under ambient or electrically pumped conditions are particularly welcome.",
+    "journal": "Scientific Reports",
+    "journals": [
+      "Scientific Reports"
+    ],
+    "domains": [],
+    "topics": [
+      "mechanisms",
+      "challenges",
+      "synthesis",
+      "integration"
+    ],
+    "collection_type": "collection",
+    "deadline": "2027-04-01",
+    "deadline_status": "listed",
+    "url": "https://nature.com/collections/bcbhebggea",
+    "image_url": "https://media.springernature.com/lw630/nature-cms/uploads/collections/GettyImages-2229460387_CFP-f0ccbb7d9230a942f1e7b8309c319c25.jpg",
+    "image_alt": "Low dimensional perovskites and lasers",
+    "first_seen": "2026-08-29",
+    "publisher": "Nature Portfolio",
     "status": "open"
   },
   {
@@ -52101,8 +51557,8 @@
     "deadline": "2027-04-18",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/85510/brain-inspired-edge-robotics-from-neuromorphic-sensing-to-autonomous-systems",
-    "image_url": null,
-    "image_alt": null,
+    "image_url": "https://www.frontiersin.org/image/researchtopic/85510",
+    "image_alt": "Brain-inspired  Edge Robotics:  From Neuromorphic Sensing to Autonomous Systems",
     "first_seen": "2026-10-01",
     "publisher": "Frontiers",
     "status": "open"
@@ -54734,7 +54190,7 @@
     "deadline": "2027-04-30",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/81874/adverse-childhood-experiences-and-addiction-in-adolescence-and-adulthood-from-research-to-clinical-practice",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/81874/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/81874",
     "image_alt": "Adverse Childhood Experiences and Addiction in Adolescence and Adulthood: from Research to Clinical Practice",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -55838,7 +55294,7 @@
     "deadline": "2027-04-30",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/80682/neural-mechanisms-of-human-movement-cognition-and-emotion-across-the-lifespan-insights-from-athletes-older-adults-and-youth-using-eeg-and-fnirs",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/80682/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/80682",
     "image_alt": "Neural Mechanisms of Human Movement, Cognition, and Emotion Across the Lifespan: Insights from Athletes, Older Adults, and Youth Using EEG and fNIRS",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -56417,7 +55873,7 @@
     "deadline": "2027-04-30",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/82199/the-interplay-of-cognitive-and-personality-variables-in-the-development-of-ecological-identity-and-healthy-behaviors",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/82199/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/82199",
     "image_alt": "The Interplay of Cognitive and Personality Variables in the Development of Ecological Identity and Healthy Behaviors",
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
@@ -59671,7 +59127,7 @@
     "deadline": "2027-05-14",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/86742/cyberbullying-online-addiction-and-adolescent-resilience",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/86742/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/86742",
     "image_alt": "Cyberbullying, Online Addiction, and Adolescent Resilience",
     "first_seen": "2026-10-27",
     "publisher": "Frontiers",
@@ -59734,7 +59190,7 @@
     "deadline": "2027-05-14",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/86105/interdisciplinary-care-for-traumatic-brain-injury-blast-exposure-and-comorbid-conditions-in-service-members-and-first-responders",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/86105/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/86105",
     "image_alt": "Interdisciplinary Care for Traumatic Brain Injury, Blast Exposure, and Comorbid Conditions in Service Members and First Responders",
     "first_seen": "2026-10-27",
     "publisher": "Frontiers",
@@ -61665,7 +61121,7 @@
     "deadline": "2027-05-18",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/83617/advancement-in-sim-to-real-modeling-and-ai-driven-control-for-medical-softcontinuum-robotics",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/83617/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/83617",
     "image_alt": "Advancement in Sim-to-Real, Modeling, and AI-Driven Control for Medical Soft/Continuum Robotics",
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
@@ -62743,7 +62199,7 @@
     "deadline": "2027-05-21",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/86808/learning-from-the-individual-neuroinformatics-for-adaptive-and-personalised-support-technologies",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/86808/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/86808",
     "image_alt": "Learning from the Individual: Neuroinformatics for Adaptive and Personalised Support Technologies",
     "first_seen": "2026-11-03",
     "publisher": "Frontiers",
@@ -62890,8 +62346,8 @@
     "deadline": "2027-05-22",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88176/sleep-chronotype-and-psychological-resilience-in-students-pathways-to-well-being-and-learning-in-educational-contexts",
-    "image_url": null,
-    "image_alt": null,
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88176",
+    "image_alt": "Sleep, Chronotype and Psychological Resilience in Students: Pathways to Well-Being and Learning in Educational Contexts",
     "first_seen": "2026-11-04",
     "publisher": "Frontiers",
     "status": "open"
@@ -64472,7 +63928,7 @@
     "deadline": "2027-05-28",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/87374/human-autonomy-teaming-in-aviation-safety-training-integration-and-management",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/87374/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/87374",
     "image_alt": "Human-Autonomy Teaming in Aviation: Safety, Training, Integration, and Management",
     "first_seen": "2026-11-10",
     "publisher": "Frontiers",
@@ -64709,7 +64165,7 @@
     "deadline": "2027-05-29",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88193/from-visual-perception-to-reliable-action-geometry-grounded-and-generative-intelligence-for-robotics",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/88193/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88193",
     "image_alt": "From Visual Perception to Reliable Action: Geometry-Grounded and Generative Intelligence for Robotics",
     "first_seen": "2026-11-10",
     "publisher": "Frontiers",
@@ -66293,7 +65749,7 @@
     "deadline": "2027-05-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/75564/the-involvement-of-the-peripheral-nervous-system-in-parkinsons-disease-mechanistic-and-diagnostic-implications",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/75564/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/75564",
     "image_alt": "The Involvement of the Peripheral Nervous System in Parkinson's Disease: Mechanistic and Diagnostic Implications",
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
@@ -66352,7 +65808,7 @@
     "deadline": "2027-05-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/86182/transforming-phage-therapy-one-health-strategies-against-antimicrobial-resistance",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/86182/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/86182",
     "image_alt": "Transforming Phage Therapy: One Health Strategies Against Antimicrobial Resistance",
     "first_seen": "2026-11-03",
     "publisher": "Frontiers",
@@ -66723,7 +66179,7 @@
     "deadline": "2027-06-01",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88336/intelligence-in-robots-cognitive-artificial-control-theoretic-and-embodied-perspectives",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/88336/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88336",
     "image_alt": "Intelligence in Robots: Cognitive, Artificial, Control-Theoretic and Embodied Perspectives",
     "first_seen": "2026-11-17",
     "publisher": "Frontiers",
@@ -67056,7 +66512,7 @@
     "deadline": "2027-06-04",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/87706/advancements-in-deep-learning-based-visual-and-robotics-applications-and-systems-for-quality-control-in-industry-50",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/87706/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/87706",
     "image_alt": "Advancements in deep learning based visual and robotics applications and systems for quality control in Industry 5.0",
     "first_seen": "2026-11-17",
     "publisher": "Frontiers",
@@ -67107,7 +66563,7 @@
     "deadline": "2027-06-04",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/87418/brain-waste-clearance-in-health-and-neurodegeneration-from-comparative-models-to-human-disease",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/87418/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/87418",
     "image_alt": "Brain Waste Clearance in Health and Neurodegeneration: From Comparative Models to Human Disease",
     "first_seen": "2026-11-17",
     "publisher": "Frontiers",
@@ -67171,7 +66627,7 @@
     "deadline": "2027-06-04",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/86887/early-childhood-mental-health-in-the-era-of-polycrisis-developmental-vulnerabilities-adaptive-capacities-and-system-level-prevention",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/86887/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/86887",
     "image_alt": "Early Childhood Mental Health in the Era of Polycrisis: Developmental Vulnerabilities, Adaptive Capacities, and System-Level Prevention",
     "first_seen": "2026-11-17",
     "publisher": "Frontiers",
@@ -68882,7 +68338,7 @@
     "deadline": "2027-06-11",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88444/clinical-outcomes-ethics-and-patient-experience-of-adaptive-deep-brain-stimulation-in-treatment-refractory-psychiatric-disorders",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/88444/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88444",
     "image_alt": "Clinical Outcomes, Ethics and Patient Experience of Adaptive Deep Brain Stimulation in Treatment-Refractory Psychiatric Disorders",
     "first_seen": "2026-11-24",
     "publisher": "Frontiers",
@@ -68914,7 +68370,7 @@
     "deadline": "2027-06-11",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88854/decoding-environmental-influences-on-autism-risk-a-multidisciplinary-approach-volume-ii",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/88854/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88854",
     "image_alt": "Decoding environmental influences on autism risk: A multidisciplinary approach, Volume II",
     "first_seen": "2026-11-24",
     "publisher": "Frontiers",
@@ -68946,7 +68402,7 @@
     "deadline": "2027-06-11",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88611/dexterous-and-contact-rich-manipulation-in-industrial-manufacturing",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/88611/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88611",
     "image_alt": "Dexterous and Contact-Rich Manipulation in Industrial Manufacturing",
     "first_seen": "2026-11-24",
     "publisher": "Frontiers",
@@ -69071,7 +68527,7 @@
     "deadline": "2027-06-11",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/86721/psychedelic-assisted-therapy-in-community-and-outpatient-settings-real-world-outcomes-delivery-and-practice-level-lessons",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/86721/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/86721",
     "image_alt": "Psychedelic-Assisted Therapy in Community and Outpatient Settings: Real-World Outcomes, Delivery, and Practice-Level Lessons",
     "first_seen": "2026-11-24",
     "publisher": "Frontiers",
@@ -69606,7 +69062,7 @@
     "deadline": "2027-06-13",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/89161/frontotemporal-lobar-degeneration-in-japan-clinical-epidemiology-diagnostic-pathways-and-methodological-approaches-to-multicenter-cohort-research",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/89161/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/89161",
     "image_alt": "Frontotemporal Lobar Degeneration in Japan: Clinical Epidemiology, Diagnostic Pathways, and Methodological Approaches to Multicenter Cohort Research",
     "first_seen": "2026-12-01",
     "publisher": "Frontiers",
@@ -70055,7 +69511,7 @@
   },
   {
     "id": "frontiers-1567741cac",
-    "title": "Sustainable Livestock Management and Biodiversity Conservation: Balancing Health, Economy, and Ecology in Southern Africa",
+    "title": "Sustainable Livestock Management and Biodiversity Conservation: Balancing Health, Economy, and Ecology in Southern Africa and Other Regions",
     "summary": "Sustaining biodiversity requires addressing the complex interconnections between ecological systems, human livelihoods, and animal health. In Southern Africa, these dynamics are particularly pronounced, as livestock production and rangeland management intersect directly with wildlife conservation and ecosystem integrity. Expanding agricultural frontiers, shifting land-use patterns, and mounting climate pressures are fragmenting natural habitats and intensifying interactions at the wildlife–livestock–human interface. This has contributed not only to biodiversity loss and disease transmission but also to socio-economic vulnerability for communities dependent on pastoral systems. While integrated approaches such as One Health and ecosystem-based management are gaining traction, there remains limited regional synthesis on how to operationalize these frameworks across policy, veterinary, and ecological domains.",
     "journal": "Frontiers in Ecology and Evolution",
     "journals": [
@@ -70079,7 +69535,7 @@
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88480/sustainable-livestock-management-and-biodiversity-conservation-balancing-health-economy-and-ecology-in-southern-africa",
     "image_url": "https://www.frontiersin.org/image/researchtopic/88480",
-    "image_alt": "Sustainable Livestock Management and Biodiversity Conservation: Balancing Health, Economy, and Ecology in Southern Africa",
+    "image_alt": "Sustainable Livestock Management and Biodiversity Conservation: Balancing Health, Economy, and Ecology in Southern Africa and Other Regions",
     "first_seen": "2026-11-27",
     "publisher": "Frontiers",
     "status": "open"
@@ -70363,9 +69819,41 @@
     "deadline": "2027-06-15",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88264/artificial-intelligence-in-neuroscience-comparative-and-developmental-approaches-in-brain-disorders-neuro-oncology-and-drug-exposure-studies",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/88264/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88264",
     "image_alt": "Artificial Intelligence in Neuroscience: Comparative and Developmental Approaches in Brain Disorders, Neuro-Oncology, and Drug Exposure Studies",
     "first_seen": "2026-12-01",
+    "publisher": "Frontiers",
+    "status": "open"
+  },
+  {
+    "id": "frontiers-66ec929f26",
+    "title": "Blockchain and AI in Finance: Building Trust through Governance and Regulation in the Era of Technology and Innovation",
+    "summary": "Blockchain and artificial intelligence (AI) are increasingly converging in various areas such as payments, lending, compliance, asset tokenization, and financial decision-making. Blockchain enables programmable, tamper-proof transactions, while AI aids in prediction, monitoring, and autonomous execution. However, the integration of these technologies also introduces vulnerabilities related to unreliable data, unclear algorithms, delegated authority, privacy concerns, cybersecurity threats, liability issues, and transaction reversibility. These risks can diminish user trust, hinder institutional adoption, and challenge regulatory acceptance. Therefore, fostering innovation in finance goes beyond merely introducing new technology; it requires developing AI- and blockchain-enabled systems that are secure, scalable, economically viable, accountable, and socially responsible over time. Trust in the data, algorithms, automated decisions, and governance mechanisms that underpin these systems ",
+    "journal": "Frontiers in Blockchain",
+    "journals": [
+      "Frontiers in Blockchain",
+      "Frontiers in Computer Science"
+    ],
+    "domains": [
+      "hci"
+    ],
+    "topics": [
+      "blockchain",
+      "AI",
+      "financial innovation",
+      "agentic finance",
+      "smart contracts",
+      "tokenization",
+      "digital payments",
+      "financial regulation"
+    ],
+    "collection_type": "research_topic",
+    "deadline": "2027-06-15",
+    "deadline_status": "listed",
+    "url": "https://frontiersin.org/research-topics/86264/blockchain-and-ai-in-finance-building-trust-through-governance-and-regulation-in-the-era-of-technology-and-innovation",
+    "image_url": "https://www.frontiersin.org/files/special%20topics/86264/thumb_400.jpg",
+    "image_alt": "Blockchain and AI in Finance: Building Trust through Governance and Regulation in the Era of Technology and Innovation",
+    "first_seen": "2026-12-17",
     "publisher": "Frontiers",
     "status": "open"
   },
@@ -70752,43 +70240,13 @@
     "status": "open"
   },
   {
-    "id": "frontiers-3beff86d5b",
-    "title": "Phenomenological and Epistemic Dynamics of Trust in Health Systems",
-    "summary": "Trust within healthcare has traditionally been understood as a relational and ethical act, one built on shared values, empathy, mutual vulnerability, and personal accountability between clinician and patient. Yet as healthcare systems become increasingly digitized, decentralized, and mediated by automated decision-support networks, algorithmic protocols, and patient-controlled data models, the nature and locus of trust are undergoing a profound structural transformation. Systemic efficiency, cryptographic verification, and data security are, in many contexts, coming to substitute for the interpersonal, managerial, and organizational trust that has historically underpinned the therapeutic relationship. This shift raises urgent phenomenological and epistemic questions: What is lost, and what is gained, when trust migrates from a lived, vulnerable, human encounter toward a systemic property engineered through transparency protocols and technical assurance? How does the erosion of personal",
-    "journal": "Frontiers in Psychology",
-    "journals": [
-      "Frontiers in Psychology"
-    ],
-    "domains": [
-      "psychology"
-    ],
-    "topics": [
-      "Health Systems",
-      "Trust in Healthcare",
-      "Epistemic Vulnerability",
-      "Phenomenology of Illness",
-      "Digital Health Ethics",
-      "Human",
-      "data",
-      "healthcare"
-    ],
-    "collection_type": "research_topic",
-    "deadline": "2027-06-15",
-    "deadline_status": "listed",
-    "url": "https://frontiersin.org/research-topics/87873/phenomenological-and-epistemic-dynamics-of-trust-in-health-systems",
-    "image_url": "https://www.frontiersin.org/image/researchtopic/87873",
-    "image_alt": "Phenomenological and Epistemic Dynamics of Trust in Health Systems",
-    "first_seen": "2026-11-28",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
     "id": "frontiers-11eff8a893",
     "title": "Psychological Mechanisms of Aging: Chronic Stress, Structural Disadvantage and Disparities in Later-Life Well-Being",
     "summary": "Aging unfolds across the life course as a psychological, as well as a biological, process. Older adults from minoritized and low-resource groups often experience poorer mental health, cognitive and emotional outcomes than their peers, and these gaps are not explained by physical health alone. Psychological science points to chronic and repeated stress, perceived discrimination, threat vigilance and the internalization of negative age and group stereotypes as pathways through which social conditions come to shape the aging mind.",
     "journal": "Frontiers in Psychology",
     "journals": [
-      "Frontiers in Psychology"
+      "Frontiers in Psychology",
+      "Frontiers in Psychiatry"
     ],
     "domains": [
       "psychology"
@@ -70902,7 +70360,7 @@
     "deadline": "2027-06-15",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/87605/the-social-determinants-of-emotional-well-being-understanding-affect-across-populations",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/87605/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/87605",
     "image_alt": "The Social Determinants of Emotional Well-Being: Understanding Affect Across Populations",
     "first_seen": "2026-10-27",
     "publisher": "Frontiers",
@@ -71091,7 +70549,7 @@
     "deadline": "2027-06-18",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/87691/ai-enabled-robotic-additive-manufacturing-process-monitoring-digital-twins-and-intelligent-control",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/87691/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/87691",
     "image_alt": "AI-Enabled Robotic Additive Manufacturing: Process Monitoring, Digital Twins and Intelligent Control",
     "first_seen": "2026-12-01",
     "publisher": "Frontiers",
@@ -71184,7 +70642,7 @@
     "deadline": "2027-06-18",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/89814/biomarkers-for-early-detection-and-disease-staging-in-huntingtons-disease",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/89814/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/89814",
     "image_alt": "Biomarkers for Early Detection and Disease Staging in Huntington’s Disease",
     "first_seen": "2026-12-01",
     "publisher": "Frontiers",
@@ -71249,7 +70707,7 @@
     "deadline": "2027-06-18",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88057/decoding-mood-pharmacological-and-translational-advances-in-anxiety-and-depression",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/88057/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88057",
     "image_alt": "Decoding Mood: Pharmacological and Translational Advances in Anxiety and Depression",
     "first_seen": "2026-12-01",
     "publisher": "Frontiers",
@@ -71281,7 +70739,7 @@
     "deadline": "2027-06-18",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88858/embodied-intelligence-and-robot-learning-for-flexible-manufacturing-and-industrial-automation",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/88858/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88858",
     "image_alt": "Embodied Intelligence and Robot Learning for Flexible Manufacturing and Industrial Automation",
     "first_seen": "2026-12-01",
     "publisher": "Frontiers",
@@ -71344,7 +70802,7 @@
     "deadline": "2027-06-18",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88409/from-victimization-to-aggression-the-underlying-psychological-mechanisms",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/88409/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88409",
     "image_alt": "From Victimization to Aggression: The Underlying Psychological Mechanisms",
     "first_seen": "2026-12-01",
     "publisher": "Frontiers",
@@ -71623,8 +71081,8 @@
     "deadline": "2027-06-18",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/89095/robot-fault-diagnosis-for-task-performance-recovery-and-maintenance",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/89095/thumb_400.jpg",
-    "image_alt": "Robot Fault Diagnosis for Task Performance, Recovery, and Maintenance",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/89095",
+    "image_alt": "Robot Fault Diagnosis for Task Performance, Recovery, and\nMaintenance",
     "first_seen": "2026-12-01",
     "publisher": "Frontiers",
     "status": "open"
@@ -71685,7 +71143,7 @@
     "deadline": "2027-06-18",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/89732/systematic-reviews-in-the-ai-era",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/89732/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/89732",
     "image_alt": "Systematic Reviews in the AI Era",
     "first_seen": "2026-12-01",
     "publisher": "Frontiers",
@@ -71749,7 +71207,7 @@
     "deadline": "2027-06-18",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/89052/whats-on-the-horizon-for-friedreichs-ataxia-mechanisms-biomarkers-and-next-generation-therapies-volume-ii",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/89052/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/89052",
     "image_alt": "What’s on the Horizon for Friedreich’s Ataxia? Mechanisms, Biomarkers and Next-Generation Therapies (Volume II)",
     "first_seen": "2026-12-01",
     "publisher": "Frontiers",
@@ -71969,7 +71427,7 @@
     "deadline": "2027-06-19",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/89475/sex-differences-in-fetal-and-neonatal-outcomes-volume-ii",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/89475/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/89475",
     "image_alt": "Sex Differences in Fetal and Neonatal Outcomes, Volume II",
     "first_seen": "2026-12-01",
     "publisher": "Frontiers",
@@ -72730,7 +72188,7 @@
     "deadline": "2027-06-24",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88186/embodied-intelligence-for-adaptive-physical-interaction-mechanisms-compliance-and-actuation",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/88186/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88186",
     "image_alt": "Embodied Intelligence for Adaptive Physical Interaction: Mechanisms, Compliance, and Actuation",
     "first_seen": "2026-11-24",
     "publisher": "Frontiers",
@@ -72965,8 +72423,8 @@
     "deadline": "2027-06-25",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/89081/psychological-safety-in-sports-teams-and-organizations-interpersonal-interaction-relationships-and-independence",
-    "image_url": null,
-    "image_alt": null,
+    "image_url": "https://www.frontiersin.org/image/researchtopic/89081",
+    "image_alt": "Psychological Safety in Sports Teams and Organizations: Interpersonal Interaction, Relationships and Independence",
     "first_seen": "2026-12-08",
     "publisher": "Frontiers",
     "status": "open"
@@ -73018,7 +72476,7 @@
     "deadline": "2027-06-26",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88643/trustworthy-and-inclusive-ai-for-human-centered-digital-systems-explainability-accessibility-and-online-safety-in-cloud-enabled-applications",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/88643/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88643",
     "image_alt": "Trustworthy and Inclusive AI for Human-Centered Digital Systems: Explainability, Accessibility, and Online Safety in Cloud-Enabled Applications",
     "first_seen": "2026-12-09",
     "publisher": "Frontiers",
@@ -73756,8 +73214,8 @@
     "deadline": "2027-06-28",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/90215/post-cognitivism-in-cognitive-science-beyond-information-processing-and-mental-representations",
-    "image_url": null,
-    "image_alt": null,
+    "image_url": "https://www.frontiersin.org/image/researchtopic/90215",
+    "image_alt": "Post-Cognitivism in Cognitive Science: Beyond Information Processing and Mental Representations",
     "first_seen": "2026-12-11",
     "publisher": "Frontiers",
     "status": "open"
@@ -74439,7 +73897,7 @@
     "deadline": "2027-06-30",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/86311/computational-and-affective-dynamics-in-depression-multimodal-signals-psychological-mechanisms-and-ecological-monitoring",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/86311/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/86311",
     "image_alt": "Computational and Affective Dynamics in Depression: Multimodal Signals, Psychological Mechanisms, and Ecological Monitoring",
     "first_seen": "2026-11-17",
     "publisher": "Frontiers",
@@ -74768,7 +74226,7 @@
     "deadline": "2027-06-30",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88389/intelligent-clinical-decision-support-for-personalized-risk-stratification",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/88389/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88389",
     "image_alt": "Intelligent Clinical Decision Support for Personalized Risk Stratification",
     "first_seen": "2026-11-24",
     "publisher": "Frontiers",
@@ -74959,7 +74417,7 @@
     "deadline": "2027-06-30",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/85691/multi-omics-approaches-to-understand-the-evolution-and-adaptation-of-high-risk-bacterial-lineages",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/85691/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/85691",
     "image_alt": "Multi-omics Approaches to Understand the Evolution and Adaptation of High-Risk Bacterial Lineages",
     "first_seen": "2026-11-03",
     "publisher": "Frontiers",
@@ -75095,8 +74553,8 @@
     "deadline": "2027-06-30",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88731/personality-disorders-in-contemporary-digital-society",
-    "image_url": null,
-    "image_alt": null,
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88731",
+    "image_alt": "Personality Disorders in Contemporary Digital Society",
     "first_seen": "2026-11-13",
     "publisher": "Frontiers",
     "status": "open"
@@ -75422,7 +74880,7 @@
     "deadline": "2027-06-30",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/86832/the-exposome-in-multiple-sclerosis-environmental-lifestyle-microbial-and-biological-determinants-of-disease-susceptibility-and-progression",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/86832/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/86832",
     "image_alt": "The Exposome in Multiple Sclerosis: Environmental, Lifestyle, Microbial, and Biological Determinants of Disease Susceptibility and Progression.",
     "first_seen": "2026-11-17",
     "publisher": "Frontiers",
@@ -75700,7 +75158,7 @@
     "deadline": "2027-07-01",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/87467/brain-body-device-interactions-in-psychiatric-disorders-mechanisms-biomarkers-and-clinical-translation",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/87467/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/87467",
     "image_alt": "Brain–Body–Device Interactions in Psychiatric Disorders: Mechanisms, Biomarkers, and Clinical Translation",
     "first_seen": "2026-12-01",
     "publisher": "Frontiers",
@@ -76180,7 +75638,7 @@
     "deadline": "2027-07-02",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/90076/people-places-and-communities-lifestyles-and-psychological-pathways-to-sustainable-everyday-life-and-collective-climate-action",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/90076/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/90076",
     "image_alt": "People, Places, and Communities: Lifestyles and Psychological Pathways to Sustainable Everyday Life and Collective Climate Action",
     "first_seen": "2026-12-15",
     "publisher": "Frontiers",
@@ -76308,7 +75766,7 @@
     "deadline": "2027-07-03",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/90192/bridging-the-gap-equity-in-diagnosis-and-advanced-therapies-for-aging-populations-with-movement-disorders",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/90192/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/90192",
     "image_alt": "Bridging the Gap: Equity in Diagnosis and Advanced Therapies for Aging Populations with Movement Disorders",
     "first_seen": "2026-12-16",
     "publisher": "Frontiers",
@@ -76355,7 +75813,8 @@
       "Frontiers in Psychology"
     ],
     "domains": [
-      "neuroscience"
+      "neuroscience",
+      "psychology"
     ],
     "topics": [
       "decision neuroscience",
@@ -76598,6 +76057,38 @@
     "status": "open"
   },
   {
+    "id": "frontiers-e340113cb2",
+    "title": "Advances in Biomarkers of Mixed Brain Pathology in Late-Life Neuropsychiatric Disorders: Linking Mechanisms to Diagnosis, Prognosis and Treatment Response",
+    "summary": "Advances in Biomarkers of Mixed Brain Pathology in Late-Life Neuropsychiatric Disorders: Linking Mechanisms to Diagnosis, Prognosis and Treatment Response",
+    "journal": "Frontiers in Psychiatry",
+    "journals": [
+      "Frontiers in Psychiatry"
+    ],
+    "domains": [
+      "neuroscience",
+      "psychology"
+    ],
+    "topics": [
+      "mixed brain pathology",
+      "aging psychiatry",
+      "late-life neuropsychiatric disorders",
+      "mechanisms",
+      "diagnosis",
+      "prognosis",
+      "treatment response",
+      "Advances"
+    ],
+    "collection_type": "research_topic",
+    "deadline": "2027-07-04",
+    "deadline_status": "listed",
+    "url": "https://frontiersin.org/research-topics/90120/advances-in-biomarkers-of-mixed-brain-pathology-in-late-life-neuropsychiatric-disorders-linking-mechanisms-to-diagnosis-prognosis-and-treatment-response",
+    "image_url": "https://www.frontiersin.org/files/special%20topics/90120/thumb_400.jpg",
+    "image_alt": "Advances in Biomarkers of Mixed Brain Pathology in Late-Life Neuropsychiatric Disorders: Linking Mechanisms to Diagnosis, Prognosis and Treatment Response",
+    "first_seen": "2026-12-17",
+    "publisher": "Frontiers",
+    "status": "open"
+  },
+  {
     "id": "frontiers-8d4aee78bc",
     "title": "Amygdala-driven memory transformation: Mechanisms and implications",
     "summary": "Memories are not fixed at the moment of learning. Over hours and days, labile traces are stabilized, reorganized across hippocampal and cortical networks, and in some cases rewritten. The amygdala, and in particular the basolateral nucleus, sits at the center of this transformation.",
@@ -76630,6 +76121,100 @@
     "status": "open"
   },
   {
+    "id": "frontiers-4f07c5e684",
+    "title": "From Cellular Senescence to Neurodegeneration: Mechanisms Linking Brain Aging to Alzheimer's Disease Pathology",
+    "summary": "Advanced age is the greatest risk factor for Alzheimer's disease (AD), yet the cellular processes that connect an aging brain to amyloid-β and tau pathology are still not well defined. Cellular senescence, a state of cell-cycle arrest in which cells release a distinctive mix of signaling molecules, has emerged as one candidate link. Senescence-related changes have been reported in neurons, astrocytes, microglia and oligodendrocyte progenitor cells in mouse models and human brain tissue. Senescence also sits among the proposed hallmarks of aging, alongside impaired autophagy, mitochondrial dysfunction and chronic inflammation. Whether senescence causes AD pathology, results from it, or both, remains unresolved.",
+    "journal": "Frontiers in Aging Neuroscience",
+    "journals": [
+      "Frontiers in Aging Neuroscience"
+    ],
+    "domains": [
+      "neuroscience"
+    ],
+    "topics": [
+      "cellular senescence",
+      "brain aging",
+      "Alzheimer's disease",
+      "amyloid-β",
+      "tau pathology",
+      "mitochondrial dysfunction",
+      "proteostasis",
+      "autophagy"
+    ],
+    "collection_type": "research_topic",
+    "deadline": "2027-07-04",
+    "deadline_status": "listed",
+    "url": "https://frontiersin.org/research-topics/90412/from-cellular-senescence-to-neurodegeneration-mechanisms-linking-brain-aging-to-alzheimers-disease-pathology",
+    "image_url": "https://www.frontiersin.org/files/special%20topics/90412/thumb_400.jpg",
+    "image_alt": "From Cellular Senescence to Neurodegeneration: Mechanisms Linking Brain Aging to Alzheimer's Disease Pathology",
+    "first_seen": "2026-12-17",
+    "publisher": "Frontiers",
+    "status": "open"
+  },
+  {
+    "id": "frontiers-8ca4dd649d",
+    "title": "Game-Based Learning for Sustainability Education in Early Childhood and Primary Education",
+    "summary": "Sustainability education is increasingly important in early childhood and primary education, as children are expected not only to understand environmental and social challenges but also to develop the attitudes, competencies, and sense of agency needed to contribute to a sustainable future. However, sustainability issues such as climate change, biodiversity, responsible consumption, resource use, and the Sustainable Development Goals can be complex and abstract for young learners. Game-based learning provides opportunities to make these issues more accessible through interactive, experiential, and socially meaningful experiences. By incorporating goals, rules, narratives, feedback, collaboration, problem-solving, and decision-making, games can allow children to explore sustainability challenges and experience the consequences of different choices in engaging contexts. Despite growing interest in game-based learning and sustainability education, further research is needed to understand ",
+    "journal": "Frontiers in Psychology",
+    "journals": [
+      "Frontiers in Psychology"
+    ],
+    "domains": [
+      "psychology"
+    ],
+    "topics": [
+      "Game-Based Learning",
+      "Sustainability Education",
+      "Education for Sustainable Development",
+      "Early Childhood Education",
+      "Primary Education",
+      "Serious Games",
+      "Sustainable Development Goals",
+      "Learning Engagement"
+    ],
+    "collection_type": "research_topic",
+    "deadline": "2027-07-04",
+    "deadline_status": "listed",
+    "url": "https://frontiersin.org/research-topics/88973/game-based-learning-for-sustainability-education-in-early-childhood-and-primary-education",
+    "image_url": "https://www.frontiersin.org/files/special%20topics/88973/thumb_400.jpg",
+    "image_alt": "Game-Based Learning for Sustainability Education in Early Childhood and Primary Education",
+    "first_seen": "2026-12-17",
+    "publisher": "Frontiers",
+    "status": "open"
+  },
+  {
+    "id": "frontiers-e1553779b3",
+    "title": "Human Cognition and Physiological Regulation, Volume II – From Mental Effort to Motor Control",
+    "summary": "Research on cognition and physiological regulation examines how bodily states shape cognitive performance and how mental effort, in turn, affects the body. Sleep loss, stress and exercise can influence attention, learning, memory and decision-making. Attention helps people track changes in their surroundings as they move, while learning and memory support the acquisition and refinement of motor skills.",
+    "journal": "Frontiers in Cognition",
+    "journals": [
+      "Frontiers in Cognition"
+    ],
+    "domains": [
+      "neuroscience",
+      "psychology"
+    ],
+    "topics": [
+      "sleep",
+      "stress",
+      "physiological regulation",
+      "cognition",
+      "movement",
+      "Human",
+      "cognitive",
+      "Learning"
+    ],
+    "collection_type": "research_topic",
+    "deadline": "2027-07-04",
+    "deadline_status": "listed",
+    "url": "https://frontiersin.org/research-topics/90259/human-cognition-and-physiological-regulation-volume-ii---from-mental-effort-to-motor-control",
+    "image_url": null,
+    "image_alt": null,
+    "first_seen": "2026-12-17",
+    "publisher": "Frontiers",
+    "status": "open"
+  },
+  {
     "id": "frontiers-086eac609c",
     "title": "Neuromodulation and emerging technologies in communication and swallowing disorders",
     "summary": "Neuromodulation is rapidly emerging as a transformative approach for the rehabilitation of communication and swallowing disorders, driven by advances in neuroplasticity, network neuroscience, and precision rehabilitation. Increasing evidence supports the ability of non-invasive brain and peripheral stimulation to modulate neural circuits involved in swallowing, speech, language, and voice, creating new opportunities to enhance conventional rehabilitation. In particular, neurostimulation for post-stroke swallowing recovery has become a rapidly expanding field, while neuromodulatory approaches for aphasia, dysarthria, apraxia of speech, dysphonia, and other communication disorders are gaining increasing scientific and clinical attention. However, despite promising findings, the field remains characterized by substantial heterogeneity in stimulation protocols, therapeutic targets, outcome measures, and patient characteristics, highlighting the urgent need for robust, reproducible, and cli",
@@ -76658,6 +76243,38 @@
     "image_url": null,
     "image_alt": null,
     "first_seen": "2026-12-16",
+    "publisher": "Frontiers",
+    "status": "open"
+  },
+  {
+    "id": "frontiers-91d458b519",
+    "title": "Rewiring reward: Environmental enrichment as a path to recovery from addiction and compulsivity",
+    "summary": "Environmental enrichment refers to the enhancement of an individual's surroundings through increased complexity, novelty, and stimulation, including social interaction, physical activity, and cognitive challenge. In research, particularly in the fields of neurobiology and psychology, environmental enrichment has been shown to influence brain development, plasticity, and behavior. This area of research explores how varied and stimulating environments can alter neural pathways and impact mental health conditions, including addictive behaviors and compulsivity, from substance use disorders to behavioral addictions such as gaming and problematic social media use. Addictive behaviors, characterized by persistent and compulsive engagement in rewarding stimuli despite adverse consequences, are often studied through the lens of neurobiological mechanisms involving brain circuits related to reward and impulse control. In this context, environmental enrichment has emerged as a promising, non-pha",
+    "journal": "Frontiers in Behavioral Neuroscience",
+    "journals": [
+      "Frontiers in Behavioral Neuroscience"
+    ],
+    "domains": [
+      "neuroscience",
+      "psychology"
+    ],
+    "topics": [
+      "Environmental Enrichment",
+      "Therapy Neuroplasticity in Addiction",
+      "Reward Circuit Modulation",
+      "Compulsive Behavior Neurobiology",
+      "Impulse Control Interventions",
+      "Addiction Treatment Strategies",
+      "Cognitive Behavioral Change",
+      "mechanisms"
+    ],
+    "collection_type": "research_topic",
+    "deadline": "2027-07-04",
+    "deadline_status": "listed",
+    "url": "https://frontiersin.org/research-topics/88829/rewiring-reward-environmental-enrichment-as-a-path-to-recovery-from-addiction-and-compulsivity",
+    "image_url": null,
+    "image_alt": null,
+    "first_seen": "2026-12-17",
     "publisher": "Frontiers",
     "status": "open"
   },
@@ -77145,6 +76762,41 @@
     "image_alt": "Transmembrane signaling of cytokine and growth factor receptors",
     "first_seen": "2026-10-14",
     "publisher": "Nature Portfolio",
+    "status": "open"
+  },
+  {
+    "id": "frontiers-f7e08c3214",
+    "title": "AI-Driven Biomedical Signal Processing for Wearable and Personalized Healthcare",
+    "summary": "This Research Topic aims to advance artificial intelligence (AI)-driven biomedical signal processing for wearable, continuous, and personalized healthcare. Despite significant advances in AI-based biomedical signal analysis, substantial gaps remain between laboratory-level performance and reliable operation in real-world and clinical environments. Major challenges include signal artifacts, limited sensing channels, inter- and intra-individual variability, limited annotated datasets, and constraints on computational resources and power consumption. It seeks to address these challenges by integrating advanced signal processing, machine learning and deep learning, multimodal physiological sensing, efficient edge computing, and personalized modeling. Particular emphasis is placed on the transition from retrospective signal classification to real-time monitoring, disease prediction, early warning, and clinically meaningful decision support. By bridging algorithm development, wearable system",
+    "journal": "Frontiers in Signal Processing",
+    "journals": [
+      "Frontiers in Signal Processing",
+      "Frontiers in Digital Health",
+      "Frontiers in Human Neuroscience"
+    ],
+    "domains": [
+      "neuroscience",
+      "psychology",
+      "hci"
+    ],
+    "topics": [
+      "biomedical signal processing",
+      "wearable sensors",
+      "AI",
+      "deep learning",
+      "personalized healthcare",
+      "edge computing",
+      "multimodal sensing",
+      "real-time monitoring"
+    ],
+    "collection_type": "research_topic",
+    "deadline": "2027-07-15",
+    "deadline_status": "listed",
+    "url": "https://frontiersin.org/research-topics/90110/ai-driven-biomedical-signal-processing-for-wearable-and-personalized-healthcare",
+    "image_url": "https://www.frontiersin.org/files/special%20topics/90110/thumb_400.jpg",
+    "image_alt": "AI-Driven Biomedical Signal Processing for Wearable and Personalized Healthcare",
+    "first_seen": "2026-12-17",
+    "publisher": "Frontiers",
     "status": "open"
   },
   {
@@ -77756,7 +77408,7 @@
     "deadline": "2027-07-24",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/87678/opioids-stress-and-motivation-neural-mechanisms-linking-reward-and-mood",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/87678/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/87678",
     "image_alt": "Opioids, stress and motivation: Neural mechanisms linking reward and mood",
     "first_seen": "2026-11-17",
     "publisher": "Frontiers",
@@ -78766,7 +78418,7 @@
     "deadline": "2027-07-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88995/demonstrating-the-value-of-one-health-evidence-across-human-animal-and-ecosystem-health",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/88995/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88995",
     "image_alt": "Demonstrating the value of One Health: evidence across human, animal, and ecosystem health",
     "first_seen": "2026-11-17",
     "publisher": "Frontiers",
@@ -78917,7 +78569,7 @@
     "deadline": "2027-07-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/87802/psychological-mechanisms-underlying-active-and-technology-enhanced-learning-in-stem-education",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/87802/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/87802",
     "image_alt": "Psychological Mechanisms Underlying Active and Technology-Enhanced Learning in STEM Education",
     "first_seen": "2026-10-27",
     "publisher": "Frontiers",
@@ -80531,7 +80183,7 @@
     "deadline": "2027-08-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/89524/21st-century-learning-skills-leveraging-the-learners-soulful-faculties",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/89524/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/89524",
     "image_alt": "21st Century Learning Skills: Leveraging the Learners’ Soulful Faculties",
     "first_seen": "2026-11-28",
     "publisher": "Frontiers",
@@ -81330,8 +80982,8 @@
     "deadline": "2027-09-10",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/87491/test-takers-behind-the-algorithm-psychological-socioemotional-and-equity-consequences-of-ai-scored-language-assessment",
-    "image_url": null,
-    "image_alt": null,
+    "image_url": "https://www.frontiersin.org/image/researchtopic/87491",
+    "image_alt": "Test-Takers Behind the Algorithm: Psychological, Socioemotional, and Equity Consequences of AI-Scored Language Assessment",
     "first_seen": "2026-10-22",
     "publisher": "Frontiers",
     "status": "open"
@@ -81394,7 +81046,7 @@
     "deadline": "2027-09-12",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/86876/ethical-and-sustainable-ai-in-software-engineering",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/86876/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/86876",
     "image_alt": "Ethical and Sustainable AI in Software Engineering",
     "first_seen": "2026-11-17",
     "publisher": "Frontiers",
@@ -81799,6 +81451,80 @@
     "status": "open"
   },
   {
+    "id": "nature-psychology-a1e8c4d056",
+    "title": "From perception to action: Vision-language-action models for embodied intelligence",
+    "summary": "This Collection invites original research that leverages real-world applications and physical systems to explore and enhance the adaptability and generalisability of intelligent agents.",
+    "journal": "Scientific Reports",
+    "journals": [
+      "Scientific Reports"
+    ],
+    "domains": [],
+    "topics": [
+      "Applications",
+      "language",
+      "perception",
+      "Embodied Intelligence",
+      "vision",
+      "Vision-language-action models"
+    ],
+    "collection_type": "collection",
+    "deadline": "2027-09-16",
+    "deadline_status": "listed",
+    "url": "https://nature.com/collections/ieddcgdidf",
+    "image_url": "https://media.springernature.com/lw630/nature-cms/uploads/collections/COL-21416_hero_image_1200x675-18e63f67665fdf538bf61c46ebb7a6bb.jpg",
+    "image_alt": "From perception to action: Vision-language-action models for embodied intelligence",
+    "first_seen": "2026-12-17",
+    "publisher": "Nature Portfolio",
+    "status": "open"
+  },
+  {
+    "id": "nature-psychology-678cf7ef59",
+    "title": "Quantum nanostructures in photonics and computing",
+    "summary": "This Collection invites research on engineered nanostructures such as quantum dots, semiconductor nanostructures, and nanowires, enabling quantum information processing, light manipulation, and coherent control.",
+    "journal": "Scientific Reports",
+    "journals": [
+      "Scientific Reports"
+    ],
+    "domains": [
+      "robotics"
+    ],
+    "topics": [
+      "Control"
+    ],
+    "collection_type": "collection",
+    "deadline": "2027-09-16",
+    "deadline_status": "listed",
+    "url": "https://nature.com/collections/beifacdbcb",
+    "image_url": "https://media.springernature.com/lw630/nature-cms/uploads/collections/CFP-134f85ef6adfb8be90d4411370965524.jpg",
+    "image_alt": "Quantum nanostructures in photonics and computing",
+    "first_seen": "2026-12-17",
+    "publisher": "Nature Portfolio",
+    "status": "open"
+  },
+  {
+    "id": "nature-psychology-3e299abefd",
+    "title": "Single-molecule physical chemistry",
+    "summary": "This Collection aims to bring together original research that develop single-molecule methodologies, investigate fundamental molecular dynamics, or apply single-molecule tools to catalysis, biomolecular processes, and nanoscale materials.",
+    "journal": "Scientific Reports",
+    "journals": [
+      "Scientific Reports"
+    ],
+    "domains": [],
+    "topics": [
+      "molecular",
+      "methodologies"
+    ],
+    "collection_type": "collection",
+    "deadline": "2027-09-16",
+    "deadline_status": "listed",
+    "url": "https://nature.com/collections/jibiajdeji",
+    "image_url": "https://media.springernature.com/lw630/nature-cms/uploads/collections/CFP_GettyImages-561093923-f5184438368da5db6affff01bf415115.jpg",
+    "image_alt": "Single-molecule physical chemistry",
+    "first_seen": "2026-12-17",
+    "publisher": "Nature Portfolio",
+    "status": "open"
+  },
+  {
     "id": "frontiers-b56c77c08f",
     "title": "Building Resilience in Humanitarian Settings: From Individual Capacities to Socio-Ecological and Structural Approaches",
     "summary": "Background",
@@ -81827,6 +81553,36 @@
     "image_alt": null,
     "first_seen": "2026-10-01",
     "publisher": "Frontiers",
+    "status": "open"
+  },
+  {
+    "id": "springer-bmc-neurology-a0cb0bde02",
+    "title": "Clinical implications of gender and population diversity in neurological disorders",
+    "summary": "The intricate interplay between sex, gender, population diversity, and neurological disorders has far-reaching implications for clinical outcomes and therapeutic responses. Understanding these dynamics is es...",
+    "journal": "BMC Neurology",
+    "journals": [
+      "BMC Neurology"
+    ],
+    "domains": [
+      "psychology"
+    ],
+    "topics": [
+      "clinical",
+      "outcomes",
+      "neurological disorders",
+      "Diversity",
+      "Population",
+      "gender",
+      "Clinical outcomes"
+    ],
+    "collection_type": "collection",
+    "deadline": "2027-09-17",
+    "deadline_status": "listed",
+    "url": "https://link.springer.com/collections/ehddffjici",
+    "image_url": null,
+    "image_alt": null,
+    "first_seen": "2026-12-10",
+    "publisher": "Springer Nature",
     "status": "open"
   },
   {
@@ -82013,7 +81769,7 @@
     "deadline": "2027-09-26",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/90463/sport-across-the-lifespan-a-double-edged-sword-for-motor-and-cognitive-aging",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/90463/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/90463",
     "image_alt": "Sport across the lifespan: a double-edged sword for motor and cognitive aging",
     "first_seen": "2026-12-16",
     "publisher": "Frontiers",
@@ -82479,7 +82235,7 @@
     "deadline": "2027-10-31",
     "deadline_status": "listed",
     "url": "https://frontiersin.org/research-topics/88809/interactions-between-toxins-and-membrane-receptors-a-variety-of-deleterious-or-virtuous-consequences",
-    "image_url": "https://www.frontiersin.org/files/special%20topics/88809/thumb_400.jpg",
+    "image_url": "https://www.frontiersin.org/image/researchtopic/88809",
     "image_alt": "Interactions between toxins and membrane receptors: a variety of deleterious or virtuous consequences",
     "first_seen": "2026-12-01",
     "publisher": "Frontiers",
@@ -85449,34 +85205,6 @@
     "url": "https://frontiersin.org/research-topics/60707/evidence-of-off-label-drug-use-to-reduce-dementia",
     "image_url": "https://www.frontiersin.org/image/researchtopic/60707",
     "image_alt": "Evidence of Off-Label Drug Use to Reduce Dementia",
-    "first_seen": "2026-08-27",
-    "publisher": "Frontiers",
-    "status": "open"
-  },
-  {
-    "id": "frontiers-7e904c9d7e",
-    "title": "Evidencing the Impact of Human-Animal Interaction for Those Living with Mental Health Problems - Volume 2",
-    "summary": "Following the success of the first volume of this Research Topic, Frontiers in Psychiatry is pleased to launch this second volume, Evidencing the Impact of Human-Animal Interaction for Those Living with Mental Health Problems - Volume 2.",
-    "journal": "Frontiers in Psychiatry",
-    "journals": [
-      "Frontiers in Psychiatry"
-    ],
-    "domains": [
-      "psychology"
-    ],
-    "topics": [
-      "Human animal interaction",
-      "Human",
-      "Mental Health",
-      "Psychiatry",
-      "interaction"
-    ],
-    "collection_type": "research_topic",
-    "deadline": null,
-    "deadline_status": "not_listed",
-    "url": "https://frontiersin.org/research-topics/72034/evidencing-the-impact-of-human-animal-interaction-for-those-living-with-mental-health-problems---volume-2",
-    "image_url": "https://www.frontiersin.org/image/researchtopic/72034",
-    "image_alt": "Evidencing the Impact of Human-Animal Interaction for Those Living with Mental Health Problems - Volume 2",
     "first_seen": "2026-08-27",
     "publisher": "Frontiers",
     "status": "open"
