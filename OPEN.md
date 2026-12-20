@@ -1,19 +1,9 @@
 # Open calls
 
-Generated 2026-12-19. Sorted by deadline.
+Generated 2026-12-20. Sorted by deadline.
 
 | Deadline | Title | Journal | Fields | Type | URL |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-19 | Brain-computer interface challenges and solutions for communication and cognitive-linguistic development or assessment | Frontiers in Human Neuroscience | Neuroscience, Psychology | Research Topic | https://frontiersin.org/research-topics/79959/brain-computer-interface-challenges-and-solutions-for-communication-and-cognitive-linguistic-development-or-assessment |
-| 2026-12-19 | Catalysis in energy devices | Scientific Reports |  | Collection | https://nature.com/collections/iighbfcihe |
-| 2026-12-19 | Digital phenotyping and neuro-simulations: Scaling precision neuroscience via IT | Frontiers in Computational Neuroscience | Neuroscience | Research Topic | https://frontiersin.org/research-topics/79889/digital-phenotyping-and-neuro-simulations-scaling-precision-neuroscience-via-it |
-| 2026-12-19 | Microbial and Fungal Drivers of Ecological Restoration in Polluted Environments: Advances, Challenges and Future Pathways | Frontiers in Ecology and Evolution | Psychology | Research Topic | https://frontiersin.org/research-topics/80074/microbial-and-fungal-drivers-of-ecological-restoration-in-polluted-environments-advances-challenges-and-future-pathways |
-| 2026-12-19 | Mindfulness in Psychotherapy: State of the Art, Current Advances, and Future Perspectives | Frontiers in Psychology | Psychology | Research Topic | https://frontiersin.org/research-topics/80110/mindfulness-in-psychotherapy-state-of-the-art-current-advances-and-future-perspectives |
-| 2026-12-19 | Opioid and Non-Opioid Drug Discovery and Molecular Mechanisms | Scientific Reports |  | Collection | https://nature.com/collections/ehdddcgecd |
-| 2026-12-19 | Swarm Robotics | npj Robotics | HRI, Robotics | Collection | https://nature.com/collections/fhhcicdjad |
-| 2026-12-19 | The Third Dimension of Urban Ecology: Biological Processes and Adaptation in High-Density Environments | Frontiers in Ecology and Evolution | Psychology | Research Topic | https://frontiersin.org/research-topics/77386/the-third-dimension-of-urban-ecology-biological-processes-and-adaptation-in-high-density-environments |
-| 2026-12-19 | Virtual reality as a tool for cognitive and sensory modulation | Frontiers in Human Neuroscience | Neuroscience, Psychology | Research Topic | https://frontiersin.org/research-topics/79918/virtual-reality-as-a-tool-for-cognitive-and-sensory-modulation |
-| 2026-12-19 | Why the Autonomic Nervous System Should Not Be Overlooked in Modern Neuroscience | Frontiers in Neuroscience | Neuroscience | Research Topic | https://frontiersin.org/research-topics/80091/why-the-autonomic-nervous-system-should-not-be-overlooked-in-modern-neuroscience |
 | 2026-12-20 | Advancing Health Equity and Wellbeing for Migrants and Refugees in the Global North | Frontiers in Public Health | Psychology | Research Topic | https://frontiersin.org/research-topics/77425/advancing-health-equity-and-wellbeing-for-migrants-and-refugees-in-the-global-north |
 | 2026-12-20 | Advancing Soft Technology: Innovative Sensing Solutions for Next-Generation Biomedical Applications | Frontiers in Robotics and AI | Robotics | Research Topic | https://frontiersin.org/research-topics/73814/advancing-soft-technology-innovative-sensing-solutions-for-next-generation-biomedical-applications |
 | 2026-12-20 | Aging: Challenges and Opportunities for Inclusion and Active Participation - Volume III | Frontiers in Psychology | Psychology | Research Topic | https://frontiersin.org/research-topics/82299/aging-challenges-and-opportunities-for-inclusion-and-active-participation---volume-iii |
