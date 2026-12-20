@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-19T00:28:57Z",
+  "checked_at": "2026-12-19T23:52:16Z",
   "sources": {
     "nature-psychology": {
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 636,
+      "parsed": 634,
       "pages": 64,
       "error": null
     },
@@ -43,16 +43,16 @@
     },
     "frontiers-psychology": {
       "enabled": true,
-      "ok": true,
+      "ok": false,
       "http_status": 200,
-      "parsed": 3503,
+      "parsed": 0,
       "pages": 146,
-      "error": null,
+      "error": "incomplete listing: parsed 3489 of 3498",
       "deadline_enrichment": {
-        "checked_at": "2026-12-19T00:47:38Z",
+        "checked_at": "2026-12-20T00:18:05Z",
         "target_count": 400,
         "attempted": 400,
-        "unavailable": 0,
+        "unavailable": 3,
         "errors": {
           "frontiers-psychology-a866dee1b1": {
             "url": "https://frontiersin.org/research-topics/77027/ai-and-the-future-of-well-being-navigating-the-promise-and-perils-of-positive-psychology",
@@ -64,13 +64,13 @@
             "url": "https://frontiersin.org/research-topics/73981/mental-health-and-suicide-prevention-in-sensory-impairment-populations-volume-ii",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-18T00:54:36Z"
+            "checked_at": "2026-12-20T00:27:09Z"
           },
           "frontiers-26749dbc9f": {
             "url": "https://frontiersin.org/research-topics/79710/towards-inclusive-education-with-interactive-ai-and-social-robotics",
             "error": "http 404",
             "http_status": 404,
-            "checked_at": "2026-12-18T00:54:36Z"
+            "checked_at": "2026-12-20T00:27:10Z"
           },
           "frontiers-3da580dc8f": {
             "url": "https://frontiersin.org/research-topics/72145/bio-inspired-robots-at-the-air-water-interface",
@@ -269,18 +269,24 @@
             "error": "http 404",
             "http_status": 404,
             "checked_at": "2026-12-18T00:54:41Z"
+          },
+          "frontiers-afef5acc36": {
+            "url": "https://frontiersin.org/research-topics/78140/autism-spectrum-disorders-and-metal-dyshomeostasis-volume-iii",
+            "error": "http 404",
+            "http_status": 404,
+            "checked_at": "2026-12-20T00:23:40Z"
           }
         },
-        "checked": 400,
-        "listed": 312,
-        "with_deadline": 312,
+        "checked": 397,
+        "listed": 310,
+        "with_deadline": 310,
         "not_listed": 0,
-        "failed": 0,
+        "failed": 3,
         "rate_limited": 0,
-        "parse_errors": 88,
+        "parse_errors": 87,
         "forbidden": 0,
-        "remaining": 38,
-        "metadata_updated": 240
+        "remaining": 37,
+        "metadata_updated": 247
       }
     },
     "frontiers-robotics-ai": {
@@ -295,25 +301,25 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 1105,
-      "pages": 47,
+      "parsed": 1104,
+      "pages": 46,
       "error": null
     },
     "frontiers-psychiatry": {
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 1982,
+      "parsed": 1980,
       "pages": 83,
       "error": null
     },
     "frontiers-neuroscience": {
       "enabled": true,
-      "ok": true,
+      "ok": false,
       "http_status": 200,
-      "parsed": 2245,
+      "parsed": 0,
       "pages": 94,
-      "error": null
+      "error": "incomplete listing: parsed 2243 of 2246"
     },
     "frontiers-neurology": {
       "enabled": true,
@@ -415,7 +421,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 862,
+      "parsed": 861,
       "pages": 36,
       "error": null
     },
@@ -1009,6 +1015,16 @@
   },
   "failed_sources": [
     {
+      "key": "frontiers-psychology",
+      "http_status": 200,
+      "error": "incomplete listing: parsed 3489 of 3498"
+    },
+    {
+      "key": "frontiers-neuroscience",
+      "http_status": 200,
+      "error": "incomplete listing: parsed 2243 of 2246"
+    },
+    {
       "key": "taylor-francis-special-issues",
       "http_status": 404,
       "error": "http 404"
@@ -1021,14 +1037,14 @@
       "error": "http 403"
     }
   ],
-  "degraded": true,
+  "degraded": false,
   "frontiers_detail": {
     "publisher": "Frontiers",
     "deadline_enrichment": {
-      "checked_at": "2026-12-19T00:47:38Z",
+      "checked_at": "2026-12-20T00:18:05Z",
       "target_count": 400,
       "attempted": 400,
-      "unavailable": 0,
+      "unavailable": 3,
       "errors": {
         "frontiers-psychology-a866dee1b1": {
           "url": "https://frontiersin.org/research-topics/77027/ai-and-the-future-of-well-being-navigating-the-promise-and-perils-of-positive-psychology",
@@ -1040,13 +1056,13 @@
           "url": "https://frontiersin.org/research-topics/73981/mental-health-and-suicide-prevention-in-sensory-impairment-populations-volume-ii",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-18T00:54:36Z"
+          "checked_at": "2026-12-20T00:27:09Z"
         },
         "frontiers-26749dbc9f": {
           "url": "https://frontiersin.org/research-topics/79710/towards-inclusive-education-with-interactive-ai-and-social-robotics",
           "error": "http 404",
           "http_status": 404,
-          "checked_at": "2026-12-18T00:54:36Z"
+          "checked_at": "2026-12-20T00:27:10Z"
         },
         "frontiers-3da580dc8f": {
           "url": "https://frontiersin.org/research-topics/72145/bio-inspired-robots-at-the-air-water-interface",
@@ -1245,30 +1261,24 @@
           "error": "http 404",
           "http_status": 404,
           "checked_at": "2026-12-18T00:54:41Z"
+        },
+        "frontiers-afef5acc36": {
+          "url": "https://frontiersin.org/research-topics/78140/autism-spectrum-disorders-and-metal-dyshomeostasis-volume-iii",
+          "error": "http 404",
+          "http_status": 404,
+          "checked_at": "2026-12-20T00:23:40Z"
         }
       },
-      "checked": 400,
-      "listed": 312,
-      "with_deadline": 312,
+      "checked": 397,
+      "listed": 310,
+      "with_deadline": 310,
       "not_listed": 0,
-      "failed": 0,
+      "failed": 3,
       "rate_limited": 0,
-      "parse_errors": 88,
+      "parse_errors": 87,
       "forbidden": 0,
-      "remaining": 38,
-      "metadata_updated": 240
+      "remaining": 37,
+      "metadata_updated": 247
     }
-  },
-  "collection_deadline_checks": {
-    "checked_at": "2026-12-19T00:57:32.109139+00:00",
-    "attempted": 0,
-    "checked": 0,
-    "updated": 0,
-    "listed": 0,
-    "not_listed": 0,
-    "closed": 0,
-    "unknown": 0,
-    "errors": {},
-    "remaining": 0
   }
 }
