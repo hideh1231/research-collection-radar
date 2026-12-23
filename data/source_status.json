@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T03:21:35Z",
+  "checked_at": "2026-12-23T01:23:43Z",
   "sources": {
     "nature-psychology": {
       "enabled": true,
@@ -21,7 +21,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 195,
+      "parsed": 194,
       "pages": 20,
       "error": null
     },
@@ -45,14 +45,14 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 3508,
+      "parsed": 3510,
       "pages": 147,
       "error": null,
       "deadline_enrichment": {
-        "checked_at": "2026-12-22T03:09:12Z",
+        "checked_at": "2026-12-23T01:48:43Z",
         "target_count": 400,
         "attempted": 400,
-        "unavailable": 22,
+        "unavailable": 0,
         "errors": {
           "frontiers-psychology-a866dee1b1": {
             "url": "https://frontiersin.org/research-topics/77027/ai-and-the-future-of-well-being-navigating-the-promise-and-perils-of-positive-psychology",
@@ -187,16 +187,16 @@
             "checked_at": "2026-12-22T03:17:47Z"
           }
         },
-        "checked": 378,
-        "listed": 314,
-        "with_deadline": 314,
-        "not_listed": 0,
-        "failed": 22,
+        "checked": 400,
+        "listed": 299,
+        "with_deadline": 299,
+        "not_listed": 1,
+        "failed": 0,
         "rate_limited": 0,
-        "parse_errors": 64,
+        "parse_errors": 100,
         "forbidden": 0,
-        "remaining": 467,
-        "metadata_updated": 208
+        "remaining": 442,
+        "metadata_updated": 238
       }
     },
     "frontiers-robotics-ai": {
@@ -219,7 +219,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 1984,
+      "parsed": 1985,
       "pages": 83,
       "error": null
     },
@@ -227,7 +227,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 2246,
+      "parsed": 2249,
       "pages": 94,
       "error": null
     },
@@ -243,7 +243,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 496,
+      "parsed": 497,
       "pages": 21,
       "error": null
     },
@@ -275,7 +275,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 128,
+      "parsed": 129,
       "pages": 6,
       "error": null
     },
@@ -299,7 +299,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 370,
+      "parsed": 371,
       "pages": 16,
       "error": null
     },
@@ -345,14 +345,8 @@
     },
     "sciencedirect-cfp": {
       "enabled": false,
-      "ok": true,
-      "http_status": null,
-      "parsed": 2773,
-      "pages": 1,
-      "error": null,
-      "ingest": "listing-html/sciencedirect-cfp.html",
-      "dropped_unclassified": 2722,
-      "skipped_closed": 9
+      "skipped": "disabled",
+      "reason": "GitHub Actions GET returns 403 and robots.txt is itself a wall page. Do not GET this listing from Actions. Ingest a rendered browse page with the listing-ingest workflow or --ingest-html. Do not crawl special-issue detail pages. Keep cards whose journal is on the watched-journal allowlist."
     },
     "springer-bmc-psychology": {
       "enabled": true,
@@ -532,13 +526,8 @@
     },
     "apa-cfp": {
       "enabled": false,
-      "ok": true,
-      "http_status": null,
-      "parsed": 58,
-      "pages": 1,
-      "error": null,
-      "ingest": "listing-html/apa-cfp.html",
-      "skipped_closed": 19
+      "skipped": "disabled",
+      "reason": "GitHub Actions GET returns Incapsula. The listing-ingest workflow tries this one listing page weekly; if the wall remains, it records status and skips. A rendered snapshot can be ingested with --ingest-html."
     },
     "royal-society-rsos": {
       "enabled": false,
@@ -635,13 +624,8 @@
     },
     "josa-a-features": {
       "enabled": false,
-      "ok": true,
-      "http_status": null,
-      "parsed": 1,
-      "pages": 1,
-      "error": null,
-      "ingest": "listing-html/josa-a-features.html",
-      "skipped_closed": 1
+      "skipped": "disabled",
+      "reason": "Optica feature listing is often a bot wall from datacenter IPs. listing-ingest tries headed Chrome."
     },
     "wiley-bjp": {
       "enabled": false,
@@ -939,13 +923,28 @@
       "error": null
     }
   },
+  "failed_sources": [
+    {
+      "key": "taylor-francis-special-issues",
+      "http_status": 404,
+      "error": "http 404"
+    }
+  ],
+  "tolerated_failures": [
+    {
+      "key": "plos-collections",
+      "http_status": 403,
+      "error": "http 403"
+    }
+  ],
+  "degraded": true,
   "frontiers_detail": {
     "publisher": "Frontiers",
     "deadline_enrichment": {
-      "checked_at": "2026-12-22T03:09:12Z",
+      "checked_at": "2026-12-23T01:48:43Z",
       "target_count": 400,
       "attempted": 400,
-      "unavailable": 22,
+      "unavailable": 0,
       "errors": {
         "frontiers-psychology-a866dee1b1": {
           "url": "https://frontiersin.org/research-topics/77027/ai-and-the-future-of-well-being-navigating-the-promise-and-perils-of-positive-psychology",
@@ -1080,31 +1079,16 @@
           "checked_at": "2026-12-22T03:17:47Z"
         }
       },
-      "checked": 378,
-      "listed": 314,
-      "with_deadline": 314,
-      "not_listed": 0,
-      "failed": 22,
+      "checked": 400,
+      "listed": 299,
+      "with_deadline": 299,
+      "not_listed": 1,
+      "failed": 0,
       "rate_limited": 0,
-      "parse_errors": 64,
+      "parse_errors": 100,
       "forbidden": 0,
-      "remaining": 467,
-      "metadata_updated": 208
+      "remaining": 442,
+      "metadata_updated": 238
     }
-  },
-  "collection_deadline_checks": {
-    "checked_at": "2026-12-22T03:19:30.909304+00:00",
-    "attempted": 0,
-    "checked": 0,
-    "updated": 0,
-    "listed": 0,
-    "not_listed": 0,
-    "closed": 0,
-    "unknown": 0,
-    "errors": {},
-    "remaining": 0
-  },
-  "failed_sources": [],
-  "tolerated_failures": [],
-  "degraded": false
+  }
 }
