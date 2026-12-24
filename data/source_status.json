@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-23T01:23:43Z",
+  "checked_at": "2026-12-24T01:27:54Z",
   "sources": {
     "nature-psychology": {
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 633,
+      "parsed": 634,
       "pages": 64,
       "error": null
     },
@@ -29,7 +29,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 77,
+      "parsed": 76,
       "pages": 8,
       "error": null
     },
@@ -45,14 +45,14 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 3510,
+      "parsed": 3508,
       "pages": 147,
       "error": null,
       "deadline_enrichment": {
-        "checked_at": "2026-12-23T01:48:43Z",
+        "checked_at": "2026-12-24T01:50:28Z",
         "target_count": 400,
         "attempted": 400,
-        "unavailable": 0,
+        "unavailable": 3,
         "errors": {
           "frontiers-psychology-a866dee1b1": {
             "url": "https://frontiersin.org/research-topics/77027/ai-and-the-future-of-well-being-navigating-the-promise-and-perils-of-positive-psychology",
@@ -185,18 +185,36 @@
             "error": "http 404",
             "http_status": 404,
             "checked_at": "2026-12-22T03:17:47Z"
+          },
+          "frontiers-7db6bc80de": {
+            "url": "https://frontiersin.org/research-topics/85765/cognitive-diversity-and-interaction-costs-in-digital-environments",
+            "error": "http 404",
+            "http_status": 404,
+            "checked_at": "2026-12-24T01:54:12Z"
+          },
+          "frontiers-e4d30fb5a3": {
+            "url": "https://frontiersin.org/research-topics/85932/navigating-identity-today-developmental-and-sociocultural-dimensions-of-gender-dysphoria-in-adolescents-and-young-adults",
+            "error": "http 404",
+            "http_status": 404,
+            "checked_at": "2026-12-24T01:56:18Z"
+          },
+          "frontiers-bcfa70e2f2": {
+            "url": "https://frontiersin.org/research-topics/87987/victimization-in-sexual-and-reproductive-health-violence-coercion-discrimination-and-stigma---volume-ii",
+            "error": "http 404",
+            "http_status": 404,
+            "checked_at": "2026-12-24T01:58:38Z"
           }
         },
-        "checked": 400,
-        "listed": 299,
-        "with_deadline": 299,
-        "not_listed": 1,
-        "failed": 0,
+        "checked": 397,
+        "listed": 387,
+        "with_deadline": 387,
+        "not_listed": 0,
+        "failed": 3,
         "rate_limited": 0,
-        "parse_errors": 100,
+        "parse_errors": 10,
         "forbidden": 0,
-        "remaining": 442,
-        "metadata_updated": 238
+        "remaining": 159,
+        "metadata_updated": 219
       }
     },
     "frontiers-robotics-ai": {
@@ -211,7 +229,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 1108,
+      "parsed": 1110,
       "pages": 47,
       "error": null
     },
@@ -227,7 +245,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 2249,
+      "parsed": 2252,
       "pages": 94,
       "error": null
     },
@@ -235,7 +253,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 1694,
+      "parsed": 1695,
       "pages": 71,
       "error": null
     },
@@ -243,7 +261,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 497,
+      "parsed": 496,
       "pages": 21,
       "error": null
     },
@@ -331,8 +349,8 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 862,
-      "pages": 36,
+      "parsed": 865,
+      "pages": 37,
       "error": null
     },
     "frontiers-veterinary-science": {
@@ -941,10 +959,10 @@
   "frontiers_detail": {
     "publisher": "Frontiers",
     "deadline_enrichment": {
-      "checked_at": "2026-12-23T01:48:43Z",
+      "checked_at": "2026-12-24T01:50:28Z",
       "target_count": 400,
       "attempted": 400,
-      "unavailable": 0,
+      "unavailable": 3,
       "errors": {
         "frontiers-psychology-a866dee1b1": {
           "url": "https://frontiersin.org/research-topics/77027/ai-and-the-future-of-well-being-navigating-the-promise-and-perils-of-positive-psychology",
@@ -1077,30 +1095,36 @@
           "error": "http 404",
           "http_status": 404,
           "checked_at": "2026-12-22T03:17:47Z"
+        },
+        "frontiers-7db6bc80de": {
+          "url": "https://frontiersin.org/research-topics/85765/cognitive-diversity-and-interaction-costs-in-digital-environments",
+          "error": "http 404",
+          "http_status": 404,
+          "checked_at": "2026-12-24T01:54:12Z"
+        },
+        "frontiers-e4d30fb5a3": {
+          "url": "https://frontiersin.org/research-topics/85932/navigating-identity-today-developmental-and-sociocultural-dimensions-of-gender-dysphoria-in-adolescents-and-young-adults",
+          "error": "http 404",
+          "http_status": 404,
+          "checked_at": "2026-12-24T01:56:18Z"
+        },
+        "frontiers-bcfa70e2f2": {
+          "url": "https://frontiersin.org/research-topics/87987/victimization-in-sexual-and-reproductive-health-violence-coercion-discrimination-and-stigma---volume-ii",
+          "error": "http 404",
+          "http_status": 404,
+          "checked_at": "2026-12-24T01:58:38Z"
         }
       },
-      "checked": 400,
-      "listed": 299,
-      "with_deadline": 299,
-      "not_listed": 1,
-      "failed": 0,
+      "checked": 397,
+      "listed": 387,
+      "with_deadline": 387,
+      "not_listed": 0,
+      "failed": 3,
       "rate_limited": 0,
-      "parse_errors": 100,
+      "parse_errors": 10,
       "forbidden": 0,
-      "remaining": 442,
-      "metadata_updated": 238
+      "remaining": 159,
+      "metadata_updated": 219
     }
-  },
-  "collection_deadline_checks": {
-    "checked_at": "2026-12-23T02:00:59.483970+00:00",
-    "attempted": 0,
-    "checked": 0,
-    "updated": 0,
-    "listed": 0,
-    "not_listed": 0,
-    "closed": 0,
-    "unknown": 0,
-    "errors": {},
-    "remaining": 0
   }
 }
