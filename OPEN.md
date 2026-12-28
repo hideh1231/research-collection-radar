@@ -1,15 +1,9 @@
 # Open calls
 
-Generated 2026-12-27. Sorted by deadline.
+Generated 2026-12-28. Sorted by deadline.
 
 | Deadline | Title | Journal | Fields | Type | URL |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-27 | Bringing Dimensional Models of Personality Disorders (AMPD and ICD-11) into Practice: Implementation, Adaptation, and Real-World Challenges | Frontiers in Psychiatry | Psychology | Research Topic | https://frontiersin.org/research-topics/80504/bringing-dimensional-models-of-personality-disorders-ampd-and-icd-11-into-practice-implementation-adaptation-and-real-world-challenges |
-| 2026-12-27 | Community Series in Trends in Neuroimmunology: cross-talk between brain-resident and peripheral immune cells in both health and disease, volume IV | Frontiers in Immunology | Neuroscience | Research Topic | https://frontiersin.org/research-topics/82270/community-series-in-trends-in-neuroimmunology-cross-talk-between-brain-resident-and-peripheral-immune-cells-in-both-health-and-disease-volume-iv |
-| 2026-12-27 | Digital Innovations in Veterinary Epidemiology: Tools for Disease Forecasting, Surveillance and Risk Management | Frontiers in Veterinary Science | Psychology | Research Topic | https://frontiersin.org/research-topics/74080/digital-innovations-in-veterinary-epidemiology-tools-for-disease-forecasting-surveillance-and-risk-management |
-| 2026-12-27 | Emerging Omics and Artificial Intelligence Approaches to Transform Multiple Sclerosis Research | Frontiers in Immunology | Neuroscience | Research Topic | https://frontiersin.org/research-topics/74727/emerging-omics-and-artificial-intelligence-approaches-to-transform-multiple-sclerosis-research |
-| 2026-12-27 | The Evolving Role of Middle-Aged and Older Adults as Caregivers: Challenges, Opportunities, and Societal Impact | Frontiers in Public Health | Psychology | Research Topic | https://frontiersin.org/research-topics/75173/the-evolving-role-of-middle-aged-and-older-adults-as-caregivers-challenges-opportunities-and-societal-impact |
-| 2026-12-27 | Understanding Genomic Connectivity and Adaptive Diversity for Fish Conservation in Human-Modified Landscapes | Frontiers in Fish Science | Psychology | Research Topic | https://frontiersin.org/research-topics/74931/understanding-genomic-connectivity-and-adaptive-diversity-for-fish-conservation-in-human-modified-landscapes |
 | 2026-12-28 | Animal-Assisted Support in Public Mental Health: Evidence, Ethics, and Lifespan Perspectives | Frontiers in Public Health | Psychology | Research Topic | https://frontiersin.org/research-topics/76972/animal-assisted-support-in-public-mental-health-evidence-ethics-and-lifespan-perspectives |
 | 2026-12-28 | Bridging Climate Change, Antimicrobial Resistance, and Zoonotic Disease - Volume II | Frontiers in Veterinary Science | Psychology | Research Topic | https://frontiersin.org/research-topics/80986/bridging-climate-change-antimicrobial-resistance-and-zoonotic-disease---volume-ii |
 | 2026-12-28 | Domestic Violence and Public Health: Integrating Evidence, Policy, and Practice | Frontiers in Public Health | Psychology | Research Topic | https://frontiersin.org/research-topics/77072/domestic-violence-and-public-health-integrating-evidence-policy-and-practice |
