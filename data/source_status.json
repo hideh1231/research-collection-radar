@@ -1502,5 +1502,36 @@
       "remaining": 38,
       "metadata_updated": 209
     }
+  },
+  "collection_deadline_checks": {
+    "checked_at": "2026-12-29T04:10:48.872463+00:00",
+    "attempted": 18,
+    "checked": 0,
+    "updated": 0,
+    "listed": 0,
+    "not_listed": 0,
+    "closed": 0,
+    "unknown": 0,
+    "errors": {
+      "nature-humanities-social-sciences-communications-a56354dba9": "http 503",
+      "nature-human-behaviour-3f53a8aa65": "http 503",
+      "nature-humanities-social-sciences-communications-021b130d27": "http 503",
+      "nature-humanities-social-sciences-communications-0398489031": "http 503",
+      "nature-humanities-social-sciences-communications-14c0f8e9ab": "http 503",
+      "nature-humanities-social-sciences-communications-22ad1b3770": "http 503",
+      "nature-humanities-social-sciences-communications-2908a83424": "http 503",
+      "nature-humanities-social-sciences-communications-43f8ff0887": "http 503",
+      "nature-humanities-social-sciences-communications-73fd920184": "http 503",
+      "nature-humanities-social-sciences-communications-84019e57a3": "http 503",
+      "nature-humanities-social-sciences-communications-9ad67c0324": "http 503",
+      "nature-humanities-social-sciences-communications-a5b0bf8311": "http 503",
+      "nature-humanities-social-sciences-communications-b9a65aaba4": "http 503",
+      "nature-humanities-social-sciences-communications-c755c92c99": "http 503",
+      "nature-humanities-social-sciences-communications-ce84d4ec38": "http 503",
+      "nature-humanities-social-sciences-communications-d19d54a321": "http 503",
+      "nature-humanities-social-sciences-communications-f91098cfbe": "http 503",
+      "nature-ncomms-77ab7ad93e": "http 503"
+    },
+    "remaining": 18
   }
 }
