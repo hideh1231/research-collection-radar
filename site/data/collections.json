@@ -40740,6 +40740,28 @@
     "status": "open"
   },
   {
+    "id": "sciencedirect-cfp-3f0ab2c03e",
+    "title": "Eye Movements in Natural Tasks: A Tribute to Bob Steinman",
+    "summary": null,
+    "journal": "Vision Research",
+    "journals": [
+      "Vision Research"
+    ],
+    "domains": [],
+    "topics": [
+      "Eye"
+    ],
+    "collection_type": "special_issue",
+    "deadline": "2027-03-21",
+    "deadline_status": "listed",
+    "url": "https://sciencedirect.com/special-issue/334575/eye-movements-in-natural-tasks-a-tribute-to-bob-steinman",
+    "image_url": null,
+    "image_alt": null,
+    "first_seen": "2026-08-28",
+    "publisher": "Elsevier",
+    "status": "open"
+  },
+  {
     "id": "frontiers-5f38438b83",
     "title": "From Discovery to Monitoring: Diversity, Evolution, and Ecology of Coral Reef Organisms in the World’s Hottest Seas",
     "summary": "Coral reefs are among the most diverse ecosystems on Earth, yet they are increasingly threatened by rising sea temperatures, marine heatwaves, and climate-driven pressures. The seas around the Arabian Peninsula in particular host some of the hottest, most extreme reef environments known, where corals and other cnidarians already persist at or near their upper thermal limits. These systems act as natural laboratories for understanding how reef organisms cope with conditions that other regions are only beginning to face. Yet large portions of the region’s marine biodiversity remain undescribed or taxonomically unresolved, including cryptic and understudied lineages, limiting our ability to track how known diversity is challenged by increasing pressures. Understanding how biodiversity has evolved, diversified, and functions in these region is essential not only for baseline documentation and assessments, but also for anticipating how it will respond to continued climate pressures. Advance",
@@ -64424,6 +64446,38 @@
     "image_alt": null,
     "first_seen": "2026-08-26",
     "publisher": "Frontiers",
+    "status": "open"
+  },
+  {
+    "id": "sciencedirect-cfp-b2888e9243",
+    "title": "Special Issue on Human–robot Integration in Medical Robotics: From Multimodal Perception to Shared Control",
+    "summary": null,
+    "journal": "Biomimetic Intelligence and Robotics",
+    "journals": [
+      "Biomimetic Intelligence and Robotics"
+    ],
+    "domains": [
+      "hri",
+      "robotics"
+    ],
+    "topics": [
+      "Human",
+      "Control",
+      "integration",
+      "Robotics",
+      "perception",
+      "Robot",
+      "Medical Robotics",
+      "Multimodal Perception"
+    ],
+    "collection_type": "special_issue",
+    "deadline": "2027-05-31",
+    "deadline_status": "listed",
+    "url": "https://sciencedirect.com/special-issue/340029/special-issue-on-human-robot-integration-in-medical-robotics-from-multimodal-perception-to-shared-control",
+    "image_url": null,
+    "image_alt": null,
+    "first_seen": "2026-12-29",
+    "publisher": "Elsevier",
     "status": "open"
   },
   {

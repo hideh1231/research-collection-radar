@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T03:42:11Z",
+  "checked_at": "2026-12-29T04:12:44Z",
   "sources": {
     "nature-psychology": {
       "enabled": true,
@@ -441,8 +441,14 @@
     },
     "sciencedirect-cfp": {
       "enabled": false,
-      "skipped": "disabled",
-      "reason": "GitHub Actions GET returns 403 and robots.txt is itself a wall page. Do not GET this listing from Actions. Ingest a rendered browse page with the listing-ingest workflow or --ingest-html. Do not crawl special-issue detail pages. Keep cards whose journal is on the watched-journal allowlist."
+      "ok": true,
+      "http_status": null,
+      "parsed": 2782,
+      "pages": 1,
+      "error": null,
+      "ingest": "listing-html/sciencedirect-cfp.html",
+      "dropped_unclassified": 2730,
+      "skipped_closed": 8
     },
     "springer-bmc-psychology": {
       "enabled": true,
@@ -622,8 +628,13 @@
     },
     "apa-cfp": {
       "enabled": false,
-      "skipped": "disabled",
-      "reason": "GitHub Actions GET returns Incapsula. The listing-ingest workflow tries this one listing page weekly; if the wall remains, it records status and skips. A rendered snapshot can be ingested with --ingest-html."
+      "ok": true,
+      "http_status": null,
+      "parsed": 58,
+      "pages": 1,
+      "error": null,
+      "ingest": "listing-html/apa-cfp.html",
+      "skipped_closed": 19
     },
     "royal-society-rsos": {
       "enabled": false,
@@ -720,8 +731,13 @@
     },
     "josa-a-features": {
       "enabled": false,
-      "skipped": "disabled",
-      "reason": "Optica feature listing is often a bot wall from datacenter IPs. listing-ingest tries headed Chrome."
+      "ok": true,
+      "http_status": null,
+      "parsed": 1,
+      "pages": 1,
+      "error": null,
+      "ingest": "listing-html/josa-a-features.html",
+      "skipped_closed": 1
     },
     "wiley-bjp": {
       "enabled": false,
@@ -1019,241 +1035,6 @@
       "error": null
     }
   },
-  "failed_sources": [
-    {
-      "key": "nature-psychology",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "nature-comms-psychology",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "nature-ncomms",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "nature-commsbio",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "nature-neuro",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-bmc-psychology",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-bmc-psychiatry",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-jner",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-bmc-neuroscience",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-bmc-neurology",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-bmc-zoology",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-bmc-ecology-evolution",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-bmc-digital-health",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-bmc-medinform",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-psychological-research",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-app",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-memory-cognition",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-learning-behavior",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-crpi",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-animal-cognition",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-virtual-reality",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-autonomous-robots",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-ijsr",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-bes",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-uais",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-ebr",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "springer-brm",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "nature-human-behaviour",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "nature-mental-health",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "npj-science-of-learning",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "npj-mental-health-research",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "npj-robotics",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "npj-artificial-intelligence",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "npj-digital-medicine",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "npj-digital-surgery",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "npj-biological-timing-and-sleep",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "npj-dementia",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "npj-parkinsons-disease",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "npj-digital-public-health",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "npj-complexity",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "nature-communications-ai-computing",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "nature-communications-engineering-robotics",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "npj-sustainable-mobility-transport",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "nature-humanities-social-sciences-communications",
-      "http_status": 503,
-      "error": "http 503"
-    },
-    {
-      "key": "taylor-francis-special-issues",
-      "http_status": 404,
-      "error": "http 404"
-    }
-  ],
-  "tolerated_failures": [
-    {
-      "key": "plos-collections",
-      "http_status": 403,
-      "error": "http 403"
-    }
-  ],
-  "degraded": false,
   "frontiers_detail": {
     "publisher": "Frontiers",
     "deadline_enrichment": {
@@ -1533,5 +1314,8 @@
       "nature-ncomms-77ab7ad93e": "http 503"
     },
     "remaining": 18
-  }
+  },
+  "failed_sources": [],
+  "tolerated_failures": [],
+  "degraded": false
 }
