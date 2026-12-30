@@ -1,58 +1,58 @@
 {
-  "checked_at": "2026-12-29T04:12:44Z",
+  "checked_at": "2026-12-30T01:52:30Z",
   "sources": {
     "nature-psychology": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 1,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 628,
+      "pages": 63,
+      "error": null
     },
     "nature-comms-psychology": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 1,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 19,
+      "pages": 2,
+      "error": null
     },
     "nature-ncomms": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 1,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 194,
+      "pages": 20,
+      "error": null
     },
     "nature-commsbio": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 1,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 76,
+      "pages": 8,
+      "error": null
     },
     "nature-neuro": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 1,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 11,
+      "pages": 7,
+      "error": null
     },
     "frontiers-psychology": {
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 3511,
+      "parsed": 3513,
       "pages": 147,
       "error": null,
       "deadline_enrichment": {
-        "checked_at": "2026-12-29T04:01:30Z",
+        "checked_at": "2026-12-30T02:11:51Z",
         "target_count": 400,
         "attempted": 400,
-        "unavailable": 17,
+        "unavailable": 0,
         "errors": {
           "frontiers-psychology-a866dee1b1": {
             "url": "https://frontiersin.org/research-topics/77027/ai-and-the-future-of-well-being-navigating-the-promise-and-perils-of-positive-psychology",
@@ -283,23 +283,23 @@
             "checked_at": "2026-12-28T01:27:17Z"
           }
         },
-        "checked": 383,
-        "listed": 317,
-        "with_deadline": 317,
+        "checked": 400,
+        "listed": 293,
+        "with_deadline": 293,
         "not_listed": 0,
-        "failed": 17,
+        "failed": 0,
         "rate_limited": 0,
-        "parse_errors": 66,
+        "parse_errors": 107,
         "forbidden": 0,
-        "remaining": 38,
-        "metadata_updated": 209
+        "remaining": 46,
+        "metadata_updated": 234
       }
     },
     "frontiers-robotics-ai": {
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 412,
+      "parsed": 413,
       "pages": 18,
       "error": null
     },
@@ -323,15 +323,15 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 2254,
-      "pages": 94,
+      "parsed": 2256,
+      "pages": 95,
       "error": null
     },
     "frontiers-neurology": {
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 1697,
+      "parsed": 1699,
       "pages": 71,
       "error": null
     },
@@ -355,7 +355,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 58,
+      "parsed": 59,
       "pages": 3,
       "error": null
     },
@@ -395,7 +395,7 @@
       "enabled": true,
       "ok": true,
       "http_status": 200,
-      "parsed": 372,
+      "parsed": 374,
       "pages": 16,
       "error": null
     },
@@ -441,200 +441,189 @@
     },
     "sciencedirect-cfp": {
       "enabled": false,
-      "ok": true,
-      "http_status": null,
-      "parsed": 2782,
-      "pages": 1,
-      "error": null,
-      "ingest": "listing-html/sciencedirect-cfp.html",
-      "dropped_unclassified": 2730,
-      "skipped_closed": 8
+      "skipped": "disabled",
+      "reason": "GitHub Actions GET returns 403 and robots.txt is itself a wall page. Do not GET this listing from Actions. Ingest a rendered browse page with the listing-ingest workflow or --ingest-html. Do not crawl special-issue detail pages. Keep cards whose journal is on the watched-journal allowlist."
     },
     "springer-bmc-psychology": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 32,
+      "pages": 1,
+      "error": null
     },
     "springer-bmc-psychiatry": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 50,
+      "pages": 1,
+      "error": null
     },
     "springer-jner": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 33,
+      "pages": 1,
+      "error": null
     },
     "springer-bmc-neuroscience": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 26,
+      "pages": 1,
+      "error": null
     },
     "springer-bmc-neurology": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 28,
+      "pages": 1,
+      "error": null
     },
     "springer-bmc-zoology": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 23,
+      "pages": 1,
+      "error": null
     },
     "springer-bmc-ecology-evolution": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 36,
+      "pages": 1,
+      "error": null
     },
     "springer-bmc-digital-health": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 36,
+      "pages": 1,
+      "error": null
     },
     "springer-bmc-medinform": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 35,
+      "pages": 1,
+      "error": null
     },
     "springer-psychological-research": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 6,
+      "pages": 1,
+      "error": null
     },
     "springer-app": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 1,
+      "pages": 1,
+      "error": null
     },
     "springer-memory-cognition": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 2,
+      "pages": 1,
+      "error": null
     },
     "springer-learning-behavior": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 1,
+      "pages": 1,
+      "error": null
     },
     "springer-crpi": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 15,
+      "pages": 1,
+      "error": null
     },
     "springer-animal-cognition": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 15,
+      "pages": 1,
+      "error": null
     },
     "springer-virtual-reality": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 8,
+      "pages": 1,
+      "error": null
     },
     "springer-autonomous-robots": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 11,
+      "pages": 1,
+      "error": null
     },
     "springer-ijsr": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 26,
+      "pages": 1,
+      "error": null
     },
     "springer-bes": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 10,
+      "pages": 1,
+      "error": null
     },
     "springer-uais": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 10,
+      "pages": 1,
+      "error": null
     },
     "springer-ebr": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 8,
+      "pages": 1,
+      "error": null
     },
     "springer-brm": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 0,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 4,
+      "pages": 1,
+      "error": null
     },
     "apa-cfp": {
       "enabled": false,
-      "ok": true,
-      "http_status": null,
-      "parsed": 58,
-      "pages": 1,
-      "error": null,
-      "ingest": "listing-html/apa-cfp.html",
-      "skipped_closed": 19
+      "skipped": "disabled",
+      "reason": "GitHub Actions GET returns Incapsula. The listing-ingest workflow tries this one listing page weekly; if the wall remains, it records status and skips. A rendered snapshot can be ingested with --ingest-html."
     },
     "royal-society-rsos": {
       "enabled": false,
@@ -731,13 +720,8 @@
     },
     "josa-a-features": {
       "enabled": false,
-      "ok": true,
-      "http_status": null,
-      "parsed": 1,
-      "pages": 1,
-      "error": null,
-      "ingest": "listing-html/josa-a-features.html",
-      "skipped_closed": 1
+      "skipped": "disabled",
+      "reason": "Optica feature listing is often a bot wall from datacenter IPs. listing-ingest tries headed Chrome."
     },
     "wiley-bjp": {
       "enabled": false,
@@ -776,139 +760,139 @@
     },
     "nature-human-behaviour": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 1,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 4,
+      "pages": 3,
+      "error": null
     },
     "nature-mental-health": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 1,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 4,
+      "pages": 2,
+      "error": null
     },
     "npj-science-of-learning": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
+      "ok": true,
+      "http_status": 200,
+      "parsed": 3,
       "pages": 1,
-      "error": "http 503"
+      "error": null
     },
     "npj-mental-health-research": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
+      "ok": true,
+      "http_status": 200,
+      "parsed": 6,
       "pages": 1,
-      "error": "http 503"
+      "error": null
     },
     "npj-robotics": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
+      "ok": true,
+      "http_status": 200,
+      "parsed": 5,
       "pages": 1,
-      "error": "http 503"
+      "error": null
     },
     "npj-artificial-intelligence": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
+      "ok": true,
+      "http_status": 200,
       "parsed": 0,
       "pages": 1,
-      "error": "http 503"
+      "error": null
     },
     "npj-digital-medicine": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 1,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 12,
+      "pages": 2,
+      "error": null
     },
     "npj-digital-surgery": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
+      "ok": true,
+      "http_status": 200,
+      "parsed": 4,
       "pages": 1,
-      "error": "http 503"
+      "error": null
     },
     "npj-biological-timing-and-sleep": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
+      "ok": true,
+      "http_status": 200,
+      "parsed": 3,
       "pages": 1,
-      "error": "http 503"
+      "error": null
     },
     "npj-dementia": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
+      "ok": true,
+      "http_status": 200,
+      "parsed": 5,
       "pages": 1,
-      "error": "http 503"
+      "error": null
     },
     "npj-parkinsons-disease": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
+      "ok": true,
+      "http_status": 200,
+      "parsed": 7,
       "pages": 1,
-      "error": "http 503"
+      "error": null
     },
     "npj-digital-public-health": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
+      "ok": true,
+      "http_status": 200,
+      "parsed": 5,
       "pages": 1,
-      "error": "http 503"
+      "error": null
     },
     "npj-complexity": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
+      "ok": true,
+      "http_status": 200,
       "parsed": 0,
       "pages": 1,
-      "error": "http 503"
+      "error": null
     },
     "nature-communications-ai-computing": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 1,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 2,
+      "pages": 2,
+      "error": null
     },
     "nature-communications-engineering-robotics": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
-      "pages": 1,
-      "error": "http 503"
+      "ok": true,
+      "http_status": 200,
+      "parsed": 5,
+      "pages": 3,
+      "error": null
     },
     "npj-sustainable-mobility-transport": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
+      "ok": true,
+      "http_status": 200,
+      "parsed": 4,
       "pages": 1,
-      "error": "http 503"
+      "error": null
     },
     "nature-humanities-social-sciences-communications": {
       "enabled": true,
-      "ok": false,
-      "http_status": 503,
-      "parsed": 0,
+      "ok": true,
+      "http_status": 200,
+      "parsed": 44,
       "pages": 1,
-      "error": "http 503"
+      "error": null
     },
     "ieee-ras-transactions-robotics": {
       "enabled": false,
@@ -1035,13 +1019,28 @@
       "error": null
     }
   },
+  "failed_sources": [
+    {
+      "key": "taylor-francis-special-issues",
+      "http_status": 404,
+      "error": "http 404"
+    }
+  ],
+  "tolerated_failures": [
+    {
+      "key": "plos-collections",
+      "http_status": 403,
+      "error": "http 403"
+    }
+  ],
+  "degraded": true,
   "frontiers_detail": {
     "publisher": "Frontiers",
     "deadline_enrichment": {
-      "checked_at": "2026-12-29T04:01:30Z",
+      "checked_at": "2026-12-30T02:11:51Z",
       "target_count": 400,
       "attempted": 400,
-      "unavailable": 17,
+      "unavailable": 0,
       "errors": {
         "frontiers-psychology-a866dee1b1": {
           "url": "https://frontiersin.org/research-topics/77027/ai-and-the-future-of-well-being-navigating-the-promise-and-perils-of-positive-psychology",
@@ -1272,50 +1271,16 @@
           "checked_at": "2026-12-28T01:27:17Z"
         }
       },
-      "checked": 383,
-      "listed": 317,
-      "with_deadline": 317,
+      "checked": 400,
+      "listed": 293,
+      "with_deadline": 293,
       "not_listed": 0,
-      "failed": 17,
+      "failed": 0,
       "rate_limited": 0,
-      "parse_errors": 66,
+      "parse_errors": 107,
       "forbidden": 0,
-      "remaining": 38,
-      "metadata_updated": 209
+      "remaining": 46,
+      "metadata_updated": 234
     }
-  },
-  "collection_deadline_checks": {
-    "checked_at": "2026-12-29T04:10:48.872463+00:00",
-    "attempted": 18,
-    "checked": 0,
-    "updated": 0,
-    "listed": 0,
-    "not_listed": 0,
-    "closed": 0,
-    "unknown": 0,
-    "errors": {
-      "nature-humanities-social-sciences-communications-a56354dba9": "http 503",
-      "nature-human-behaviour-3f53a8aa65": "http 503",
-      "nature-humanities-social-sciences-communications-021b130d27": "http 503",
-      "nature-humanities-social-sciences-communications-0398489031": "http 503",
-      "nature-humanities-social-sciences-communications-14c0f8e9ab": "http 503",
-      "nature-humanities-social-sciences-communications-22ad1b3770": "http 503",
-      "nature-humanities-social-sciences-communications-2908a83424": "http 503",
-      "nature-humanities-social-sciences-communications-43f8ff0887": "http 503",
-      "nature-humanities-social-sciences-communications-73fd920184": "http 503",
-      "nature-humanities-social-sciences-communications-84019e57a3": "http 503",
-      "nature-humanities-social-sciences-communications-9ad67c0324": "http 503",
-      "nature-humanities-social-sciences-communications-a5b0bf8311": "http 503",
-      "nature-humanities-social-sciences-communications-b9a65aaba4": "http 503",
-      "nature-humanities-social-sciences-communications-c755c92c99": "http 503",
-      "nature-humanities-social-sciences-communications-ce84d4ec38": "http 503",
-      "nature-humanities-social-sciences-communications-d19d54a321": "http 503",
-      "nature-humanities-social-sciences-communications-f91098cfbe": "http 503",
-      "nature-ncomms-77ab7ad93e": "http 503"
-    },
-    "remaining": 18
-  },
-  "failed_sources": [],
-  "tolerated_failures": [],
-  "degraded": false
+  }
 }
